@@ -114,3 +114,5 @@ h1, h2, p { margin: 0; font-weight: 400; }
   .p-table tr { display: grid; padding: 12px 0; border-bottom: 1px solid var(--line); }
   .p-table td { border: 0; padding: 2px 0; white-space: normal !important; }
 }
+.p-cidades { color: var(--ivory-3); line-height: 2; }
+.p-cidades a { text-decoration: none; }

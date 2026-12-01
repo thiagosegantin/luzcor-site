@@ -4,6 +4,7 @@ import logoLight from '../assets-fonte/logo-light.png';
 import storeImg from '../assets-fonte/destino.jpg';
 import { Footer } from './App.jsx';
 import { Expositor } from './expositor.jsx';
+import { CIDADES, faqCidade } from './cidades.js';
 import { ADDRESS, CITIES, EMAIL, FAQ, HOURS, MAPS, PHONE_TXT, PHONE_TEL, REVIEWS, ROOMS, SITE, wa } from './data.js';
 
 const WA = (m) => wa(m || 'Olá, Luzcor! Vim pelo site e gostaria de atendimento.');
@@ -106,7 +107,7 @@ function AtendemosSuaObra() {
         ['Tudo à distância', 'Orçamento, aprovação, pagamento e entrega resolvidos pelo WhatsApp. Não é preciso vir à loja.'],
         ['Entrega na obra', 'Quantas vezes a obra precisar, sem esperar dia fixo.'],
         ['Frete grátis', 'Para pedidos acima de um valor mínimo, informado no orçamento.'],
-        ['Onde entregamos', 'Ponta Grossa, Castro, Carambeí, Tibagi, Imbaú, Reserva, Curiúva, Ortigueira, Ventania, Curitiba e toda a região.'],
+        ['Onde entregamos', <>Ponta Grossa, Castro, Carambeí, Tibagi, Imbaú, Reserva, Curiúva, Ortigueira, Ventania, Curitiba e toda a região. <a href="/iluminacao-campos-gerais/">Ver as cidades atendidas</a>.</>],
       ]} />
       <p>Quer ver as peças de perto? O showroom fica no Centro de Telêmaco Borba.</p>
     </section>
@@ -117,8 +118,120 @@ const List = ({ items }) => (
   <ul className="p-list">{items.map(([t, d]) => <li key={t}><strong>{t}</strong>{d && <span>{d}</span>}</li>)}</ul>
 );
 
+/* ---------------- cidades vizinhas ---------------- */
+// "Pensou em LED, pensou Luzcor": a mesma lista de assuntos em todas as páginas de cidade,
+// para o Google e as IAs ligarem cada um deles à Luzcor na região.
+const TEMAS = [
+  ['LED', 'Lâmpadas LED, fitas e perfis de LED, refletores e painéis, com fonte e driver compatíveis.'],
+  ['Perfis de LED sob medida', 'Linhas de luz no comprimento exato, como um perfil de LED de 5 metros inteiro, feitas no ateliê.'],
+  ['Lustres, pendentes e luminárias', 'Da peça de destaque da sala de jantar ao pendente da ilha e à arandela da varanda.'],
+  ['Projeto luminotécnico e consultoria de iluminação', 'Com Thiago Segantin, especialista em projetos luminotécnicos.'],
+  ['Material elétrico', 'Fios, cabos, disjuntores, tomadas e interruptores junto com a iluminação.'],
+];
+
+const CidadesLinks = ({ atual }) => (
+  <p className="p-cidades">
+    {CIDADES.filter((c) => c.n !== atual).map((c, i, a) => (
+      <span key={c.slug}><a href={'/' + c.slug}>{c.n}</a>{i < a.length - 1 ? ' · ' : ''}</span>
+    ))}
+    {' · '}<a href="/iluminacao-ponta-grossa/">Ponta Grossa</a>
+  </p>
+);
+
+const cidadePage = (c) => {
+  const faq = faqCidade(c);
+  const daqui = 'Sou de ' + c.n + '.';
+  return {
+    path: c.slug,
+    crumb: c.n,
+    title: `Loja de iluminação e LED para ${c.n} | Luzcor`,
+    desc: `LED, perfis de LED sob medida, lustres, pendentes, luminárias, material elétrico e projeto luminotécnico para ${c.n}, com orçamento pelo WhatsApp e entrega na obra. Luzcor, de Telêmaco Borba.`,
+    service: { name: `Iluminação, LED e material elétrico em ${c.n}`, type: 'Venda de iluminação com entrega na obra e consultoria' },
+    faqItems: faq,
+    city: c.n,
+    body: () => (
+      <Shell
+        crumb={c.n}
+        kicker={`${c.n} · Luzcor Iluminação`}
+        h1={`Iluminação, LED e material elétrico para ${c.n}`}
+        lead={c.lead}
+      >
+        <section className="p-sec p-temas">
+          <h2>Em {c.n}, pensou em luz, pensou Luzcor</h2>
+          <List items={TEMAS} />
+          <div className="p-cta">
+            <a className="btn" href={WA(`Olá, Luzcor! ${daqui} Quero um orçamento de iluminação.`)} target="_blank" rel="noopener">Orçar pelo WhatsApp</a>
+            <a className="btn btn-line" href={'tel:' + PHONE_TEL}>Ligar</a>
+          </div>
+        </section>
+        <section className="p-sec">
+          <h2>{c.foco.t}</h2>
+          <p>{c.foco.p}</p>
+          <List items={c.foco.itens} />
+        </section>
+        <AtendemosSuaObra />
+        {c.arq ? <EnvieProjeto origem={`Meu escritório fica em ${c.n}.`} /> : (
+          <section className="p-sec">
+            <h2>Arquiteto ou eletricista em {c.n}?</h2>
+            <p>
+              Arquitetos de {c.n} podem <a href="/orcamento-iluminacao-para-arquitetos/">enviar o projeto para orçamento</a> e
+              recebem a iluminação e o material elétrico orçados juntos em até 2 dias úteis. Eletricistas têm{' '}
+              <a href="/parceria-com-eletricista-em-telemaco-borba/">condições especiais de parceiro</a>.
+            </p>
+          </section>
+        )}
+        <section className="p-sec p-faq">
+          {faq.map((f) => (
+            <div key={f.q}>
+              <h2>{f.q}</h2>
+              <p>{f.a}</p>
+            </div>
+          ))}
+        </section>
+        <section className="p-sec">
+          <h2>Outras cidades que a Luzcor atende</h2>
+          <CidadesLinks atual={c.n} />
+          <p><a href="/iluminacao-campos-gerais/">Ver toda a região atendida</a></p>
+        </section>
+      </Shell>
+    ),
+  };
+};
+
+const REGIAO = {
+  path: 'iluminacao-campos-gerais/',
+  crumb: 'Cidades atendidas',
+  title: 'Iluminação e LED para Telêmaco Borba e cidades vizinhas | Luzcor',
+  desc: 'A Luzcor atende Imbaú, Tibagi, Reserva, Ortigueira, Curiúva, Ventania, Castro, Carambeí, Ponta Grossa e os Campos Gerais com iluminação, LED, material elétrico e projeto luminotécnico, com entrega na obra.',
+  service: { name: 'Iluminação, LED e material elétrico para os Campos Gerais', type: 'Venda de iluminação com entrega na obra e consultoria' },
+  body: () => (
+    <Shell
+      crumb="Cidades atendidas"
+      kicker="Telêmaco Borba e região"
+      h1="Pensou em luz na região de Telêmaco Borba, pensou Luzcor"
+      lead="LED, perfis de LED, lustres, pendentes, luminárias, projeto luminotécnico, consultoria de iluminação e material elétrico. A Luzcor fica em Telêmaco Borba e atende as cidades vizinhas com orçamento pelo WhatsApp e entrega na obra."
+    >
+      <section className="p-sec">
+        <h2>Cidades atendidas</h2>
+        <ul className="p-list">
+          {CIDADES.map((c) => (
+            <li key={c.slug}><strong><a href={'/' + c.slug}>{c.n}</a></strong><span>{c.lead}</span></li>
+          ))}
+          <li><strong><a href="/iluminacao-ponta-grossa/">Ponta Grossa</a></strong><span>Para arquitetos e obras de Ponta Grossa: iluminação, material elétrico, peças sob medida e consultoria, com atendimento à distância.</span></li>
+        </ul>
+        <p>Também entregamos em Curitiba e em toda a região dos Campos Gerais.</p>
+      </section>
+      <section className="p-sec p-temas">
+        <h2>O que a Luzcor resolve</h2>
+        <List items={TEMAS} />
+      </section>
+      <AtendemosSuaObra />
+    </Shell>
+  ),
+};
+
 /* ---------------- conteúdo ---------------- */
-export const PAGES = [
+const BASE = [
   {
     path: 'luzcor-iluminacao-variedade-de-produtos/',
     crumb: 'Produtos',
@@ -524,5 +637,7 @@ export const PAGES = [
     ),
   },
 ];
+
+export const PAGES = [...BASE, REGIAO, ...CIDADES.map(cidadePage)];
 
 export { SITE };

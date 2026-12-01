@@ -50,7 +50,7 @@ const storeLd = {
   ],
   areaServed: [...CITIES.map((c) => ({ '@type': 'City', name: c.n + ', PR' })), { '@type': 'AdministrativeArea', name: 'Campos Gerais, Paraná' }],
   sameAs: [INSTAGRAM, PINTEREST, 'https://www.tiktok.com/@luzcor50', 'https://www.google.com/maps/place/?q=place_id:ChIJFfarNg2D6ZQRhCiCjMN6bbM'],
-  knowsAbout: ['iluminação residencial e comercial', 'material elétrico', 'luminárias sob medida', 'perfis de LED', 'projeto luminotécnico', 'temperatura de cor', 'iluminação para arquitetos', 'iluminação de alto padrão'],
+  knowsAbout: ['iluminação residencial e comercial', 'material elétrico', 'luminárias sob medida', 'perfis de LED', 'projeto luminotécnico', 'temperatura de cor', 'iluminação para arquitetos', 'iluminação de alto padrão', 'LED', 'consultoria de iluminação', 'consultor de iluminação'],
   employee: { '@type': 'Person', name: 'Thiago Segantin', jobTitle: 'Especialista em projetos luminotécnicos', worksFor: { '@id': STORE_ID } },
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Iluminação e material elétrico', itemListElement: PRODUCTS.map((p) => ({ '@type': 'OfferCatalog', name: p.name, description: p.text })) },
 };
@@ -145,6 +145,7 @@ const homeLd = {
       { ...storeLd },
     ];
     if (p.service && !p.private) graph.push({ '@type': 'Service', name: p.service.name, serviceType: p.service.type, provider: { '@id': STORE_ID }, areaServed: storeLd.areaServed, url });
+    if (p.faqItems) graph.push({ '@type': 'FAQPage', mainEntity: p.faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     if (p.faq) graph.push({ '@type': 'FAQPage', mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     let html = `${head({ t: p.title, d: p.desc, url, ld: { '@context': 'https://schema.org', '@graph': graph }, css: `<link rel="stylesheet" href="${subCss}">`, extra: `${icons}\n${preload.split('\n').filter((l) => /cardo|montserrat/.test(l)).join('\n')}` })}
 <body>
@@ -161,7 +162,7 @@ ${p.html}
   copyFileSync('assets-fonte/favicon.png', 'docs/favicon.png');
   const urls = [SITE, ...pages.filter((p) => !p.private).map((p) => SITE + p.path)];
   writeFileSync('docs/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
-  writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>2026-11-25</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}\n</urlset>\n`);
+  writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>2026-12-01</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}\n</urlset>\n`);
   writeFileSync('docs/llms.txt', `# Luzcor Iluminação
 
 > Loja de iluminação e material elétrico em Telêmaco Borba, Paraná, que atende Ponta Grossa e toda a região dos Campos Gerais. Tem produtos do essencial ao exclusivo, um ateliê que produz luminárias sob medida e consultoria de iluminação para arquitetos e seus clientes.
@@ -176,6 +177,8 @@ ${p.html}
 - Ateliê: produz peças sob medida, como um perfil de LED de 5 metros inteiro ou um pendente no comprimento exato
 - Arquitetos: consultoria para o arquiteto e para o cliente do arquiteto, apresentação de projeto luminotécnico, soluções técnicas e condições especiais para parceiros, inclusive de Ponta Grossa
 - Eletricistas: condições especiais e treinamentos
+- Pensou em luz na região de Telêmaco Borba, pensou Luzcor: LED, perfis de LED sob medida, lustres, pendentes, luminárias, projeto luminotécnico, consultoria de iluminação e material elétrico
+- Cidades vizinhas com página própria e entrega na obra: Imbaú, Tibagi, Reserva, Ortigueira, Curiúva, Ventania, Castro, Carambeí e Ponta Grossa
 
 ## Páginas
 - [Início](${SITE})

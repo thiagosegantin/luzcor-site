@@ -225,8 +225,10 @@ function Region() {
     <section className="stage region" aria-labelledby="reg-t">
       <Block st="11" label="Ponta Grossa e Campos Gerais" id="regiao" more={['/iluminacao-ponta-grossa/', 'Atendimento em Ponta Grossa']} title={<span id="reg-t">Arquitetos de Ponta Grossa, <em>a Luzcor também é para vocês.</em></span>}>
         <p className="lead">
-          Atendemos projetos em Ponta Grossa, Castro, Carambeí, Tibagi, Imbaú, Reserva, Ortigueira, Curiúva, Ventania,
-          Curitiba e em todos os Campos Gerais. Orçamento, pagamento e entrega na obra se resolvem à distância, pelo
+          Atendemos projetos em <a href="/iluminacao-ponta-grossa/">Ponta Grossa</a>, <a href="/iluminacao-castro/">Castro</a>,{' '}
+          <a href="/iluminacao-carambei/">Carambeí</a>, <a href="/iluminacao-tibagi/">Tibagi</a>, <a href="/iluminacao-imbau/">Imbaú</a>,{' '}
+          <a href="/iluminacao-reserva/">Reserva</a>, <a href="/iluminacao-ortigueira/">Ortigueira</a>, <a href="/iluminacao-curiuva/">Curiúva</a>,{' '}
+          <a href="/iluminacao-ventania/">Ventania</a>, Curitiba e em todos os Campos Gerais. Orçamento, pagamento e entrega na obra se resolvem à distância, pelo
           WhatsApp, com frete grátis acima de um valor mínimo.
         </p>
         <a className="btn" href={wa('Olá, Luzcor! Sou arquiteto(a) de outra cidade e quero enviar um projeto para orçamento. Minha cidade:')} target="_blank" rel="noopener">Enviar projeto para orçar</a>
@@ -282,6 +284,7 @@ export const PAGES_NAV = [
   ['/perfil-de-led-sob-medida/', 'Perfil de LED sob medida'],
   ['/parceria-com-eletricista-em-telemaco-borba/', 'Parceria com eletricistas'],
   ['/iluminacao-ponta-grossa/', 'Atendimento em Ponta Grossa'],
+  ['/iluminacao-campos-gerais/', 'Cidades atendidas'],
   ['/perguntas-frequentes/', 'Perguntas frequentes'],
 ];
 
