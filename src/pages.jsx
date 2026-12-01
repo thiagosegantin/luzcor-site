@@ -4,7 +4,7 @@ import logoLight from '../assets-fonte/logo-light.png';
 import storeImg from '../assets-fonte/destino.jpg';
 import { Footer } from './App.jsx';
 import { Expositor } from './expositor.jsx';
-import { CIDADES, faqCidade } from './cidades.js';
+import { CIDADES } from './cidades.js';
 import { ADDRESS, CITIES, EMAIL, FAQ, HOURS, MAPS, PHONE_TXT, PHONE_TEL, REVIEWS, ROOMS, SITE, wa } from './data.js';
 
 const WA = (m) => wa(m || 'Olá, Luzcor! Vim pelo site e gostaria de atendimento.');
@@ -139,13 +139,13 @@ const CidadesLinks = ({ atual }) => (
 );
 
 const cidadePage = (c) => {
-  const faq = faqCidade(c);
+  const faq = c.faq.map(([q, a]) => ({ q, a }));
   const daqui = 'Sou de ' + c.n + '.';
   return {
     path: c.slug,
     crumb: c.n,
     title: `Loja de iluminação e LED para ${c.n} | Luzcor`,
-    desc: `LED, perfis de LED sob medida, lustres, pendentes, luminárias, material elétrico e projeto luminotécnico para ${c.n}, com orçamento pelo WhatsApp e entrega na obra. Luzcor, de Telêmaco Borba.`,
+    desc: c.desc,
     service: { name: `Iluminação, LED e material elétrico em ${c.n}`, type: 'Venda de iluminação com entrega na obra e consultoria' },
     faqItems: faq,
     city: c.n,
@@ -156,27 +156,40 @@ const cidadePage = (c) => {
         h1={`Iluminação, LED e material elétrico para ${c.n}`}
         lead={c.lead}
       >
-        <section className="p-sec p-temas">
-          <h2>Em {c.n}, pensou em luz, pensou Luzcor</h2>
-          <List items={TEMAS} />
+        <section className="p-sec">
+          <h2>{c.foco.t}</h2>
+          <p>{c.foco.p}</p>
+          <List items={c.foco.itens} />
           <div className="p-cta">
             <a className="btn" href={WA(`Olá, Luzcor! ${daqui} Quero um orçamento de iluminação.`)} target="_blank" rel="noopener">Orçar pelo WhatsApp</a>
             <a className="btn btn-line" href={'tel:' + PHONE_TEL}>Ligar</a>
           </div>
         </section>
         <section className="p-sec">
-          <h2>{c.foco.t}</h2>
-          <p>{c.foco.p}</p>
-          <List items={c.foco.itens} />
+          <h2>{c.dica.t}</h2>
+          <p>{c.dica.p}</p>
         </section>
-        <AtendemosSuaObra />
+        <section className="p-sec">
+          <h2>Entrega em {c.n}</h2>
+          <p>
+            {c.entrega} Frete grátis acima de um valor mínimo, informado no orçamento.{' '}
+            <a href="/iluminacao-campos-gerais/">Veja todas as cidades atendidas</a>.
+          </p>
+        </section>
+        <section className="p-sec p-temas">
+          <h2>Em {c.n}, pensou em luz, pensou Luzcor</h2>
+          <p>
+            LED, <a href="/perfil-de-led-sob-medida/">perfis de LED sob medida</a>, lustres, pendentes e luminárias,{' '}
+            <a href="/consultoria-de-iluminacao-em-telemaco-borba/">projeto luminotécnico e consultoria de iluminação</a> com
+            Thiago Segantin e <a href="/luzcor-iluminacao-variedade-de-produtos/">material elétrico</a>: tudo num lugar só.
+          </p>
+        </section>
         {c.arq ? <EnvieProjeto origem={`Meu escritório fica em ${c.n}.`} /> : (
           <section className="p-sec">
             <h2>Arquiteto ou eletricista em {c.n}?</h2>
             <p>
-              Arquitetos de {c.n} podem <a href="/orcamento-iluminacao-para-arquitetos/">enviar o projeto para orçamento</a> e
-              recebem a iluminação e o material elétrico orçados juntos em até 2 dias úteis. Eletricistas têm{' '}
-              <a href="/parceria-com-eletricista-em-telemaco-borba/">condições especiais de parceiro</a>.
+              Arquitetos de {c.n} podem <a href="/orcamento-iluminacao-para-arquitetos/">enviar o projeto para orçamento</a>.
+              Eletricistas têm <a href="/parceria-com-eletricista-em-telemaco-borba/">condições especiais de parceiro</a>.
             </p>
           </section>
         )}
@@ -189,9 +202,8 @@ const cidadePage = (c) => {
           ))}
         </section>
         <section className="p-sec">
-          <h2>Outras cidades que a Luzcor atende</h2>
+          <h2>Outras cidades atendidas</h2>
           <CidadesLinks atual={c.n} />
-          <p><a href="/iluminacao-campos-gerais/">Ver toda a região atendida</a></p>
         </section>
       </Shell>
     ),
@@ -202,7 +214,7 @@ const REGIAO = {
   path: 'iluminacao-campos-gerais/',
   crumb: 'Cidades atendidas',
   title: 'Iluminação e LED para Telêmaco Borba e cidades vizinhas | Luzcor',
-  desc: 'A Luzcor atende Imbaú, Tibagi, Reserva, Ortigueira, Curiúva, Ventania, Castro, Carambeí, Ponta Grossa e os Campos Gerais com iluminação, LED, material elétrico e projeto luminotécnico, com entrega na obra.',
+  desc: 'Iluminação, LED, material elétrico e projeto luminotécnico para Imbaú, Tibagi, Reserva, Ortigueira, Curiúva, Ventania, Castro e Carambeí.',
   service: { name: 'Iluminação, LED e material elétrico para os Campos Gerais', type: 'Venda de iluminação com entrega na obra e consultoria' },
   body: () => (
     <Shell
@@ -472,7 +484,7 @@ const BASE = [
   {
     path: 'orcamento-iluminacao-para-arquitetos/',
     crumb: 'Envie seu projeto',
-    title: 'Orçamento de iluminação para arquitetos: envie seu projeto | Luzcor',
+    title: 'Orçamento de iluminação para arquitetos | Luzcor',
     desc: 'Arquitetos de Telêmaco Borba, Ponta Grossa e Campos Gerais: envie o projeto e receba em até 2 dias úteis o orçamento da iluminação e do material elétrico juntos.',
     service: { name: 'Orçamento de iluminação e material elétrico para projetos de arquitetura', type: 'Orçamento para arquitetos' },
     body: () => (
@@ -522,7 +534,7 @@ const BASE = [
     path: 'perfil-de-led-sob-medida/',
     crumb: 'Perfil de LED sob medida',
     title: 'Perfil de LED sob medida para projetos de arquitetura | Luzcor',
-    desc: 'Perfis de LED no comprimento exato do projeto, como peças de 5 metros inteiros, produzidos pelo ateliê da Luzcor para arquitetos de Telêmaco Borba, Ponta Grossa e região.',
+    desc: 'Perfis de LED no comprimento exato, como peças de 5 metros inteiros, feitos no ateliê da Luzcor para arquitetos de Telêmaco Borba e região.',
     service: { name: 'Perfil de LED sob medida', type: 'Fabricação de luminárias sob medida' },
     body: () => (
       <Shell
