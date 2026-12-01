@@ -49,7 +49,7 @@ export const CIDADES = [
       t: 'Dica para área externa no campo',
       p: 'Para jardim e fachada, use luz quente (2700K a 3000K) e peças com proteção IP65 ou mais. Luz branca fria no jardim atrai mais insetos e deixa a casa com cara de galpão. E direcione os espetos para as árvores e paredes, não para os olhos de quem chega.',
     },
-    entrega: 'Tibagi fica do outro lado da PR-340 a partir de Telêmaco Borba. O orçamento se resolve pelo WhatsApp, com fotos e medidas, e a entrega é feita na obra.',
+    entrega: 'Tibagi se liga a Telêmaco Borba pela PR-340. O orçamento se resolve pelo WhatsApp, com fotos e medidas, e a entrega é feita na obra.',
     faq: [
       ['Onde comprar iluminação para pousada em Tibagi?', 'A Luzcor Iluminação, de Telêmaco Borba, atende pousadas, chácaras e restaurantes de Tibagi com luminárias internas e externas, perfis e fitas de LED, refletores e material elétrico, com orçamento pelo WhatsApp (42) 3273-1964 e entrega na obra.'],
       ['Qual a melhor luz para jardim e fachada?', 'Luz quente, entre 2700K e 3000K, com peças de proteção IP65 ou mais para chuva e poeira. A Luzcor indica arandelas, balizadores, espetos e refletores certos para cada área externa e entrega em Tibagi.'],
