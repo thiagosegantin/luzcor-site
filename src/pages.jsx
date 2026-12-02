@@ -242,6 +242,14 @@ const REGIAO = {
   ),
 };
 
+const PG_FAQ = [
+  ['Qual loja de iluminação entrega na obra em Ponta Grossa?', 'A Luzcor Iluminação, de Telêmaco Borba, entrega lustres, pendentes, luminárias, LED e material elétrico na obra em Ponta Grossa, quantas vezes a obra precisar, com frete grátis acima de um valor mínimo. O orçamento é feito pelo WhatsApp (42) 3273-1964.'],
+  ['Onde comprar lustre e pendente para Ponta Grossa?', 'Na Luzcor, que atende Ponta Grossa com lustres, pendentes, arandelas, spots e trilhos das principais marcas, além de pendentes produzidos sob medida no próprio ateliê.'],
+  ['Onde comprar perfil de LED sob medida em Ponta Grossa?', 'O ateliê da Luzcor produz perfis de LED no comprimento exato do projeto, como peças de 5 metros inteiros, com a fita e a fonte certas, e entrega em Ponta Grossa.'],
+  ['Arquitetos de Ponta Grossa podem enviar o projeto para orçamento?', 'Sim. O arquiteto envia o projeto pelo WhatsApp ou por e-mail e recebe em até 2 dias úteis o orçamento da iluminação e do material elétrico juntos, com alternativas por faixa de preço.'],
+  ['Quem faz projeto luminotécnico em Ponta Grossa?', 'A consultoria de iluminação da Luzcor atende Ponta Grossa e é conduzida por Thiago Segantin, especialista em projetos luminotécnicos, para arquitetos, casas, lojas e empresas.'],
+];
+
 /* ---------------- conteúdo ---------------- */
 const BASE = [
   {
@@ -446,37 +454,71 @@ const BASE = [
   {
     path: 'iluminacao-ponta-grossa/',
     crumb: 'Ponta Grossa',
-    title: 'Loja de iluminação para Ponta Grossa e Campos Gerais | Luzcor',
-    desc: 'Arquitetos e obras de Ponta Grossa contam com a Luzcor: luminárias, material elétrico e peças sob medida, com atendimento à distância e entrega na obra.',
-    service: { name: 'Iluminação para projetos em Ponta Grossa e Campos Gerais', type: 'Venda de iluminação e consultoria' },
+    title: 'Loja de iluminação para Ponta Grossa | Luzcor',
+    desc: 'Lustres, pendentes, LED, perfis sob medida e material elétrico para Ponta Grossa, com orçamento à distância e entrega na obra. Para arquitetos e obras.',
+    service: { name: 'Loja de iluminação e material elétrico para Ponta Grossa', type: 'Venda de iluminação com entrega na obra e consultoria' },
+    city: 'Ponta Grossa',
+    faqItems: PG_FAQ.map(([q, a]) => ({ q, a })),
     body: () => (
       <Shell
         crumb="Ponta Grossa"
         kicker="Ponta Grossa e Campos Gerais"
-        h1="Iluminação para arquitetos e obras de Ponta Grossa"
-        lead="A Luzcor fica em Telêmaco Borba e atende projetos em Ponta Grossa e em todos os Campos Gerais. Para escritórios de arquitetura, somos um parceiro de iluminação completo: produtos, material elétrico, peças sob medida e consultoria."
+        h1="Loja de iluminação para Ponta Grossa: arquitetos, obras e casas"
+        lead="A Luzcor é uma loja de iluminação e material elétrico de Telêmaco Borba que atende Ponta Grossa inteira, com orçamento à distância e entrega na obra. Para escritórios de arquitetura, é um parceiro de iluminação completo: produtos, material elétrico, peças sob medida e consultoria."
       >
-        <EnvieProjeto origem="Meu escritório fica em Ponta Grossa." />
-        <AtendemosSuaObra />
         <section className="p-sec">
-          <h2>Por que arquitetos de Ponta Grossa trabalham com a Luzcor</h2>
+          <h2>O que a Luzcor entrega em Ponta Grossa</h2>
           <List items={[
-            ['Peças sob medida', 'O ateliê produz o que não existe pronto, como perfis de LED de 5 metros inteiros.'],
-            ['Consultoria de iluminação', 'Para o arquiteto e para o cliente do arquiteto, com projeto luminotécnico quando necessário.'],
-            ['Iluminação e material elétrico', 'Tudo da obra num pedido só.'],
-            ['Do essencial ao exclusivo', 'Opções para todo tipo de projeto e orçamento.'],
+            ['Lustres, pendentes e luminárias', 'Peças decorativas das principais marcas, da sala de jantar à fachada.'],
+            ['LED e iluminação técnica', 'Spots, trilhos, painéis, fitas e perfis de LED, com fonte e driver compatíveis.'],
+            ['Perfis de LED sob medida', 'O ateliê da Luzcor produz linhas de luz no comprimento exato, como um perfil de 5 metros inteiro.'],
+            ['Material elétrico', 'Fios, cabos, disjuntores, tomadas e interruptores no mesmo pedido da iluminação.'],
+            ['Consultoria de iluminação', 'Com Thiago Segantin, para o arquiteto e para o cliente dele, com projeto luminotécnico quando necessário.'],
           ]} />
-        </section>
-        <section className="p-sec">
-          <h2>Como funciona o atendimento</h2>
-          <p>
-            O primeiro contato é pelo WhatsApp: você envia o projeto, a lista ou a foto do que precisa e a gente orienta.
-            Atendemos escritórios de arquitetura, lojas, construtoras e também quem está reformando a própria casa.
-          </p>
           <div className="p-cta">
             <a className="btn" href={WA('Olá, Luzcor! Sou arquiteto(a) de Ponta Grossa e quero enviar um projeto para orçamento.')} target="_blank" rel="noopener">Sou arquiteto(a): enviar projeto</a>
             <a className="btn btn-line" href={WA('Olá, Luzcor! Sou de Ponta Grossa e quero um orçamento de iluminação para a minha casa, loja ou obra.')} target="_blank" rel="noopener">Orçar para minha casa, loja ou obra</a>
           </div>
+        </section>
+        <EnvieProjeto origem="Meu escritório fica em Ponta Grossa." />
+        <section className="p-sec">
+          <h2>Por que escritórios de Ponta Grossa orçam com a Luzcor</h2>
+          <p>
+            Em projeto de arquitetura, a iluminação costuma ser cotada aos pedaços: luminária numa loja, fita de LED em outra,
+            driver e material elétrico em uma terceira. Quando as peças chegam, a fonte não serve para a fita ou a temperatura de cor
+            muda de um ambiente para o outro. A Luzcor recebe o projeto inteiro e devolve um orçamento só, com o conjunto conferido.
+          </p>
+          <List items={[
+            ['Retorno em até 2 dias úteis', 'Iluminação e material elétrico orçados juntos, com alternativas por faixa de preço.'],
+            ['O que não existe pronto', 'Pendentes no comprimento exato e perfis de LED inteiros, feitos no ateliê.'],
+            ['Sem precisar vir à loja', 'Orçamento, aprovação, pagamento e entrega resolvidos à distância.'],
+          ]} />
+        </section>
+        <section className="p-sec">
+          <h2>Bairros e regiões atendidos em Ponta Grossa</h2>
+          <p>
+            A Luzcor entrega em obras de toda Ponta Grossa: Centro, Uvaranas, Oficinas, Jardim Carvalho, Estrela, Órfãs, Nova Rússia,
+            Contorno, Boa Vista, Chapada, Olarias, Colônia Dona Luiza e demais bairros, além de condomínios e áreas rurais do município.
+            Também atendemos <a href="/iluminacao-castro/">Castro</a>, <a href="/iluminacao-carambei/">Carambeí</a> e{' '}
+            <a href="/iluminacao-campos-gerais/">todas as cidades dos Campos Gerais</a>.
+          </p>
+        </section>
+        <AtendemosSuaObra />
+        <section className="p-sec">
+          <h2>Dica para quem está construindo em Ponta Grossa</h2>
+          <p>
+            Ponta Grossa tem inverno frio e dias curtos, e a casa passa boa parte do tempo com a luz acesa. Nos ambientes de estar,
+            prefira luz quente (2700K a 3000K) em vários pontos baixos, como arandelas, abajures e perfis indiretos, em vez de uma
+            única luz forte no centro do teto. Na cozinha e no escritório, use luz neutra (4000K) onde se trabalha.
+          </p>
+        </section>
+        <section className="p-sec p-faq">
+          {PG_FAQ.map(([q, a]) => (
+            <div key={q}>
+              <h2>{q}</h2>
+              <p>{a}</p>
+            </div>
+          ))}
         </section>
       </Shell>
     ),
