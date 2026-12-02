@@ -1,5 +1,9 @@
 # Luzcor Iluminação – luzcor.com.br
 
+**Site oficial: [www.luzcor.com.br](https://www.luzcor.com.br/)** · (42) 3273-1964 · Rua Professora Edith Gordan, 270, Centro, Telêmaco Borba – PR
+
+Este repositório guarda só o código do site. Para ver a loja, os produtos e o ateliê, acesse o site.
+
 Site da Luzcor (Telêmaco Borba – PR): loja de iluminação e material elétrico, ateliê de peças sob medida e consultoria para arquitetos. Feito para aparecer no Google e nas IAs.
 
 - `src/data.js` – endereço, telefone/WhatsApp, horário, produtos, cidades e perguntas frequentes
