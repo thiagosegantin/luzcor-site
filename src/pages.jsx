@@ -250,6 +250,95 @@ const PG_FAQ = [
   ['Quem faz projeto luminotécnico em Ponta Grossa?', 'A consultoria de iluminação da Luzcor atende Ponta Grossa e é conduzida por Thiago Segantin, especialista em projetos luminotécnicos, para arquitetos, casas, lojas e empresas.'],
 ];
 
+const GUIA_FAQ = [
+  ['Qual o tamanho certo de lustre para a sala?', 'Some a largura e o comprimento da sala em metros e use o resultado em centímetros como diâmetro do lustre. Uma sala de 4 por 5 metros pede uma peça de cerca de 90 cm. A Luzcor confere a medida antes da compra.'],
+  ['A que altura instalar o pendente sobre a mesa de jantar?', 'Entre 75 e 90 cm acima do tampo da mesa. Mais baixo atrapalha a visão de quem está sentado; mais alto ofusca e espalha a luz.'],
+  ['Quantos pendentes colocar sobre a bancada ou ilha?', 'Divida o comprimento da bancada pelo espaço que cada peça ocupa, deixando de 60 a 75 cm entre os centros. Uma ilha de 2 metros costuma receber 2 ou 3 pendentes, a 65 a 80 cm acima do tampo.'],
+  ['Onde comprar lustres e pendentes em Ponta Grossa e região?', 'A Luzcor Iluminação, em Telêmaco Borba, vende lustres, pendentes e luminárias das principais marcas e produz peças sob medida, com entrega na obra em Ponta Grossa, Castro, Carambeí, Tibagi e em toda a região. O orçamento é feito pelo WhatsApp (42) 3273-1964.'],
+];
+
+const GUIA = {
+  path: 'como-escolher-lustre-e-pendente/',
+  crumb: 'Guia: lustres e pendentes',
+  title: 'Como escolher lustre e pendente: tamanho e altura | Luzcor',
+  desc: 'Guia prático para acertar o tamanho do lustre, a altura do pendente sobre a mesa e a ilha, a temperatura de cor e a lâmpada certa. Luzcor Iluminação.',
+  faqItems: GUIA_FAQ.map(([q, a]) => ({ q, a })),
+  body: () => (
+    <Shell
+      crumb="Guia: lustres e pendentes"
+      kicker="Guia Luzcor"
+      h1="Como escolher lustre e pendente: tamanho, altura e a luz certa"
+      lead="O lustre bonito na loja pode ficar pequeno na sala, e o pendente lindo pode ofuscar quem senta à mesa. Estas são as medidas que a equipe da Luzcor usa todos os dias para acertar a escolha."
+    >
+      <section className="p-sec">
+        <h2>1. O tamanho do lustre para a sala</h2>
+        <p>
+          Some a largura e o comprimento da sala, em metros, e use o resultado em centímetros como diâmetro da peça.
+          Uma sala de 4 por 5 metros pede um lustre de cerca de 90 cm; uma de 3 por 4 metros, cerca de 70 cm.
+          Em pé-direito alto ou duplo, a peça pode e deve crescer.
+        </p>
+        <p>
+          Em áreas de passagem, mantenha a parte mais baixa do lustre a pelo menos 2,10 m do piso, para ninguém bater a cabeça.
+        </p>
+      </section>
+      <section className="p-sec">
+        <h2>2. O pendente sobre a mesa de jantar</h2>
+        <List items={[
+          ['Largura', 'A peça deve ter cerca de 30 cm a menos que a largura do tampo, para não invadir o espaço de quem senta.'],
+          ['Altura', 'Entre 75 e 90 cm acima do tampo. Assim a luz cai sobre a mesa e não nos olhos.'],
+          ['Mesa comprida', 'Dois ou três pendentes menores em linha, ou um pendente linear, iluminam melhor que uma peça só.'],
+        ]} />
+      </section>
+      <section className="p-sec">
+        <h2>3. Pendentes sobre a bancada e a ilha</h2>
+        <p>
+          Deixe de 60 a 75 cm entre o centro de um pendente e o do próximo, e instale de 65 a 80 cm acima do tampo.
+          Uma ilha de 2 metros costuma receber 2 ou 3 pendentes. Para cozinhar, combine os pendentes com uma luz neutra
+          (4000K) sobre a área de trabalho, como um <a href="/perfil-de-led-sob-medida/">perfil de LED</a> sob o armário.
+        </p>
+      </section>
+      <section className="p-sec">
+        <h2>4. A cor da luz e a lâmpada</h2>
+        <List items={[
+          ['Luz quente (2700K a 3000K)', 'Sala, quartos, sala de jantar e varanda: deixa o ambiente acolhedor e valoriza madeira e tons quentes.'],
+          ['Luz neutra (4000K)', 'Cozinha, lavanderia, banheiro e escritório: boa para trabalhar sem cansar a vista.'],
+          ['Reprodução de cor (IRC 90 ou mais)', 'Mostra a cor real dos móveis, da pele e dos alimentos. Vale para toda a casa e é essencial em lojas.'],
+          ['Dimmer', 'Se o lustre vai ter dimmer, as lâmpadas precisam ser dimerizáveis. Confira antes de comprar.'],
+        ]} />
+      </section>
+      <section className="p-sec">
+        <h2>5. Antes de comprar, confira</h2>
+        <List items={[
+          ['O ponto de luz', 'Está centralizado sobre a mesa ou a ilha? Se não, um gancho desviador resolve sem quebrar o forro.'],
+          ['O peso da peça', 'Lustres de cristal ou metal pesado pedem fixação reforçada na laje.'],
+          ['A voltagem e a lâmpada', 'Bivolt ou não, tipo de soquete e quantas lâmpadas a peça leva.'],
+        ]} />
+      </section>
+      <section className="p-sec">
+        <h2>Precisa de ajuda para escolher?</h2>
+        <p>
+          Mande uma foto do ambiente e as medidas pelo WhatsApp que a equipe da Luzcor sugere o tamanho e o modelo certos.
+          A Luzcor fica em Telêmaco Borba e entrega na obra em <a href="/iluminacao-ponta-grossa/">Ponta Grossa</a>,{' '}
+          <a href="/iluminacao-castro/">Castro</a>, <a href="/iluminacao-carambei/">Carambeí</a>, <a href="/iluminacao-tibagi/">Tibagi</a>,{' '}
+          <a href="/iluminacao-imbau/">Imbaú</a> e em <a href="/iluminacao-campos-gerais/">toda a região</a>. Para projetos
+          maiores, a <a href="/consultoria-de-iluminacao-em-telemaco-borba/">consultoria de iluminação</a> define a luz de cada ambiente.
+        </p>
+        <div className="p-cta">
+          <a className="btn" href={WA('Olá, Luzcor! Li o guia de lustres e quero ajuda para escolher uma peça.')} target="_blank" rel="noopener">Pedir ajuda pelo WhatsApp</a>
+        </div>
+      </section>
+      <section className="p-sec p-faq">
+        {GUIA_FAQ.map(([q, a]) => (
+          <div key={q}>
+            <h2>{q}</h2>
+            <p>{a}</p>
+          </div>
+        ))}
+      </section>
+    </Shell>
+  ),
+};
+
 /* ---------------- conteúdo ---------------- */
 const BASE = [
   {
@@ -692,6 +781,6 @@ const BASE = [
   },
 ];
 
-export const PAGES = [...BASE, REGIAO, ...CIDADES.map(cidadePage)];
+export const PAGES = [...BASE, REGIAO, GUIA, ...CIDADES.map(cidadePage)];
 
 export { SITE };

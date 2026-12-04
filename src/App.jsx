@@ -285,6 +285,7 @@ export const PAGES_NAV = [
   ['/parceria-com-eletricista-em-telemaco-borba/', 'Parceria com eletricistas'],
   ['/iluminacao-ponta-grossa/', 'Atendimento em Ponta Grossa'],
   ['/iluminacao-campos-gerais/', 'Cidades atendidas'],
+  ['/como-escolher-lustre-e-pendente/', 'Guia: lustres e pendentes'],
   ['/perguntas-frequentes/', 'Perguntas frequentes'],
 ];
 
