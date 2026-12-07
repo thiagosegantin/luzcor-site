@@ -262,7 +262,7 @@ function Arrival() {
             <span className="lbl gap">Redes</span>
             <a href={INSTAGRAM} target="_blank" rel="noopener">Instagram @luzcor.tb</a> · <a href={PINTEREST} target="_blank" rel="noopener">Pinterest</a>
             <span className="lbl gap">Avaliações</span>
-            <a href={REVIEWS} target="_blank" rel="noopener">Ler no Google</a>
+            <a href={REVIEWS} target="_blank" rel="noopener">★ 5,0 no Google · mais de 250 avaliações</a>
           </div>
         </address>
         <div className="visit-cta">
