@@ -83,8 +83,8 @@ function Hero() {
       </h1>
       <p className="hero-hello">Da escolha de uma lâmpada ao projeto completo, a gente ajuda você a encontrar a luz certa.</p>
       <div className="hero-cta">
-        <a className="btn" href="#colecao">Siga a luz</a>
-        <a className="btn btn-line" href={wa(WA_HELLO)} target="_blank" rel="noopener">Falar com a Luzcor</a>
+        <a className="btn" href={wa('Olá, Luzcor! Quero um orçamento. Posso mandar fotos, medidas ou o projeto por aqui?')} target="_blank" rel="noopener">Solicitar orçamento</a>
+        <a className="btn btn-line" href="#colecao">Conhecer a coleção</a>
       </div>
       <div className="hero-cue" aria-hidden="true">role devagar</div>
     </section>
