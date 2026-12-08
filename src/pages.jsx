@@ -425,6 +425,174 @@ const BASE = [
           </p>
           <a className="btn" href={WA('Olá, Luzcor! Preciso de uma peça sob medida para um projeto:')} target="_blank" rel="noopener">Pedir uma peça sob medida</a>
         </section>
+        <section className="p-sec">
+          <h2>Luminárias sob medida para Ponta Grossa e Campos Gerais</h2>
+          <p>
+            O ateliê fica em Telêmaco Borba, mas atende obras de <a href="/iluminacao-ponta-grossa/">Ponta Grossa</a>, Castro,
+            Carambeí, Tibagi e de toda a região. As medidas, o acabamento e a luz são definidos pelo WhatsApp, com o projeto ou
+            com fotos e medidas do ambiente, e a peça pronta é entregue na obra. Veja também o{' '}
+            <a href="/pendente-linear-sob-medida/">pendente linear sob medida</a>, o{' '}
+            <a href="/perfil-de-led-sob-medida/">perfil de LED sob medida</a> e os{' '}
+            <a href="/lustre-para-pe-direito-duplo/">lustres para pé-direito duplo</a>.
+          </p>
+        </section>
+      </Shell>
+    ),
+  },
+  {
+    path: 'pendente-linear-sob-medida/',
+    crumb: 'Pendente linear sob medida',
+    title: 'Pendente linear sob medida para mesa, ilha e bancada | Luzcor',
+    desc: 'Pendente linear de LED no comprimento exato da mesa, da ilha ou da bancada, feito no ateliê da Luzcor. Entrega em Ponta Grossa, Telêmaco Borba e Campos Gerais.',
+    service: { name: 'Pendente linear de LED sob medida', type: 'Fabricação de luminárias sob medida' },
+    body: () => (
+      <Shell
+        crumb="Pendente linear sob medida"
+        kicker="Ateliê Luzcor"
+        h1="Pendente linear sob medida para mesa, ilha e bancada"
+        lead="Mesa de 2,40 m, ilha de 3 metros, bancada fora do padrão: o pendente pronto quase nunca tem a medida certa. No ateliê da Luzcor, o pendente linear é feito no comprimento que o projeto pede."
+      >
+        <section className="p-sec">
+          <h2>Como definir o tamanho certo</h2>
+          <List items={[
+            ['Comprimento', 'Uma referência comum é o pendente ter cerca de dois terços do comprimento da mesa ou da ilha, sem passar das pontas.'],
+            ['Altura', 'Em geral, entre 70 e 90 cm acima do tampo, para iluminar sem atrapalhar a visão de quem está sentado.'],
+            ['Luz', 'Luz quente (2700K a 3000K) na mesa de jantar; neutra (3000K a 4000K) onde se cozinha ou se trabalha.'],
+            ['Facho', 'Luz só para baixo, ou para baixo e para cima, que também ilumina o teto e deixa o ambiente mais amplo.'],
+          ]} />
+        </section>
+        <section className="p-sec">
+          <h2>O que pode ser personalizado</h2>
+          <List items={[
+            ['Medida exata', 'Peça inteira, sem emendas aparentes na linha de luz.'],
+            ['Acabamento', 'Cor do perfil e tipo de difusor.'],
+            ['Dimerização', 'Para ajustar a intensidade conforme o momento.'],
+            ['Instalação', 'Altura dos cabos e posição da fonte definidas para o seu forro.'],
+          ]} />
+          <p>
+            Para linhas de luz embutidas no forro ou na marcenaria, veja o{' '}
+            <a href="/perfil-de-led-sob-medida/">perfil de LED sob medida</a>.
+          </p>
+        </section>
+        <EnvieProjeto origem="O projeto tem pendente linear sob medida." />
+        <AtendemosSuaObra />
+      </Shell>
+    ),
+  },
+  {
+    path: 'lustre-para-pe-direito-duplo/',
+    crumb: 'Lustre para pé-direito duplo',
+    title: 'Lustre para pé-direito duplo: como escolher | Luzcor',
+    desc: 'Tamanho, altura e tipo de lustre para salas e halls com pé-direito duplo. Peças prontas e composições sob medida, com entrega em Ponta Grossa e Campos Gerais.',
+    service: { name: 'Lustres e composições para pé-direito duplo', type: 'Venda e fabricação de luminárias' },
+    body: () => (
+      <Shell
+        crumb="Lustre para pé-direito duplo"
+        kicker="Iluminação decorativa"
+        h1="Lustre para pé-direito duplo: como escolher a peça certa"
+        lead="No pé-direito duplo, o lustre é a peça que dá escala ao ambiente. Pequeno demais, some no vazio; mal posicionado, ofusca quem está no mezanino. A Luzcor ajuda a escolher, entre peças prontas e composições feitas no ateliê."
+      >
+        <section className="p-sec">
+          <h2>Tamanho e altura</h2>
+          <List items={[
+            ['Diâmetro', 'Uma conta de referência: some a largura e o comprimento do ambiente em metros e use o resultado em centímetros. Uma sala de 5 m por 6 m pede uma peça de cerca de 110 cm.'],
+            ['Altura do lustre', 'Em pé-direito duplo, peças verticais ou em cascata ocupam melhor o vão do que uma peça baixa e larga.'],
+            ['Altura de instalação', 'A base da peça costuma ficar acima da altura do mezanino ou, no mínimo, a cerca de 2,10 m do piso onde se circula.'],
+          ]} />
+        </section>
+        <section className="p-sec">
+          <h2>O que levar em conta além da beleza</h2>
+          <List items={[
+            ['Manutenção', 'Prefira lâmpadas de longa duração e pense em como a peça será limpa e alcançada.'],
+            ['Ofuscamento', 'Quem olha do mezanino vê o lustre de cima: lâmpadas aparentes podem incomodar.'],
+            ['Luz complementar', 'O lustre decora; arandelas, perfis indiretos e spots completam a luz do ambiente.'],
+            ['Peso e fixação', 'O teto precisa de ponto preparado para o peso da peça.'],
+          ]} />
+          <p>
+            Quando nenhuma peça pronta tem a escala certa, o <a href="/atelie-luminarias-sob-medida/">ateliê da Luzcor</a> produz
+            uma composição para o vão. Veja também o <a href="/como-escolher-lustre-e-pendente/">guia de lustres e pendentes</a>.
+          </p>
+        </section>
+        <EnvieProjeto origem="O projeto tem pé-direito duplo." />
+        <AtendemosSuaObra />
+      </Shell>
+    ),
+  },
+  {
+    path: 'iluminacao-de-fachada/',
+    crumb: 'Iluminação de fachada',
+    title: 'Iluminação de fachada residencial e comercial | Luzcor',
+    desc: 'Projetores, arandelas, balizadores e fitas de LED para fachadas, jardins e muros, com orientação técnica. Telêmaco Borba, Ponta Grossa e Campos Gerais.',
+    service: { name: 'Iluminação de fachadas e áreas externas', type: 'Venda e consultoria de iluminação' },
+    body: () => (
+      <Shell
+        crumb="Iluminação de fachada"
+        kicker="Áreas externas"
+        h1="Iluminação de fachada para casas e empresas"
+        lead="A fachada é a primeira impressão de uma casa ou de um negócio, e à noite quem define essa impressão é a luz. A Luzcor fornece as peças e orienta a composição, para casas, lojas e empresas de Telêmaco Borba, Ponta Grossa e região."
+      >
+        <section className="p-sec">
+          <h2>As peças mais usadas em fachadas</h2>
+          <List items={[
+            ['Projetores e espetos', 'Para destacar paredes, texturas, colunas e árvores, de baixo para cima.'],
+            ['Arandelas', 'Para marcar a entrada e os muros, com facho para cima, para baixo ou nos dois sentidos.'],
+            ['Balizadores', 'Para caminhos, escadas e degraus, com luz baixa que guia sem ofuscar.'],
+            ['Fitas e perfis de LED', 'Para linhas de luz em beirais, marquises, muros e letreiros.'],
+          ]} />
+        </section>
+        <section className="p-sec">
+          <h2>O que observar antes de comprar</h2>
+          <List items={[
+            ['Proteção contra água e poeira', 'Para área externa, procure peças com grau de proteção IP65 ou maior; em espetos de jardim, IP67.'],
+            ['Temperatura de cor', 'Luz quente (2700K a 3000K) valoriza madeira, pedra e jardins; em fachadas comerciais, a luz neutra também funciona bem.'],
+            ['Facho', 'Facho fechado desenha linhas e destaca detalhes; facho aberto lava a parede inteira.'],
+            ['Comando', 'Sensor de presença, fotocélula ou programador para acender e apagar sozinho.'],
+          ]} />
+          <p>
+            Para um estudo completo da fachada, conheça a{' '}
+            <a href="/consultoria-de-iluminacao-em-telemaco-borba/">consultoria e o projeto luminotécnico</a>. Para lojas e
+            empresas, veja também a <a href="/iluminacao-comercial/">iluminação comercial</a>.
+          </p>
+        </section>
+        <EnvieProjeto origem="O projeto é de iluminação de fachada." />
+        <AtendemosSuaObra />
+      </Shell>
+    ),
+  },
+  {
+    path: 'iluminacao-comercial/',
+    crumb: 'Iluminação comercial',
+    title: 'Iluminação comercial para lojas, clínicas e escritórios | Luzcor',
+    desc: 'Iluminação para lojas, vitrines, clínicas, escritórios e restaurantes: peças, material elétrico e consultoria num fornecedor só. Telêmaco Borba, Ponta Grossa e região.',
+    service: { name: 'Iluminação comercial', type: 'Venda e consultoria de iluminação comercial' },
+    body: () => (
+      <Shell
+        crumb="Iluminação comercial"
+        kicker="Para empresas"
+        h1="Iluminação comercial para lojas, clínicas e escritórios"
+        lead="No comércio, a luz faz parte da venda: mostra o produto, conduz o cliente e cuida de quem trabalha ali o dia todo. A Luzcor fornece a iluminação e o material elétrico do ponto comercial e orienta cada ambiente."
+      >
+        <section className="p-sec">
+          <h2>Cada negócio pede uma luz</h2>
+          <List items={[
+            ['Lojas e vitrines', 'Trilhos e spots direcionáveis para destacar produtos, com IRC alto para mostrar as cores como elas são.'],
+            ['Clínicas e consultórios', 'Luz uniforme e confortável na recepção e luz neutra, sem sombras, onde se atende.'],
+            ['Escritórios', 'Painéis e perfis de LED sem ofuscamento nas telas, com luz neutra para trabalhar.'],
+            ['Restaurantes e cafés', 'Luz quente e pontual sobre as mesas, que convida a ficar.'],
+            ['Fachadas e letreiros', <>A marca visível à noite. Veja a <a href="/iluminacao-de-fachada/">iluminação de fachada</a>.</>],
+          ]} />
+        </section>
+        <section className="p-sec">
+          <h2>Por que comprar a iluminação e a elétrica juntas</h2>
+          <List items={[
+            ['Um pedido só', 'Luminárias, perfis, fitas, drivers, fios, disjuntores e interruptores no mesmo orçamento.'],
+            ['Economia de energia', 'LED bem especificado reduz a conta de luz de quem fica aberto o dia todo.'],
+            ['Peças sob medida', <>Quando o espaço pede uma linha de luz ou um pendente fora do padrão, o <a href="/atelie-luminarias-sob-medida/">ateliê</a> produz.</>],
+            ['Consultoria', <>Apoio na definição dos pontos de luz com a <a href="/consultoria-de-iluminacao-em-telemaco-borba/">consultoria de iluminação</a>.</>],
+          ]} />
+        </section>
+        <EnvieProjeto origem="O projeto é de um espaço comercial." />
+        <AtendemosSuaObra />
       </Shell>
     ),
   },
@@ -599,6 +767,12 @@ const BASE = [
             Ponta Grossa tem inverno frio e dias curtos, e a casa passa boa parte do tempo com a luz acesa. Nos ambientes de estar,
             prefira luz quente (2700K a 3000K) em vários pontos baixos, como arandelas, abajures e perfis indiretos, em vez de uma
             única luz forte no centro do teto. Na cozinha e no escritório, use luz neutra (4000K) onde se trabalha.
+          </p>
+          <p>
+            Guias para a sua obra: <a href="/pendente-linear-sob-medida/">pendente linear sob medida</a>,{' '}
+            <a href="/lustre-para-pe-direito-duplo/">lustre para pé-direito duplo</a>,{' '}
+            <a href="/iluminacao-de-fachada/">iluminação de fachada</a> e{' '}
+            <a href="/iluminacao-comercial/">iluminação comercial</a>.
           </p>
         </section>
         <section className="p-sec p-faq">
