@@ -56,7 +56,7 @@ const storeLd = {
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Iluminação e material elétrico', itemListElement: PRODUCTS.map((p) => ({ '@type': 'OfferCatalog', name: p.name, description: p.text })) },
 };
 
-const head = ({ t, d, url, ld, css, extra = '' }) => `<!DOCTYPE html>
+const head = ({ t, d, url, ld, css, extra = '', img }) => `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -74,9 +74,7 @@ const head = ({ t, d, url, ld, css, extra = '' }) => `<!DOCTYPE html>
 <meta property="og:title" content="${t}">
 <meta property="og:description" content="${d}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${PHOTO}">
-<meta property="og:image:width" content="1500">
-<meta property="og:image:height" content="750">
+${img ? `<meta property="og:image" content="${img}">\n<meta property="og:image:width" content="720">\n<meta property="og:image:height" content="720">` : `<meta property="og:image" content="${PHOTO}">\n<meta property="og:image:width" content="1500">\n<meta property="og:image:height" content="750">`}
 <meta name="twitter:card" content="summary_large_image">
 ${extra}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
@@ -155,7 +153,7 @@ const homeLd = {
     if (p.itemList) graph.push({ '@type': 'ItemList', name: 'Lustres e pendentes à pronta entrega', numberOfItems: p.itemList.length, itemListElement: p.itemList.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: SITE + it.path })) });
     if (p.faqItems) graph.push({ '@type': 'FAQPage', mainEntity: p.faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     if (p.faq) graph.push({ '@type': 'FAQPage', mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
-    let html = `${head({ t: p.title, d: p.desc.replace(/"/g, '&quot;'), url, ld: { '@context': 'https://schema.org', '@graph': graph }, css: `<link rel="stylesheet" href="${subCss}">`, extra: `${icons}\n${preload.split('\n').filter((l) => /cardo|montserrat/.test(l)).join('\n')}` })}
+    let html = `${head({ t: p.title, d: p.desc.replace(/"/g, '&quot;'), img: p.image ? SITE + p.image : undefined, url, ld: { '@context': 'https://schema.org', '@graph': graph }, css: `<link rel="stylesheet" href="${subCss}">`, extra: `${icons}\n${preload.split('\n').filter((l) => /cardo|montserrat/.test(l)).join('\n')}` })}
 <body>
 ${p.html}
 </body>
@@ -172,7 +170,7 @@ ${p.html}
   copyFileSync('assets-fonte/favicon.png', 'docs/favicon.png');
   const urls = [SITE, ...pages.filter((p) => !p.private).map((p) => SITE + p.path)];
   writeFileSync('docs/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
-  writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>2026-12-01</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}\n</urlset>\n`);
+  writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}\n</urlset>\n`);
   writeFileSync('docs/llms.txt', `# Luzcor Iluminação
 
 > Loja de iluminação e material elétrico em Telêmaco Borba, Paraná, que atende Ponta Grossa e toda a região dos Campos Gerais. Tem produtos do essencial ao exclusivo, um ateliê que produz luminárias sob medida e consultoria de iluminação para arquitetos e seus clientes.

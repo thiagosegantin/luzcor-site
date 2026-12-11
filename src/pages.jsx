@@ -992,13 +992,14 @@ function PeBadges({ it }) {
       {it.superOferta ? <span className="pe-tag pe-hot">Super oferta</span> : (it.de || it.variantes) && <span className="pe-tag pe-off">Oferta</span>}
       {it.ultima && <span className="pe-tag pe-last">Última peça</span>}
       {it.autoral && <span className="pe-tag pe-aut">Autoral · Ateliê Luzcor</span>}
+      {it.skp && <span className="pe-tag pe-3d">Bloco 3D</span>}
     </div>
   );
 }
 
 function PeCard({ it }) {
   return (
-    <li className="pe-card">
+    <li className="pe-card" data-q={`${it.nome} ${it.colecao} ${it.acabamento} ${it.codigo} ${it.desc}`.toLowerCase()} data-3d={it.skp ? '1' : undefined}>
       <a href={`/pronta-entrega/${it.slug}/`}>
         <figure><img src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}, ${it.desc.split('.')[0].toLowerCase()}`} width="720" height="720" loading="lazy" /></figure>
         <PeBadges it={it} />
@@ -1009,6 +1010,8 @@ function PeCard({ it }) {
     </li>
   );
 }
+
+const PE_JS = `(function(){var b=document.getElementById('pe-busca'),t=document.getElementById('pe-3d'),n=document.getElementById('pe-none');function f(){var q=(b.value||'').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim(),o=t.checked,c=0;document.querySelectorAll('.pe-card').forEach(function(e){var s=e.getAttribute('data-q').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');var v=(!q||q.split(/\\s+/).every(function(w){return s.indexOf(w)>-1}))&&(!o||e.hasAttribute('data-3d'));e.hidden=!v;if(v)c++});document.querySelectorAll('.pe-sec').forEach(function(s){s.hidden=!s.querySelector('.pe-card:not([hidden])')});n.hidden=c>0}b.addEventListener('input',f);t.addEventListener('change',f)})();`;
 
 const PE_INDEX = {
   path: 'pronta-entrega/',
@@ -1027,6 +1030,12 @@ const PE_INDEX = {
       <nav className="pe-chips" aria-label="Coleções">
         {PE.colecoes.map((c) => <a key={c} href={`#${PE_SLUG(c)}`}>{c} <span>{PE_ITENS.filter((i) => i.colecao === c).length}</span></a>)}
       </nav>
+      <div className="pe-tools">
+        <input id="pe-busca" type="search" placeholder="Buscar: dourado, globo, cristal, código…" aria-label="Buscar peça" />
+        <label className="pe-3dtoggle"><input id="pe-3d" type="checkbox" /> Só peças com bloco 3D (SketchUp)</label>
+      </div>
+      <p className="pe-none" id="pe-none" hidden>Nenhuma peça encontrada. <a href={WA('Olá, Luzcor! Procuro uma peça que não achei na pronta entrega:')} target="_blank" rel="noopener">Pergunte no WhatsApp</a>: pode estar chegando ou sair no ateliê.</p>
+      <p className="pe-note">Arquiteto: {PE_ITENS.filter((i) => i.skp).length} peças têm bloco 3D para SketchUp (.skp). Baixe na página da peça e coloque no projeto do cliente a mesma luminária que está na loja.</p>
       <p className="pe-note">Ofertas de dezembro: o valor riscado é o preço anterior. Estoque da loja, sujeito à disponibilidade. Clique na peça para ver a ficha completa.</p>
       {PE.colecoes.map((c) => (
         <section key={c} className="pe-sec" id={PE_SLUG(c)} aria-labelledby={'t-' + PE_SLUG(c)}>
@@ -1044,6 +1053,7 @@ const PE_INDEX = {
           <a className="btn btn-line" href="/atelie-luminarias-sob-medida/">Precisa de outra medida? Ateliê sob medida</a>
         </div>
       </section>
+      <script dangerouslySetInnerHTML={{ __html: PE_JS }} />
     </Shell>
   ),
 };
@@ -1055,8 +1065,9 @@ const peProduct = (it) => {
     path: `pronta-entrega/${it.slug}/`,
     crumb: it.nome,
     parent: ['pronta-entrega/', 'Pronta entrega'],
-    title: `${it.nome} à pronta entrega · ${it.colecao} | Luzcor`,
-    desc: `${it.nome} à pronta entrega na Luzcor, ${preco}. ${it.desc} Medidas: ${it.medidas}. Retire em Telêmaco Borba ou receba em Ponta Grossa e região.`.slice(0, 300),
+    title: (`${it.nome} à pronta entrega · ${it.colecao} | Luzcor`.length > 68 ? `${it.nome} à pronta entrega | Luzcor` : `${it.nome} à pronta entrega · ${it.colecao} | Luzcor`),
+    desc: (() => { const a = `${it.nome} por ${preco} na Luzcor. ${it.desc.split('. ')[0].replace(/\.$/, '')}.`; const b = ' Pronta entrega em Telêmaco Borba e região.'; return (a + b).length <= 160 ? a + b : a.slice(0, 157).replace(/\s\S*$/, '') + '…'; })(),
+    image: `pronta-entrega/fotos/${it.foto}`,
     product: it,
     body: () => (
       <Shell wide head={false} crumb={it.nome} parent={['/pronta-entrega/', 'Pronta entrega']}>
@@ -1078,8 +1089,16 @@ const peProduct = (it) => {
             </dl>
             <div className="p-cta">
               <a className="btn" href={WA(peMsg(it))} target="_blank" rel="noopener">Quero esta peça</a>
-              <a className="btn btn-line" href="/pronta-entrega/">Ver todas as peças</a>
+              <a className="btn btn-line" href={'https://wa.me/?text=' + encodeURIComponent(`${it.nome}, à pronta entrega na Luzcor: https://www.luzcor.com.br/pronta-entrega/${it.slug}/`)} target="_blank" rel="noopener">Enviar para alguém</a>
             </div>
+            {it.skp && (
+              <div className="pe-skp">
+                <p className="chap-label">Para o arquiteto</p>
+                <p>Bloco 3D desta peça para SketchUp (arquivo .skp). Abre no 3D Warehouse; baixe e arraste para o projeto do cliente.</p>
+                <a className="btn btn-line" href={it.skp} target="_blank" rel="noopener">Baixar bloco 3D (SketchUp)</a>
+              </div>
+            )}
+            <p className="pe-back"><a href="/pronta-entrega/">← Ver todas as peças à pronta entrega</a></p>
           </div>
         </article>
         {outros.length > 0 && (
