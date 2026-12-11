@@ -4,6 +4,7 @@
 import { build } from 'esbuild';
 import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
+const PE = JSON.parse(readFileSync('./src/pronta-entrega.json', 'utf8'));
 import { FAQ, PRODUCTS, CITIES, ADDRESS, SITE, INSTAGRAM, PINTEREST, PHONE_TEL, MAPS } from './src/data.js';
 
 const req = createRequire(import.meta.url);
@@ -141,13 +142,20 @@ const homeLd = {
     const url = SITE + p.path;
     const graph = [
       { '@type': 'WebPage', '@id': url + '#pagina', url, name: p.title, description: p.desc, inLanguage: 'pt-BR', isPartOf: { '@id': SITE + '#site' }, about: { '@id': STORE_ID }, primaryImageOfPage: PHOTO },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: SITE }, { '@type': 'ListItem', position: 2, name: p.crumb, item: url }] },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Início', item: SITE }, ...(p.parent ? [{ '@type': 'ListItem', position: 2, name: p.parent[1], item: SITE + p.parent[0] }] : []), { '@type': 'ListItem', position: p.parent ? 3 : 2, name: p.crumb, item: url }] },
       { ...storeLd },
     ];
     if (p.service && !p.private) graph.push({ '@type': 'Service', name: p.service.name, serviceType: p.service.type, provider: { '@id': STORE_ID }, areaServed: storeLd.areaServed, url });
+    if (p.product) {
+      const it = p.product, img = SITE + 'pronta-entrega/fotos/' + it.foto;
+      graph[0].primaryImageOfPage = img;
+      const offer = (por, name) => ({ '@type': 'Offer', ...(name ? { name } : {}), price: por.toFixed(2), priceCurrency: 'BRL', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', url, seller: { '@id': STORE_ID } });
+      graph.push({ '@type': 'Product', name: it.nome, description: it.desc + (it.medidas ? ' Medidas: ' + it.medidas + '.' : ''), image: img, ...(it.codigo ? { sku: it.codigo } : {}), category: 'Iluminação decorativa > ' + it.colecao, color: it.acabamento, brand: { '@type': 'Brand', name: 'Luzcor' }, offers: it.variantes ? it.variantes.map((v) => offer(v.por, v.rot)) : offer(it.por) });
+    }
+    if (p.itemList) graph.push({ '@type': 'ItemList', name: 'Lustres e pendentes à pronta entrega', numberOfItems: p.itemList.length, itemListElement: p.itemList.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: SITE + it.path })) });
     if (p.faqItems) graph.push({ '@type': 'FAQPage', mainEntity: p.faqItems.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
     if (p.faq) graph.push({ '@type': 'FAQPage', mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
-    let html = `${head({ t: p.title, d: p.desc, url, ld: { '@context': 'https://schema.org', '@graph': graph }, css: `<link rel="stylesheet" href="${subCss}">`, extra: `${icons}\n${preload.split('\n').filter((l) => /cardo|montserrat/.test(l)).join('\n')}` })}
+    let html = `${head({ t: p.title, d: p.desc.replace(/"/g, '&quot;'), url, ld: { '@context': 'https://schema.org', '@graph': graph }, css: `<link rel="stylesheet" href="${subCss}">`, extra: `${icons}\n${preload.split('\n').filter((l) => /cardo|montserrat/.test(l)).join('\n')}` })}
 <body>
 ${p.html}
 </body>
@@ -158,6 +166,8 @@ ${p.html}
   }
 
   copyFileSync('assets-fonte/destino.jpg', 'docs/fachada-luzcor.jpg');
+  mkdirSync('docs/pronta-entrega/fotos', { recursive: true });
+  for (const f of readdirSync('assets-fonte/pronta-entrega')) copyFileSync('assets-fonte/pronta-entrega/' + f, (f.endsWith('.pdf') ? 'docs/pronta-entrega/' : 'docs/pronta-entrega/fotos/') + f);
   copyFileSync('assets-fonte/logo-light.png', 'docs/logo-luzcor.png');
   copyFileSync('assets-fonte/favicon.png', 'docs/favicon.png');
   const urls = [SITE, ...pages.filter((p) => !p.private).map((p) => SITE + p.path)];
@@ -186,6 +196,10 @@ ${pages.filter((p) => !p.private).map((p) => `- [${p.title.split(' | ')[0]}](${S
 
 ## Produtos
 ${PRODUCTS.map((p) => `- ${p.name}: ${p.text}`).join('\n')}
+
+## Lustres e pendentes à pronta entrega
+Peças decorativas em estoque na loja, com preço (ofertas de dezembro de 2026). Catálogo completo: ${SITE}pronta-entrega/
+${PE.itens.map((it) => `- [${it.nome}](${SITE}pronta-entrega/${it.slug}/) (${it.colecao}): ${it.desc}${it.medidas ? ' Medidas: ' + it.medidas + '.' : ''} ${it.variantes ? it.variantes.map((v) => v.rot + ' R$ ' + v.por.toFixed(2).replace('.', ',')).join(' / ') : 'R$ ' + it.por.toFixed(2).replace('.', ',')}`).join('\n')}
 
 ## Perguntas frequentes
 ${FAQ.map((f) => `### ${f.q}\n${f.a}`).join('\n\n')}

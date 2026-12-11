@@ -5,6 +5,7 @@ import storeImg from '../assets-fonte/destino.jpg';
 import { Footer } from './App.jsx';
 import { Expositor } from './expositor.jsx';
 import { CIDADES } from './cidades.js';
+import PE from './pronta-entrega.json';
 import { ADDRESS, CITIES, EMAIL, FAQ, HOURS, MAPS, PHONE_TXT, PHONE_TEL, REVIEWS, ROOMS, SITE, wa } from './data.js';
 
 const WA = (m) => wa(m || 'Olá, Luzcor! Vim pelo site e gostaria de atendimento.');
@@ -16,6 +17,7 @@ function Header() {
         <img src={logoLight} alt="Luzcor Iluminação" width="407" height="104" />
       </a>
       <nav aria-label="Principal">
+        <a href="/pronta-entrega/">Pronta entrega</a>
         <a href="/luzcor-iluminacao-variedade-de-produtos/">Produtos</a>
         <a href="/atelie-luminarias-sob-medida/">Ateliê</a>
         <a href="/consultoria-de-iluminacao-em-telemaco-borba/">Consultoria</a>
@@ -51,19 +53,19 @@ function Visit() {
   );
 }
 
-function Shell({ crumb, h1, kicker, lead, children }) {
+function Shell({ crumb, h1, kicker, lead, children, wide, parent, head = true }) {
   return (
     <>
       <Header />
-      <main className="p-main">
+      <main className={wide ? 'p-main p-wide' : 'p-main'}>
         <nav className="p-crumb" aria-label="Você está em">
-          <a href="/">Início</a> <span aria-hidden="true">/</span> <span>{crumb}</span>
+          <a href="/">Início</a> <span aria-hidden="true">/</span> {parent && <><a href={parent[0]}>{parent[1]}</a> <span aria-hidden="true">/</span> </>}<span>{crumb}</span>
         </nav>
-        <header className="p-head">
+        {head && <header className="p-head">
           <p className="chap-label">{kicker}</p>
           <h1>{h1}</h1>
           <p className="p-lead">{lead}</p>
-        </header>
+        </header>}
         {children}
         <Visit />
       </main>
@@ -955,6 +957,142 @@ const BASE = [
   },
 ];
 
-export const PAGES = [...BASE, REGIAO, GUIA, ...CIDADES.map(cidadePage)];
+
+/* ---------------- Pronta entrega: catálogo da loja (gerado a partir do catálogo em PDF) ---------------- */
+const PE_ITENS = PE.itens;
+const PE_SLUG = (c) => c.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const brl = (v) => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const peMin = (it) => (it.variantes ? Math.min(...it.variantes.map((v) => v.por)) : it.por);
+const peMsg = (it) => `Olá, Luzcor! Vi no site e tenho interesse na peça ${it.nome}${it.codigo ? ` (cód. ${it.codigo})` : ''}, ${it.variantes ? 'a partir de ' + brl(peMin(it)) : 'por ' + brl(it.por)}. Ainda está disponível?`;
+const PE_INTRO = {
+  'LED contemporâneo': 'Fitas e laços de luz contínua, com desenho escultural.',
+  'Anéis e geometrias': 'Anéis, quadrados e hexágonos de luz para pé-direito alto e composições gráficas.',
+  'Globos e jabuticabas': 'Globos de vidro leitoso, âmbar, fumê ou transparente, em estruturas lineares, radiais e moleculares.',
+  'Lineares, perfis e spots': 'Réguas, perfis e spots para mesas compridas, bancadas e luz de destaque.',
+  'Pendentes de bancada': 'Peças individuais para bancadas, ilhas e cabeceiras, sozinhas ou em sequência.',
+  'Cristal e vidro artístico': 'Peças-joia em cristal acrílico, vidro com bolhas e metal espelhado.',
+  'Fibras naturais': 'Bambu e fibras trançadas para luz filtrada e ambientes acolhedores.',
+  'Industrial e rústico': 'Cúpulas metálicas, telas aramadas, corda e lâmpadas de filamento aparentes.',
+  'Infantil': 'Peças lúdicas para quartos de criança.',
+};
+
+function PePrice({ it, big }) {
+  const cls = big ? 'pe-price pe-big' : 'pe-price';
+  if (it.variantes) return (
+    <div className={cls}>{it.variantes.map((v) => (
+      <p key={v.rot}><span className="pe-var">{v.rot}</span> {v.de && <s>{brl(v.de)}</s>} <b>{brl(v.por)}</b></p>
+    ))}</div>
+  );
+  return <div className={cls}><p>{it.de && <s>{brl(it.de)}</s>} <b>{brl(it.por)}</b></p></div>;
+}
+
+function PeBadges({ it }) {
+  return (
+    <div className="pe-tags">
+      {it.superOferta ? <span className="pe-tag pe-hot">Super oferta</span> : (it.de || it.variantes) && <span className="pe-tag pe-off">Oferta</span>}
+      {it.ultima && <span className="pe-tag pe-last">Última peça</span>}
+      {it.autoral && <span className="pe-tag pe-aut">Autoral · Ateliê Luzcor</span>}
+    </div>
+  );
+}
+
+function PeCard({ it }) {
+  return (
+    <li className="pe-card">
+      <a href={`/pronta-entrega/${it.slug}/`}>
+        <figure><img src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}, ${it.desc.split('.')[0].toLowerCase()}`} width="720" height="720" loading="lazy" /></figure>
+        <PeBadges it={it} />
+        <h3>{it.nome}</h3>
+        <p className="pe-med">{it.medidas.split(' · ')[0]}</p>
+        <PePrice it={it} />
+      </a>
+    </li>
+  );
+}
+
+const PE_INDEX = {
+  path: 'pronta-entrega/',
+  crumb: 'Pronta entrega',
+  title: 'Lustres e pendentes à pronta entrega em Telêmaco Borba | Luzcor',
+  desc: `${PE_ITENS.length} lustres e pendentes à pronta entrega na Luzcor, com fotos, medidas e preço. Retire na loja em Telêmaco Borba ou receba na obra em Ponta Grossa e região.`,
+  itemList: PE_ITENS.map((it) => ({ name: it.nome, path: `pronta-entrega/${it.slug}/` })),
+  body: () => (
+    <Shell
+      wide
+      crumb="Pronta entrega"
+      kicker="Pronta entrega · iluminação decorativa"
+      h1="Lustres e pendentes à pronta entrega"
+      lead={`${PE_ITENS.length} peças decorativas que estão na loja agora, com medidas e preço. Retire no showroom em Telêmaco Borba ou receba na obra em Ponta Grossa, Castro, Tibagi e em toda a região.`}
+    >
+      <nav className="pe-chips" aria-label="Coleções">
+        {PE.colecoes.map((c) => <a key={c} href={`#${PE_SLUG(c)}`}>{c} <span>{PE_ITENS.filter((i) => i.colecao === c).length}</span></a>)}
+      </nav>
+      <p className="pe-note">Ofertas de dezembro: o valor riscado é o preço anterior. Estoque da loja, sujeito à disponibilidade. Clique na peça para ver a ficha completa.</p>
+      {PE.colecoes.map((c) => (
+        <section key={c} className="pe-sec" id={PE_SLUG(c)} aria-labelledby={'t-' + PE_SLUG(c)}>
+          <h2 id={'t-' + PE_SLUG(c)}>{c}</h2>
+          <p className="pe-intro">{PE_INTRO[c]}</p>
+          <ul className="pe-grid">{PE_ITENS.filter((i) => i.colecao === c).map((it) => <PeCard key={it.slug} it={it} />)}</ul>
+        </section>
+      ))}
+      <section className="p-destaque pe-end">
+        <p className="chap-label">Catálogo completo</p>
+        <h2>Leve o catálogo com você</h2>
+        <p>Todas as peças com foto, medidas, código e preço, num PDF para mandar ao cliente ou levar para a obra.</p>
+        <div className="p-cta">
+          <a className="btn" href="/pronta-entrega/catalogo-luzcor-pronta-entrega.pdf" download>Baixar catálogo em PDF</a>
+          <a className="btn btn-line" href="/atelie-luminarias-sob-medida/">Precisa de outra medida? Ateliê sob medida</a>
+        </div>
+      </section>
+    </Shell>
+  ),
+};
+
+const peProduct = (it) => {
+  const outros = PE_ITENS.filter((o) => o.colecao === it.colecao && o.slug !== it.slug).slice(0, 4);
+  const preco = it.variantes ? 'a partir de ' + brl(peMin(it)) : brl(it.por);
+  return {
+    path: `pronta-entrega/${it.slug}/`,
+    crumb: it.nome,
+    parent: ['pronta-entrega/', 'Pronta entrega'],
+    title: `${it.nome} à pronta entrega · ${it.colecao} | Luzcor`,
+    desc: `${it.nome} à pronta entrega na Luzcor, ${preco}. ${it.desc} Medidas: ${it.medidas}. Retire em Telêmaco Borba ou receba em Ponta Grossa e região.`.slice(0, 300),
+    product: it,
+    body: () => (
+      <Shell wide head={false} crumb={it.nome} parent={['/pronta-entrega/', 'Pronta entrega']}>
+        <article className="pe-prod">
+          <figure className="pe-photo"><img src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}: ${it.desc}`} width="720" height="720" /></figure>
+          <div>
+            <p className="chap-label">{it.colecao} · pronta entrega</p>
+            <h1>{it.nome}</h1>
+            <PeBadges it={it} />
+            <p className="p-lead">{it.desc}</p>
+            <PePrice it={it} big />
+            <dl className="pe-spec">
+              {it.codigo && <><dt>Código</dt><dd>{it.codigo}</dd></>}
+              {it.medidas && <><dt>Medidas</dt><dd>{it.medidas}</dd></>}
+              <dt>Luz</dt><dd>{it.luz}</dd>
+              <dt>Acabamento</dt><dd>{it.acabamento}</dd>
+              {it.potencia && <><dt>Potência</dt><dd>{it.potencia}</dd></>}
+              <dt>Entrega</dt><dd>Pronta entrega: retire na loja em Telêmaco Borba ou receba na obra em Ponta Grossa e região.</dd>
+            </dl>
+            <div className="p-cta">
+              <a className="btn" href={WA(peMsg(it))} target="_blank" rel="noopener">Quero esta peça</a>
+              <a className="btn btn-line" href="/pronta-entrega/">Ver todas as peças</a>
+            </div>
+          </div>
+        </article>
+        {outros.length > 0 && (
+          <section className="pe-sec">
+            <h2>Mais da coleção {it.colecao}</h2>
+            <ul className="pe-grid">{outros.map((o) => <PeCard key={o.slug} it={o} />)}</ul>
+          </section>
+        )}
+      </Shell>
+    ),
+  };
+};
+
+export const PAGES = [...BASE, PE_INDEX, ...PE_ITENS.map(peProduct), REGIAO, GUIA, ...CIDADES.map(cidadePage)];
 
 export { SITE };

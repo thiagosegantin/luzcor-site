@@ -54,7 +54,7 @@ function useLife() {
 
 function Nav() {
   const [open, setOpen] = useState(false);
-  const links = [['#colecao', 'Coleção'], ['#atelie', 'Ateliê'], ['#consultoria', 'Consultoria'], ['#arquitetos', 'Arquitetos'], ['#visite', 'Visite']];
+  const links = [['/pronta-entrega/', 'Pronta entrega'], ['#colecao', 'Coleção'], ['#atelie', 'Ateliê'], ['#consultoria', 'Consultoria'], ['#arquitetos', 'Arquitetos'], ['#visite', 'Visite']];
   return (
     <header className="nav" data-open={open ? '' : undefined}>
       <a href="#inicio" className="nav-logo" aria-label="Luzcor Iluminação, início">
@@ -149,6 +149,7 @@ function Collection() {
       </ul>
       <p className="also">
         E também plafons, abajures, luminárias de mesa e de piso, lâmpadas, fitas e fontes de LED, interruptores, tomadas e todo o material elétrico da obra.{' '}
+        <a href="/pronta-entrega/">Veja os lustres e pendentes à pronta entrega, com medidas e preço.</a>{' '}
         <a href={wa('Olá, Luzcor! Estou procurando uma peça específica:')} target="_blank" rel="noopener">Procurando uma peça específica? Pergunte.</a>
       </p>
     </section>
@@ -276,6 +277,7 @@ function Arrival() {
 }
 
 export const PAGES_NAV = [
+  ['/pronta-entrega/', 'Lustres e pendentes à pronta entrega'],
   ['/luzcor-iluminacao-variedade-de-produtos/', 'Luminárias e material elétrico'],
   ['/atelie-luminarias-sob-medida/', 'Luminárias sob medida'],
   ['/consultoria-de-iluminacao-em-telemaco-borba/', 'Consultoria e projeto luminotécnico'],
