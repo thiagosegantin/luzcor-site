@@ -27,6 +27,7 @@
    "autoral": false,
    "foto": "tamis-duplo.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/cdccc543-de7b-4af5-8c38-e1bdadd10c0e",
+   "ref": "Nordecor Tamis 2 módulos (preto)",
    "de": 1290,
    "por": 990
   },
@@ -46,6 +47,7 @@
    "autoral": false,
    "foto": "kile.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/61f48323-5e76-4e7d-b101-a9b8689e076d",
+   "ref": "Nordecor Kile Cristal 2342 (preto)",
    "de": 1999,
    "por": 949.9
   },
@@ -65,6 +67,7 @@
    "autoral": false,
    "foto": "missa-62w.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/a0cc5b1b-c948-44ac-8942-80f64846f3c2",
+   "ref": "Nordecor Misa 2086 (marrom)",
    "de": 1216,
    "por": 959.9
   },
@@ -84,6 +87,7 @@
    "autoral": false,
    "foto": "missa-40w.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/432621e5-0635-49cb-ae88-679527d6291c",
+   "ref": "Nordecor Musi 2085 (marrom) — mesma família da Misa",
    "de": 890,
    "por": 690
   },
@@ -103,6 +107,7 @@
    "autoral": false,
    "foto": "bie.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/7033ac33-3d93-4f65-a5f4-d2a43126a56e",
+   "ref": "Nordecor Bie",
    "de": 1290,
    "por": 890
   },
@@ -122,6 +127,7 @@
    "autoral": false,
    "foto": "ladja.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f411e5bb-3f3e-42e6-b874-32aab3a3a206",
+   "ref": "Nordecor Ladja Uno 2331 (preto)",
    "de": 690,
    "por": 429.9
   },
@@ -141,6 +147,7 @@
    "autoral": false,
    "foto": "aspiral.jpg",
    "skp": "",
+   "ref": "",
    "de": 1290,
    "por": 959.9
   },
@@ -160,6 +167,7 @@
    "autoral": false,
    "foto": "ivair.jpg",
    "skp": "",
+   "ref": "Nordecor Ivair Ori 2178 (branco)",
    "de": 1290,
    "por": 990
   },
@@ -179,6 +187,7 @@
    "autoral": false,
    "foto": "lon.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/995dc402-aec3-45fc-8325-a9fbd44bb68e",
+   "ref": "Nordecor Lon Uno (dourado)",
    "de": 690,
    "por": 420
   },
@@ -198,6 +207,7 @@
    "autoral": false,
    "foto": "tep-58w.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/0d3907ee-67ca-4d3f-b23a-0fa5e6863a2c",
+   "ref": "Nordecor Tep 2083 (marrom)",
    "de": 1399,
    "por": 890
   },
@@ -217,6 +227,7 @@
    "autoral": false,
    "foto": "izar-quadrado-triplo.jpg",
    "skp": "",
+   "ref": "Astraled Izar PL-9814 (dourado)",
    "variantes": [
     {
      "rot": "Dourado",
@@ -246,6 +257,7 @@
    "autoral": false,
    "foto": "daire.jpg",
    "skp": "",
+   "ref": "Nordecor Daire",
    "de": 2690,
    "por": 1999
   },
@@ -265,6 +277,7 @@
    "autoral": false,
    "foto": "satelite-4-leds.jpg",
    "skp": "",
+   "ref": "Bronzearte Satélite 4 luzes ST20W3KPD",
    "de": 840,
    "por": 590
   },
@@ -284,6 +297,7 @@
    "autoral": false,
    "foto": "satelite-6-leds.jpg",
    "skp": "",
+   "ref": "Bronzearte Satélite 6 luzes ST30W3KPD",
    "de": 1086,
    "por": 690
   },
@@ -303,6 +317,7 @@
    "autoral": false,
    "foto": "satelite-8-leds.jpg",
    "skp": "",
+   "ref": "Bronzearte Satélite 8 luzes ST40W3KPD",
    "de": 1200,
    "por": 790
   },
@@ -322,6 +337,7 @@
    "autoral": false,
    "foto": "beta-persei.jpg",
    "skp": "",
+   "ref": "Astraled Beta Persei PL-9714 (preto) / PL-9715 (dourado)",
    "de": 1490,
    "por": 990
   },
@@ -341,6 +357,7 @@
    "autoral": false,
    "foto": "epsilon-orionis.jpg",
    "skp": "",
+   "ref": "Astraled Epsilon Orionis 40W",
    "de": 780,
    "por": 199
   },
@@ -360,6 +377,7 @@
    "autoral": false,
    "foto": "5-aneis-cristal.jpg",
    "skp": "",
+   "ref": "",
    "de": 2990,
    "por": 2600
   },
@@ -379,6 +397,7 @@
    "autoral": false,
    "foto": "izar-4-quadrados.jpg",
    "skp": "",
+   "ref": "",
    "de": 1019,
    "por": 840
   },
@@ -398,6 +417,7 @@
    "autoral": false,
    "foto": "lilla.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/7f8bdf3f-3da8-4fcf-a16b-d1511c4f9dbb",
+   "ref": "Nordecor Lilla (dourado)",
    "de": 1290,
    "por": 990
   },
@@ -417,6 +437,7 @@
    "autoral": false,
    "foto": "multi-quadrados-linear.jpg",
    "skp": "",
+   "ref": "",
    "de": 490,
    "por": 390
   },
@@ -436,6 +457,7 @@
    "autoral": false,
    "foto": "cosmos-400-5-aneis.jpg",
    "skp": "",
+   "ref": "GMH Cosmos 400",
    "de": 3990,
    "por": 3490
   },
@@ -455,6 +477,7 @@
    "autoral": false,
    "foto": "inverse-4-aneis.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/1a5b43b4-753b-41dc-8818-bb408d1164a4",
+   "ref": "Nordecor Inverse 4 aros 2167 (preto)",
    "de": 1990,
    "por": 1690
   },
@@ -474,6 +497,7 @@
    "autoral": false,
    "foto": "hexagonal-duplo.jpg",
    "skp": "",
+   "ref": "",
    "de": 790,
    "por": 440
   },
@@ -493,6 +517,7 @@
    "autoral": false,
    "foto": "cler.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/fa0bd49a-56ad-420a-83db-fff6172f5f43",
+   "ref": "Nordecor Cler 2377 (preto)",
    "de": 1190,
    "por": 949.9
   },
@@ -512,6 +537,7 @@
    "autoral": false,
    "foto": "hoop-duo.jpg",
    "skp": "",
+   "ref": "Nordecor Hoop Duo 2309 (preto/cobre) — conferir acabamento",
    "de": 1790,
    "por": 990
   },
@@ -531,6 +557,7 @@
    "autoral": false,
    "foto": "5-aneis-dourado.jpg",
    "skp": "",
+   "ref": "",
    "de": 2490,
    "por": 1990
   },
@@ -550,6 +577,7 @@
    "autoral": false,
    "foto": "retangular-duplo-55w.jpg",
    "skp": "",
+   "ref": "",
    "de": 590,
    "por": 390
   },
@@ -569,6 +597,7 @@
    "autoral": false,
    "foto": "6-aneis-cristal.jpg",
    "skp": "",
+   "ref": "",
    "de": 3990,
    "por": 3490
   },
@@ -588,6 +617,7 @@
    "autoral": false,
    "foto": "baya-3-globos.jpg",
    "skp": "",
+   "ref": "",
    "de": 1499,
    "por": 890
   },
@@ -607,6 +637,7 @@
    "autoral": false,
    "foto": "dyna-7-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/683c009b-0cce-43d1-b103-fe2593750c74",
+   "ref": "Nordecor Dyna 2116 (dourado)",
    "de": 1599,
    "por": 1290
   },
@@ -626,6 +657,7 @@
    "autoral": false,
    "foto": "jabuticaba-lite-8-focos.jpg",
    "skp": "",
+   "ref": "Nordecor Jabuticaba Lite 2270 (preto)",
    "de": 1590,
    "por": 1190
   },
@@ -645,6 +677,7 @@
    "autoral": false,
    "foto": "nordico.jpg",
    "skp": "",
+   "ref": "Nordecor Jabuticaba Nórdico (dourado)",
    "de": 2289,
    "por": 1890
   },
@@ -664,6 +697,7 @@
    "autoral": false,
    "foto": "cosmos-iii-10-g9.jpg",
    "skp": "",
+   "ref": "Orluce Cosmos III (preto fosco)",
    "de": 1790,
    "por": 1390
   },
@@ -683,6 +717,7 @@
    "autoral": false,
    "foto": "markab-10-e27.jpg",
    "skp": "",
+   "ref": "Astraled Markab PT-1004 (preto, vidro fumê)",
    "de": 1890,
    "por": 1390
   },
@@ -702,6 +737,7 @@
    "autoral": false,
    "foto": "dornan-16-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/0ca47fa5-1d3b-4f22-9410-4e006922c4f5",
+   "ref": "Nordecor Dornan 2423 (preto)",
    "de": 1699,
    "por": 1290
   },
@@ -721,6 +757,7 @@
    "autoral": false,
    "foto": "doppler-8-globos-dourado.jpg",
    "skp": "",
+   "ref": "",
    "de": 1540,
    "por": 1190
   },
@@ -740,6 +777,7 @@
    "autoral": false,
    "foto": "jabuticaba-9-globos.jpg",
    "skp": "",
+   "ref": "",
    "de": 1599,
    "por": 1290
   },
@@ -759,6 +797,7 @@
    "autoral": false,
    "foto": "maunder.jpg",
    "skp": "",
+   "ref": "Astraled Maunder PT-1015 (dourado, vidro leitoso)",
    "de": 1200,
    "por": 990
   },
@@ -778,6 +817,7 @@
    "autoral": false,
    "foto": "nordico-jabuticaba-8-globos.jpg",
    "skp": "",
+   "ref": "Nordecor Jabuticaba Nórdico 2074 (preto, globos âmbar)",
    "de": 1699,
    "por": 1290
   },
@@ -797,6 +837,7 @@
    "autoral": false,
    "foto": "jabuticaba-11-globos.jpg",
    "skp": "",
+   "ref": "",
    "de": 990,
    "por": 780
   },
@@ -816,6 +857,7 @@
    "autoral": false,
    "foto": "jabuticaba-11-globos-fume.jpg",
    "skp": "",
+   "ref": "",
    "de": 1590,
    "por": 1190
   },
@@ -835,6 +877,7 @@
    "autoral": false,
    "foto": "cosmo-ii-dourado.jpg",
    "skp": "",
+   "ref": "Orluce Cosmos II OR1182 (dourado)",
    "de": 1490,
    "por": 1190
   },
@@ -854,6 +897,7 @@
    "autoral": false,
    "foto": "rion-6-globos.jpg",
    "skp": "",
+   "ref": "",
    "de": 1699,
    "por": 990
   },
@@ -873,6 +917,7 @@
    "autoral": false,
    "foto": "romai.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/ec974b31-e56a-46ef-ab86-a8be289d98fe",
+   "ref": "Nordecor Romai Ori 2195 (preto ônix e dourado)",
    "de": 1490,
    "por": 990
   },
@@ -892,6 +937,7 @@
    "autoral": false,
    "foto": "jade-5-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/8bfb75ec-7d11-49f6-bbe6-f81c230aeb7d",
+   "ref": "Montare Jade 4+1 313.140",
    "de": 1290,
    "por": 990
   },
@@ -911,6 +957,7 @@
    "autoral": false,
    "foto": "linear-triplo.jpg",
    "skp": "",
+   "ref": "",
    "de": 590,
    "por": 390
   },
@@ -930,6 +977,7 @@
    "autoral": false,
    "foto": "misto-perfil-e-spot.jpg",
    "skp": "",
+   "ref": "",
    "de": 599,
    "por": 459
   },
@@ -949,6 +997,7 @@
    "autoral": false,
    "foto": "golf.jpg",
    "skp": "",
+   "ref": "",
    "de": 990,
    "por": 790
   },
@@ -968,6 +1017,7 @@
    "autoral": false,
    "foto": "cetus-3-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/17151a08-5547-41ec-9141-3a0c443857a0",
+   "ref": "Montare Cetus 3 314.80",
    "de": 690,
    "por": 590
   },
@@ -987,6 +1037,7 @@
    "autoral": false,
    "foto": "isi.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f291b934-f5d1-4243-b00f-688e3079cab4",
+   "ref": "Nordecor Isi 2522 (preto)",
    "de": 790,
    "por": 579.9
   },
@@ -1006,6 +1057,7 @@
    "autoral": false,
    "foto": "linear-5-spots-mr11.jpg",
    "skp": "",
+   "ref": "",
    "de": 599,
    "por": 490
   },
@@ -1025,6 +1077,7 @@
    "autoral": false,
    "foto": "perfil-linear.jpg",
    "skp": "",
+   "ref": "",
    "de": 690,
    "por": 419.9
   },
@@ -1044,6 +1097,7 @@
    "autoral": false,
    "foto": "kalla-7-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/87c4936f-fe3f-4209-a2f9-2be5ae2052fd",
+   "ref": "Nordecor Kalla 2435 (preto e dourado)",
    "de": 1365,
    "por": 1090
   },
@@ -1063,6 +1117,7 @@
    "autoral": false,
    "foto": "perfil-z.jpg",
    "skp": "",
+   "ref": "",
    "de": 599,
    "por": 419.9
   },
@@ -1082,6 +1137,7 @@
    "autoral": false,
    "foto": "alhena-66w-preto.jpg",
    "skp": "",
+   "ref": "",
    "de": 1690,
    "por": 1199
   },
@@ -1101,6 +1157,7 @@
    "autoral": true,
    "foto": "alinhavo.jpg",
    "skp": "",
+   "ref": "",
    "de": 1759,
    "por": 1590
   },
@@ -1120,6 +1177,7 @@
    "autoral": false,
    "foto": "globo.jpg",
    "skp": "",
+   "ref": "",
    "de": 229,
    "por": 190
   },
@@ -1139,6 +1197,7 @@
    "autoral": false,
    "foto": "anel.jpg",
    "skp": "",
+   "ref": "",
    "de": 249,
    "por": 189
   },
@@ -1158,6 +1217,7 @@
    "autoral": false,
    "foto": "oval.jpg",
    "skp": "",
+   "ref": "",
    "de": 359,
    "por": 129.9
   },
@@ -1177,6 +1237,7 @@
    "autoral": false,
    "foto": "tubular.jpg",
    "skp": "",
+   "ref": "",
    "de": 139,
    "por": 99
   },
@@ -1196,6 +1257,7 @@
    "autoral": false,
    "foto": "teol.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/5c5cd831-4f03-4c08-a236-53f53e3d5d05",
+   "ref": "Nordecor Teol 2602 (preto) / 2603 (dourado)",
    "de": 99,
    "por": 69.9
   },
@@ -1215,6 +1277,7 @@
    "autoral": false,
    "foto": "eris.jpg",
    "skp": "",
+   "ref": "GMH Éris",
    "de": 140,
    "por": 99.9
   },
@@ -1234,6 +1297,7 @@
    "autoral": false,
    "foto": "globo-fume.jpg",
    "skp": "",
+   "ref": "",
    "de": 369,
    "por": 199
   },
@@ -1253,6 +1317,7 @@
    "autoral": false,
    "foto": "glass-fume.jpg",
    "skp": "",
+   "ref": "",
    "de": 329,
    "por": 229
   },
@@ -1272,6 +1337,7 @@
    "autoral": false,
    "foto": "glass-esfera.jpg",
    "skp": "",
+   "ref": "",
    "de": 329,
    "por": 229
   },
@@ -1291,6 +1357,7 @@
    "autoral": false,
    "foto": "oval-dourado.jpg",
    "skp": "",
+   "ref": "",
    "de": 279,
    "por": 180
   },
@@ -1310,6 +1377,7 @@
    "autoral": false,
    "foto": "black-moon.jpg",
    "skp": "",
+   "ref": "GMH Black Moon P-BLACK-MOON",
    "de": 239,
    "por": 196
   },
@@ -1329,6 +1397,7 @@
    "autoral": false,
    "foto": "dot-redondo.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f5bc9ae2-da5e-4af0-bc5d-5673c6030cbb",
+   "ref": "Spotline Dot (preto)",
    "de": 740,
    "por": 569.9
   },
@@ -1348,6 +1417,7 @@
    "autoral": false,
    "foto": "cone.jpg",
    "skp": "",
+   "ref": "",
    "de": 189.9,
    "por": 99.9
   },
@@ -1367,6 +1437,7 @@
    "autoral": false,
    "foto": "triplo.jpg",
    "skp": "",
+   "ref": "",
    "de": 169.9,
    "por": 99.9
   },
@@ -1386,6 +1457,7 @@
    "autoral": false,
    "foto": "capsula-fume-gold.jpg",
    "skp": "",
+   "ref": "",
    "de": 329.9,
    "por": 229.9
   },
@@ -1405,6 +1477,7 @@
    "autoral": false,
    "foto": "lua-minguante.jpg",
    "skp": "",
+   "ref": "",
    "de": 279.9,
    "por": 199.9
   },
@@ -1424,6 +1497,7 @@
    "autoral": false,
    "foto": "lua-vidro.jpg",
    "skp": "",
+   "ref": "",
    "de": 227,
    "por": 159.9
   },
@@ -1443,6 +1517,7 @@
    "autoral": false,
    "foto": "borboleta.jpg",
    "skp": "",
+   "ref": "",
    "de": 279.9,
    "por": 119.9
   },
@@ -1462,6 +1537,7 @@
    "autoral": false,
    "foto": "tubular-30-cm-redondo.jpg",
    "skp": "",
+   "ref": "",
    "de": 229,
    "por": 109.9
   },
@@ -1481,6 +1557,7 @@
    "autoral": false,
    "foto": "anel-cristal.jpg",
    "skp": "",
+   "ref": "",
    "de": 259.9,
    "por": 159.9
   },
@@ -1500,6 +1577,7 @@
    "autoral": false,
    "foto": "anel-bolha-vidro.jpg",
    "skp": "",
+   "ref": "",
    "de": 229,
    "por": 129.9
   },
@@ -1519,6 +1597,7 @@
    "autoral": false,
    "foto": "tubular-quadrado.jpg",
    "skp": "",
+   "ref": "",
    "variantes": [
     {
      "rot": "30 cm",
@@ -1548,6 +1627,7 @@
    "autoral": false,
    "foto": "tubo-2-ponteiras.jpg",
    "skp": "",
+   "ref": "",
    "de": 239,
    "por": 139
   },
@@ -1567,6 +1647,7 @@
    "autoral": false,
    "foto": "disco-giratorio.jpg",
    "skp": "",
+   "ref": "",
    "de": 259,
    "por": 169
   },
@@ -1586,6 +1667,7 @@
    "autoral": false,
    "foto": "oval-cristal.jpg",
    "skp": "",
+   "ref": "",
    "de": 159.9,
    "por": 76.9
   },
@@ -1605,6 +1687,7 @@
    "autoral": false,
    "foto": "sonic.jpg",
    "skp": "",
+   "ref": "",
    "de": 239.9,
    "por": 159.9
   },
@@ -1624,6 +1707,7 @@
    "autoral": false,
    "foto": "cogumelo.jpg",
    "skp": "",
+   "ref": "",
    "de": 259,
    "por": 190
   },
@@ -1643,6 +1727,7 @@
    "autoral": false,
    "foto": "bailarina.jpg",
    "skp": "",
+   "ref": "",
    "de": 239,
    "por": 109
   },
@@ -1662,6 +1747,7 @@
    "autoral": false,
    "foto": "sao-paulo.jpg",
    "skp": "",
+   "ref": "Llum Bronzearte São Paulo",
    "de": 450,
    "por": 290
   },
@@ -1681,6 +1767,7 @@
    "autoral": false,
    "foto": "bioma.jpg",
    "skp": "",
+   "ref": "G-Light Bioma (fibra de bambu)",
    "de": 679,
    "por": 579
   },
@@ -1700,6 +1787,7 @@
    "autoral": false,
    "foto": "flora.jpg",
    "skp": "",
+   "ref": "G-Light Flora 310 (fibra de bambu)",
    "de": 394.9,
    "por": 294.9
   },
@@ -1719,6 +1807,7 @@
    "autoral": false,
    "foto": "oca.jpg",
    "skp": "",
+   "ref": "",
    "de": 499,
    "por": 390
   },
@@ -1738,6 +1827,7 @@
    "autoral": false,
    "foto": "borneau.jpg",
    "skp": "",
+   "ref": "GMH Borneu (bambu natural)",
    "de": 689.9,
    "por": 449.9
   },
@@ -1757,6 +1847,7 @@
    "autoral": false,
    "foto": "fatu.jpg",
    "skp": "",
+   "ref": "GMH Fatu (madeira e fibra de bambu)",
    "de": 729.9,
    "por": 590
   },
@@ -1776,6 +1867,7 @@
    "autoral": false,
    "foto": "2-cupulas.jpg",
    "skp": "",
+   "ref": "",
    "de": 690,
    "por": 490
   },
@@ -1795,6 +1887,7 @@
    "autoral": false,
    "foto": "4-cupulas.jpg",
    "skp": "",
+   "ref": "",
    "de": 1390,
    "por": 990
   },
@@ -1814,6 +1907,7 @@
    "autoral": false,
    "foto": "alus.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/73136fef-9fb9-42de-bb77-080bc77ed35c",
+   "ref": "Nordecor Alus 2580 (ouro fosco)",
    "de": 1390,
    "por": 990
   },
@@ -1833,6 +1927,7 @@
    "autoral": false,
    "foto": "plantae.jpg",
    "skp": "",
+   "ref": "GMH Plantae Fos (preto)",
    "de": 629,
    "por": 499.9
   },
@@ -1852,6 +1947,7 @@
    "autoral": false,
    "foto": "soho.jpg",
    "skp": "",
+   "ref": "",
    "de": 350,
    "por": 250
   },
@@ -1871,6 +1967,7 @@
    "autoral": false,
    "foto": "aramado-eco.jpg",
    "skp": "",
+   "ref": "",
    "de": 229,
    "por": 199.9
   },
@@ -1890,6 +1987,7 @@
    "autoral": false,
    "foto": "corda-dupla.jpg",
    "skp": "",
+   "ref": "",
    "de": 79.9,
    "por": 59.9
   },
@@ -1909,6 +2007,7 @@
    "autoral": false,
    "foto": "bocal-simples.jpg",
    "skp": "",
+   "ref": "",
    "de": 59.9,
    "por": 54.9
   },
@@ -1928,6 +2027,7 @@
    "autoral": false,
    "foto": "corda.jpg",
    "skp": "",
+   "ref": "",
    "por": 38.66
   },
   {
@@ -1946,6 +2046,7 @@
    "autoral": false,
    "foto": "orbis.jpg",
    "skp": "",
+   "ref": "",
    "de": 198,
    "por": 149.9
   },
@@ -1965,6 +2066,7 @@
    "autoral": false,
    "foto": "corda-dupla-preta.jpg",
    "skp": "",
+   "ref": "",
    "de": 89.9,
    "por": 69.9
   },
@@ -1984,6 +2086,7 @@
    "autoral": false,
    "foto": "gradeado-chapeu.jpg",
    "skp": "",
+   "ref": "",
    "de": 229.9,
    "por": 198.9
   },
@@ -2003,6 +2106,7 @@
    "autoral": false,
    "foto": "aureola.jpg",
    "skp": "",
+   "ref": "G-Light Lui Trio (preto)",
    "de": 259.9,
    "por": 149.9
   },
@@ -2022,6 +2126,7 @@
    "autoral": false,
    "foto": "lui-longo.jpg",
    "skp": "",
+   "ref": "G-Light Lui Long (preto)",
    "de": 589.9,
    "por": 390
   },
@@ -2041,6 +2146,7 @@
    "autoral": false,
    "foto": "cargo.jpg",
    "skp": "",
+   "ref": "GMH Cargo P-CARGO (metal e corda)",
    "de": 209.9,
    "por": 189.9
   },
@@ -2060,6 +2166,7 @@
    "autoral": false,
    "foto": "trapiche.jpg",
    "skp": "",
+   "ref": "GMH Trapiche P-TRAPICHE (preto)",
    "de": 399.9,
    "por": 339.9
   },
@@ -2079,6 +2186,7 @@
    "autoral": false,
    "foto": "nuvem.jpg",
    "skp": "",
+   "ref": "",
    "de": 229,
    "por": 150
   },
@@ -2098,6 +2206,7 @@
    "autoral": false,
    "foto": "homem-aranha.jpg",
    "skp": "",
+   "ref": "",
    "de": 219,
    "por": 169.9
   },
@@ -2117,6 +2226,7 @@
    "autoral": false,
    "foto": "herois.jpg",
    "skp": "",
+   "ref": "",
    "de": 219,
    "por": 169.9
   },
@@ -2136,6 +2246,7 @@
    "autoral": false,
    "foto": "botao-play.jpg",
    "skp": "",
+   "ref": "",
    "de": 179.9,
    "por": 139.9
   }

@@ -278,6 +278,7 @@ function Arrival() {
 
 export const PAGES_NAV = [
   ['/pronta-entrega/', 'Lustres e pendentes à pronta entrega'],
+  ['/pronta-entrega/area-do-arquiteto/', 'Área do Arquiteto: blocos 3D'],
   ['/luzcor-iluminacao-variedade-de-produtos/', 'Luminárias e material elétrico'],
   ['/atelie-luminarias-sob-medida/', 'Luminárias sob medida'],
   ['/consultoria-de-iluminacao-em-telemaco-borba/', 'Consultoria e projeto luminotécnico'],
