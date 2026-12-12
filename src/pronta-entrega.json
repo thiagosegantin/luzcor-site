@@ -61,6 +61,14 @@
    "ref": "Nordecor Kile Cristal 2342 (preto)",
    "galeria": [
     {
+     "f": "kile-3.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "kile-4.jpg",
+     "tipo": "Acesa"
+    },
+    {
      "f": "kile-1.jpg",
      "tipo": "Acesa · detalhe"
     },
@@ -69,8 +77,12 @@
      "tipo": "Acesa · detalhe"
     },
     {
-     "f": "kile-3.jpg",
-     "tipo": "Acesa"
+     "f": "kile-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "kile-6.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
@@ -98,7 +110,20 @@
    "foto": "missa-62w.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/a0cc5b1b-c948-44ac-8942-80f64846f3c2",
    "ref": "Nordecor Misa 2086 (marrom)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "missa-62w-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "missa-62w-2.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "missa-62w-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
    "sobre": "Corpo único de alumínio desenhado em laços que se cruzam, com LED embutido em toda a volta. É a maior da família Missa: 62 W e cerca de 5.000 lúmens, luz geral de verdade para salas de jantar e estar.",
    "material": "Alumínio",
    "cabo": "Regulável até 180 cm",
@@ -128,6 +153,18 @@
     {
      "f": "missa-40w-1.jpg",
      "tipo": "Acesa"
+    },
+    {
+     "f": "missa-40w-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "missa-40w-4.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "missa-40w-3.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "A versão compacta da Missa: um laço de alumínio com LED embutido que desenha uma linha de luz contínua. Proporção boa para mesas de 4 lugares, quartos e espaços menores.",
@@ -255,6 +292,10 @@
     {
      "f": "ivair-2.jpg",
      "tipo": "Acesa"
+    },
+    {
+     "f": "ivair-3.jpg",
+     "tipo": "Acesa · detalhe"
     }
    ],
    "sobre": "Laço alongado de alumínio branco com LED que emite luz para todos os lados (360°). Tem cerca de 1,25 m e acompanha bem mesas de jantar retangulares e bancadas.",
@@ -317,7 +358,24 @@
    "foto": "tep-58w.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/0d3907ee-67ca-4d3f-b23a-0fa5e6863a2c",
    "ref": "Nordecor Tep 2083 (marrom)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "tep-58w-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "tep-58w-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "tep-58w-3.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "tep-58w-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
    "sobre": "Uma única fita de alumínio dobrada em laços tridimensionais, com LED embutido. De qualquer ângulo a peça muda de desenho, por isso funciona bem no centro do ambiente.",
    "material": "Alumínio",
    "cabo": "Regulável até 180 cm",
@@ -385,24 +443,8 @@
    "ref": "Nordecor Daire",
    "galeria": [
     {
-     "f": "daire-1.jpg",
-     "tipo": "Acesa"
-    },
-    {
      "f": "daire-2.jpg",
      "tipo": "Acesa · ambiente"
-    },
-    {
-     "f": "daire-3.jpg",
-     "tipo": "Detalhe"
-    },
-    {
-     "f": "daire-4.jpg",
-     "tipo": "Medidas"
-    },
-    {
-     "f": "daire-5.jpg",
-     "tipo": "Acesa"
     },
     {
      "f": "daire-6.jpg",
@@ -411,6 +453,34 @@
     {
      "f": "daire-7.jpg",
      "tipo": "Ambiente"
+    },
+    {
+     "f": "daire-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "daire-5.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "daire-8.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "daire-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "daire-9.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "daire-4.jpg",
+     "tipo": "Medidas"
+    },
+    {
+     "f": "daire-10.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Quatro anéis finos de alumínio preto, de 80, 65, 50 e 35 cm, cada um no seu cabo, para montar a composição na altura que o projeto pedir. São 110 W e cerca de 8.800 lúmens, luz para salas amplas e pé-direito alto.",
@@ -594,7 +664,24 @@
    "foto": "lilla.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/7f8bdf3f-3da8-4fcf-a16b-d1511c4f9dbb",
    "ref": "Nordecor Lilla (dourado)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "lilla-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lilla-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "lilla-3.jpg",
+     "tipo": "Detalhe do spot"
+    },
+    {
+     "f": "lilla-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
    "sobre": "Aro largo de alumínio com difusor de silicone, que dá luz geral, e cinco mini spots embutidos que você direciona para a mesa ou para um quadro. Une as duas luzes numa peça só.",
    "material": "Alumínio · difusor de silicone",
    "cabo": "Regulável até 3 m",
@@ -687,6 +774,14 @@
    "ref": "Nordecor Inverse 4 aros 2167 (preto)",
    "galeria": [
     {
+     "f": "inverse-4-aneis-3.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "inverse-4-aneis-4.jpg",
+     "tipo": "Acesa"
+    },
+    {
      "f": "inverse-4-aneis-1.jpg",
      "tipo": "Produto"
     },
@@ -695,8 +790,8 @@
      "tipo": "Acesa · detalhe"
     },
     {
-     "f": "inverse-4-aneis-3.jpg",
-     "tipo": "Ambiente"
+     "f": "inverse-4-aneis-5.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Quatro aros de alumínio com difusor de silicone, inclinados e encaixados em espiral. O cabo chega a 5 metros, o que deixa a peça certa para pé-direito duplo, mezaninos e escadas. São 99 W e cerca de 7.900 lúmens.",
@@ -748,7 +843,15 @@
    "ref": "Nordecor Cler 2377 (preto)",
    "galeria": [
     {
+     "f": "cler-5.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
      "f": "cler-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "cler-4.jpg",
      "tipo": "Acesa"
     },
     {
@@ -760,8 +863,8 @@
      "tipo": "Detalhe"
     },
     {
-     "f": "cler-4.jpg",
-     "tipo": "Acesa"
+     "f": "cler-6.jpg",
+     "tipo": "Acesa · detalhe"
     }
    ],
    "sobre": "Quatro aros de alumínio de tamanhos diferentes, alinhados lado a lado em fila. A composição tem cerca de 1,15 m de largura e acompanha mesas de jantar compridas e bancadas.",
@@ -791,12 +894,28 @@
    "ref": "Nordecor Hoop Duo 2309 (preto/cobre) — conferir acabamento",
    "galeria": [
     {
-     "f": "hoop-duo-1.jpg",
-     "tipo": "Acesa · detalhe"
+     "f": "hoop-duo-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "hoop-duo-4.jpg",
+     "tipo": "Acesa"
     },
     {
      "f": "hoop-duo-2.jpg",
      "tipo": "Produto"
+    },
+    {
+     "f": "hoop-duo-5.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "hoop-duo-1.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "hoop-duo-6.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Dois aros de metal preto com acabamento cobre, de 60 e 40 cm, sobrepostos, com globos de vidro leitoso de 15 cm. Os aros também têm LED e acendem junto com os globos, somando cerca de 6.900 lúmens.",
@@ -988,6 +1107,10 @@
    "ref": "Nordecor Jabuticaba Nórdico (dourado)",
    "galeria": [
     {
+     "f": "nordico-4.jpg",
+     "tipo": "Produto"
+    },
+    {
      "f": "nordico-1.jpg",
      "tipo": "Detalhe"
     },
@@ -998,6 +1121,14 @@
     {
      "f": "nordico-3.jpg",
      "tipo": "Detalhe"
+    },
+    {
+     "f": "nordico-5.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "nordico-6.jpg",
+     "tipo": "Medidas"
     }
    ],
    "bloco": "",
@@ -1079,6 +1210,14 @@
     {
      "f": "dornan-16-globos-2.jpg",
      "tipo": "Produto"
+    },
+    {
+     "f": "dornan-16-globos-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "dornan-16-globos-4.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Haste linear de metal preto com 16 globos de vidro leitoso de 10 cm. As hastes têm três alturas (50, 50 e 30 cm), o que deixa a composição em camadas. O fabricante recomenda lâmpadas LED G9 de até 3 W, que não vêm inclusas.",
@@ -1174,7 +1313,20 @@
    "foto": "nordico-jabuticaba-8-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/c2882b64-6a42-4bb8-9a2d-05528277fc2d",
    "ref": "Nordecor Jabuticaba Nórdico 2074 (preto, globos âmbar)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "nordico-jabuticaba-8-globos-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "nordico-jabuticaba-8-globos-2.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "nordico-jabuticaba-8-globos-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
    "sobre": "Haste vertical preta com oito globos de vidro âmbar em alturas diferentes, num conjunto de 58 cm de diâmetro. A corrente é ajustável, para regular a altura na hora da instalação. Usa lâmpadas G9, que não vêm inclusas.",
    "material": "Metal · vidro âmbar",
    "cabo": "Corrente ajustável",
@@ -1306,16 +1458,28 @@
    "ref": "Nordecor Romai Ori 2195 (preto ônix e dourado)",
    "galeria": [
     {
-     "f": "romai-1.jpg",
-     "tipo": "Detalhe"
+     "f": "romai-4.jpg",
+     "tipo": "Acesa"
     },
     {
      "f": "romai-2.jpg",
      "tipo": "Produto"
     },
     {
+     "f": "romai-1.jpg",
+     "tipo": "Detalhe"
+    },
+    {
      "f": "romai-3.jpg",
      "tipo": "Detalhe"
+    },
+    {
+     "f": "romai-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "romai-6.jpg",
+     "tipo": "Medidas"
     }
    ],
    "sobre": "Estrutura em braços de metal preto ônix com detalhes dourados, segurando sete globos de vidro leitoso de 12 cm em níveis diferentes. A luz sai suave e espalhada, boa para mesas de jantar e estar. Usa lâmpadas G9, que não vêm inclusas.",
@@ -2469,7 +2633,20 @@
    "foto": "alus.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/73136fef-9fb9-42de-bb77-080bc77ed35c",
    "ref": "Nordecor Alus 2580 (ouro fosco)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "alus-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "alus-2.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "alus-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
    "bloco": "",
    "de": 1390,
    "por": 990
