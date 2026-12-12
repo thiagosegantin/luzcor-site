@@ -1035,7 +1035,7 @@ function ArqBox() {
     <a className="pe-arqbox" href="/pronta-entrega/area-do-arquiteto/">
       <span className="chap-label">Para arquitetos</span>
       <strong>Blocos 3D para SketchUp, fichas técnicas e catálogo com referências</strong>
-      <span>{n} peças da loja com bloco 3D (.skp) para colocar no projeto do seu cliente. Acesse a Área do Arquiteto →</span>
+      <span>Todas as {PE_ITENS.length} peças da loja com bloco 3D para colocar no projeto do seu cliente. Acesse a Área do Arquiteto →</span>
     </a>
   );
 }
@@ -1070,13 +1070,13 @@ const PE_ARQ = {
         <a className="btn btn-line" href={WA('Olá, Luzcor! Sou arquiteto(a) e vim pela Área do Arquiteto.')} target="_blank" rel="noopener">WhatsApp</a>
       </div>
       <section className="pe-how">
-        <div><b>1</b><p>Encontre a peça e baixe o bloco 3D (.skp). O link abre a biblioteca onde o fabricante publica o bloco (3D Warehouse, do SketchUp, ou Casoca); entre com a sua conta gratuita e clique em Download.</p></div>
-        <div><b>2</b><p>Arraste o arquivo para o SketchUp e posicione a luminária no projeto do cliente.</p></div>
+        <div><b>1</b><p>Todas as peças têm bloco 3D. <strong>Bloco oficial (.skp)</strong>: abre a biblioteca do fabricante (3D Warehouse ou Casoca), entre com a conta gratuita e clique em Download. <strong>Bloco Luzcor (.dae)</strong>: baixa direto daqui, sem cadastro; é um bloco simplificado nas medidas reais da peça.</p></div>
+        <div><b>2</b><p>No SketchUp: o .skp abre direto; o .dae entra por Arquivo › Importar › Collada (.dae). A origem do bloco é o ponto de fixação no teto.</p></div>
         <div><b>3</b><p>Envie o projeto para a Luzcor: a peça está na loja, pronta para entrega na obra.</p></div>
       </section>
       <div className="pe-tools">
         <input id="pe-busca" type="search" placeholder="Buscar: nome, código, referência, acabamento…" aria-label="Buscar peça" />
-        <label className="pe-3dtoggle"><input id="pe-3d" type="checkbox" /> Só peças com bloco 3D ({PE_ITENS.filter((i) => i.skp).length})</label>
+        <label className="pe-3dtoggle"><input id="pe-3d" type="checkbox" /> Só peças com bloco oficial do fabricante ({PE_ITENS.filter((i) => i.skp).length})</label>
       </div>
       <p className="pe-none" id="pe-none" hidden>Nenhuma peça encontrada.</p>
       {PE.colecoes.map((c) => (
@@ -1097,9 +1097,8 @@ const PE_ARQ = {
                 </div>
                 <div className="pe-arow-side">
                   <PePrice it={it} />
-                  {it.skp
-                    ? <a className="btn pe-skpbtn" href={it.skp} target="_blank" rel="noopener">Bloco 3D (.skp)</a>
-                    : <a className="pe-skpask" href={WA(`Olá, Luzcor! Sou arquiteto(a) e preciso do bloco 3D da peça ${it.nome}${it.codigo ? ' (cód. ' + it.codigo + ')' : ''}.`)} target="_blank" rel="noopener">Pedir bloco 3D</a>}
+                  {it.skp && <a className="btn pe-skpbtn" href={it.skp} target="_blank" rel="noopener">Bloco oficial (.skp)</a>}
+                  {it.bloco && <a className={it.skp ? 'pe-skpask' : 'btn pe-skpbtn'} href={it.bloco} download={`bloco-3d-luzcor-${it.slug}.zip`}>{it.skp ? 'ou bloco Luzcor (.dae)' : 'Bloco 3D Luzcor (.dae)'}</a>}
                 </div>
               </li>
             ))}
@@ -1242,7 +1241,7 @@ const peProduct = (it) => {
               <a className="btn btn-line" href={'https://wa.me/?text=' + encodeURIComponent(`${it.nome}, à pronta entrega na Luzcor: https://www.luzcor.com.br/pronta-entrega/${it.slug}/`)} target="_blank" rel="noopener">Enviar para alguém</a>
             </div>
             <a className="pe-arqlink" href={`/pronta-entrega/area-do-arquiteto/#${it.slug}`}>
-              <b>É arquiteto?</b> {it.skp ? 'Esta peça tem bloco 3D para SketchUp e ficha técnica completa' : 'Ficha técnica completa e referência do fabricante'} na Área do Arquiteto →
+              <b>É arquiteto?</b> {(it.skp || it.bloco) ? 'Esta peça tem bloco 3D para SketchUp e ficha técnica completa' : 'Ficha técnica completa e referência do fabricante'} na Área do Arquiteto →
             </a>
             <p className="pe-back"><a href="/pronta-entrega/">← Ver todas as peças à pronta entrega</a></p>
           </div>

@@ -275,3 +275,4 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 }
 @media (max-width: 760px) { .p-cart { margin-left: auto; } .p-nav .p-wa { margin-left: 0; } }
 .p-nav nav a { white-space: nowrap; } .p-nav nav { gap: 20px; }
+.pe-skpbtn { white-space: nowrap; } .pe-arow { grid-template-columns: 110px 1fr 250px; } @media (max-width: 760px) { .pe-arow { grid-template-columns: 80px 1fr; } }
