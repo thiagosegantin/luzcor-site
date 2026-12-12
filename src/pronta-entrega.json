@@ -18,7 +18,7 @@
    "colecao": "LED contemporâneo",
    "desc": "Dois aros sobrepostos em forma de onda, com luz contínua. Leitura escultural para salas e halls.",
    "medidas": "63 cm (comprimento) × 21 cm (altura)",
-   "luz": "115 W · 3.000 K",
+   "luz": "115 W · 3.000 K · 8.050 lm",
    "acabamento": "Preto · difusor branco",
    "potencia": "",
    "codigo": "3520",
@@ -28,10 +28,16 @@
    "foto": "tamis-duplo.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/cdccc543-de7b-4af5-8c38-e1bdadd10c0e",
    "ref": "Nordecor Tamis 2 módulos (preto)",
-   "galeria": [],
-   "sobre": "Dois aros concêntricos em alumínio que se cruzam em onda, com difusor acrílico que espalha a luz de forma contínua e sem pontos. Com 115 W, ilumina bem uma sala inteira e funciona como peça escultural sobre mesa ou estar.",
+   "galeria": [
+    {
+     "f": "tamis-duplo-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Dois aros concêntricos em alumínio que se cruzam em onda, com difusor acrílico que espalha a luz de forma contínua e sem pontos. São dois módulos, de 63 e 48 cm, somando 115 W e cerca de 8.000 lúmens: ilumina uma sala inteira e funciona como peça escultural sobre mesa ou estar.",
    "material": "Alumínio · difusor acrílico",
-   "tensao": "Bivolt",
+   "cabo": "Regulável até 3 m",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1290,
    "por": 990
@@ -78,7 +84,7 @@
    "colecao": "LED contemporâneo",
    "desc": "Laços contínuos entrelaçados em círculo, com luz difusa. Versão maior da família Missa.",
    "medidas": "Ø 54 cm × 21–22,5 cm de altura · cabo regulável até 180 cm · canopla 20 cm",
-   "luz": "62 W · 3.000 K · 6.200 lm",
+   "luz": "62 W · 3.000 K · 4.960 lm",
    "acabamento": "Marrom · difusor branco",
    "potencia": "",
    "codigo": "2086",
@@ -89,7 +95,7 @@
    "skp": "https://3dwarehouse.sketchup.com/model/a0cc5b1b-c948-44ac-8942-80f64846f3c2",
    "ref": "Nordecor Misa 2086 (marrom)",
    "galeria": [],
-   "sobre": "Corpo único de alumínio desenhado em laços que se cruzam, com LED embutido em toda a volta. É a maior da família Missa: 62 W e 6.200 lúmens, luz geral de verdade para salas de jantar e estar.",
+   "sobre": "Corpo único de alumínio desenhado em laços que se cruzam, com LED embutido em toda a volta. É a maior da família Missa: 62 W e cerca de 5.000 lúmens, luz geral de verdade para salas de jantar e estar.",
    "material": "Alumínio",
    "cabo": "Regulável até 180 cm",
    "tensao": "Bivolt · uso interno (IP20)",
@@ -186,6 +192,10 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Disco fino de alumínio com difusor por baixo, que espalha uma luz uniforme e sem ofuscamento. Desenho limpo para quartos, salas e escritórios, quando se quer luz geral sem chamar atenção para a peça.",
+   "material": "Alumínio · difusor",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 690,
    "por": 429.9
@@ -235,6 +245,10 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Laço alongado de alumínio branco com LED que emite luz para todos os lados (360°). Tem cerca de 1,25 m e acompanha bem mesas de jantar retangulares e bancadas.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1290,
    "por": 990
@@ -262,6 +276,10 @@
      "tipo": "Detalhe"
     }
    ],
+   "sobre": "Linha de alumínio dourado fosco desenhando uma onda de 1 m, com LED embutido e cabos nas pontas. Leve e gráfica, para mesas de jantar e bancadas.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 690,
    "por": 420
@@ -286,7 +304,8 @@
    "galeria": [],
    "sobre": "Uma única fita de alumínio dobrada em laços tridimensionais, com LED embutido. De qualquer ângulo a peça muda de desenho, por isso funciona bem no centro do ambiente.",
    "material": "Alumínio",
-   "tensao": "Bivolt",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1399,
    "por": 890
@@ -333,7 +352,7 @@
    "colecao": "Anéis e geometrias",
    "desc": "Anéis finos sobrepostos em níveis livres, com cabos independentes.",
    "medidas": "anéis de Ø 80, 65, 50 e 35 cm",
-   "luz": "LED integrado",
+   "luz": "110 W · 3.000 K · 8.800 lm",
    "acabamento": "Preto",
    "potencia": "",
    "codigo": "2222",
@@ -361,6 +380,9 @@
      "tipo": "Medidas"
     }
    ],
+   "sobre": "Quatro anéis finos de alumínio preto, de 80, 65, 50 e 35 cm, cada um no seu cabo, para montar a composição na altura que o projeto pedir. São 110 W e cerca de 8.800 lúmens, luz para salas amplas e pé-direito alto.",
+   "material": "Alumínio",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 2690,
    "por": 1999
@@ -537,6 +559,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/7f8bdf3f-3da8-4fcf-a16b-d1511c4f9dbb",
    "ref": "Nordecor Lilla (dourado)",
    "galeria": [],
+   "sobre": "Aro largo de alumínio com difusor de silicone, que dá luz geral, e cinco mini spots embutidos que você direciona para a mesa ou para um quadro. Une as duas luzes numa peça só.",
+   "material": "Alumínio · difusor de silicone",
+   "cabo": "Regulável até 3 m",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1290,
    "por": 990
@@ -626,7 +652,7 @@
    "galeria": [],
    "sobre": "Quatro aros de alumínio com difusor de silicone, inclinados e encaixados em espiral. O cabo chega a 5 metros, o que deixa a peça certa para pé-direito duplo, mezaninos e escadas. São 99 W e cerca de 7.900 lúmens.",
    "material": "Alumínio · difusor de silicone",
-   "cabo": "Regulável até 5 m",
+   "cabo": "Cabo de aço regulável até 5 m",
    "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1990,
@@ -687,7 +713,8 @@
    ],
    "sobre": "Quatro aros de alumínio de tamanhos diferentes, alinhados lado a lado em fila. A composição tem cerca de 1,15 m de largura e acompanha mesas de jantar compridas e bancadas.",
    "material": "Alumínio",
-   "tensao": "Bivolt",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1190,
    "por": 949.9
@@ -698,8 +725,8 @@
    "nome": "Hoop Duo",
    "colecao": "Anéis e geometrias",
    "desc": "Dois aros horizontais com globos leitosos. Os dois aros, o maior e o menor, também têm LED e acendem junto com os globos.",
-   "medidas": "80 × 80 cm · 30 cm de altura",
-   "luz": "LED integrado + soquetes E27 · 3.000 K",
+   "medidas": "aros de Ø 60 e Ø 40 cm · globos Ø 15 cm · cabo até 180 cm",
+   "luz": "LED nos aros + 10 × E27 · 86 W · 3.000 K · 6.880 lm",
    "acabamento": "Branco e cobre",
    "potencia": "",
    "codigo": "2309",
@@ -709,7 +736,16 @@
    "foto": "hoop-duo.jpg",
    "skp": "",
    "ref": "Nordecor Hoop Duo 2309 (preto/cobre) — conferir acabamento",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "hoop-duo-1.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
+   "sobre": "Dois aros de metal preto com acabamento cobre, de 60 e 40 cm, sobrepostos, com globos de vidro leitoso de 15 cm. Os aros também têm LED e acendem junto com os globos, somando cerca de 6.900 lúmens.",
+   "material": "Metal · vidro leitoso",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 10 × E27",
    "bloco": "/pronta-entrega/blocos-3d/hoop-duo.zip",
    "de": 1790,
    "por": 990
@@ -819,7 +855,20 @@
    "foto": "dyna-7-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/683c009b-0cce-43d1-b103-fe2593750c74",
    "ref": "Nordecor Dyna 2116 (dourado)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "dyna-7-globos-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "dyna-7-globos-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Sete globos de vidro leitoso de 15 cm, presos em cabos de alturas livres, formando um cacho que se monta no local. A estrutura dourada tem cerca de 1,12 m de largura. Usa lâmpadas E27, que não vêm inclusas.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Altura total até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × E27",
    "bloco": "",
    "de": 1599,
    "por": 1290
@@ -851,6 +900,10 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Barra preta de 95 cm com oito globos de vidro transparente em alturas diferentes. Desenho clássico de jabuticaba em versão leve, para mesas de jantar retangulares. Usa lâmpadas E14, que não vêm inclusas.",
+   "material": "Metal · vidro transparente",
+   "cabo": "Altura total até 150 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 8 × E14",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-lite-8-focos.zip",
    "de": 1590,
    "por": 1190
@@ -951,7 +1004,15 @@
    "foto": "dornan-16-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/0ca47fa5-1d3b-4f22-9410-4e006922c4f5",
    "ref": "Nordecor Dornan 2423 (preto)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "dornan-16-globos-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Haste linear de metal preto com 16 globos de vidro leitoso de 10 cm. As hastes têm três alturas (50, 50 e 30 cm), o que deixa a composição em camadas. O fabricante recomenda lâmpadas LED G9 de até 3 W, que não vêm inclusas.",
+   "material": "Metal · vidro leitoso",
+   "tensao": "Bivolt · uso interno (IP20) · 16 × G9",
    "bloco": "",
    "de": 1699,
    "por": 1290
@@ -1040,6 +1101,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/c2882b64-6a42-4bb8-9a2d-05528277fc2d",
    "ref": "Nordecor Jabuticaba Nórdico 2074 (preto, globos âmbar)",
    "galeria": [],
+   "sobre": "Haste vertical preta com oito globos de vidro âmbar em alturas diferentes, num conjunto de 58 cm de diâmetro. A corrente é ajustável, para regular a altura na hora da instalação. Usa lâmpadas G9, que não vêm inclusas.",
+   "material": "Metal · vidro âmbar",
+   "cabo": "Corrente ajustável",
+   "tensao": "Bivolt · uso interno (IP20) · 8 × G9",
    "bloco": "",
    "de": 1699,
    "por": 1290
@@ -1168,9 +1233,9 @@
      "tipo": "Detalhe"
     }
    ],
-   "sobre": "Haste rígida com braços em preto ônix e detalhes dourados, que seguram globos de vidro leitoso em alturas diferentes. Usa lâmpadas G9, que não vêm inclusas, e a luz sai suave e difusa em volta da peça.",
+   "sobre": "Estrutura em braços de metal preto ônix com detalhes dourados, segurando sete globos de vidro leitoso de 12 cm em níveis diferentes. A luz sai suave e espalhada, boa para mesas de jantar e estar. Usa lâmpadas G9, que não vêm inclusas.",
    "material": "Metal · vidro leitoso",
-   "tensao": "Bivolt",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × G9",
    "bloco": "",
    "de": 1490,
    "por": 990
@@ -1302,11 +1367,20 @@
    "foto": "isi.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f291b934-f5d1-4243-b00f-688e3079cab4",
    "ref": "Nordecor Isi 2522 (preto)",
-   "galeria": [],
-   "sobre": "Lâmina fina de metal preto com difusor em vidro leitoso, que solta uma luz suave por baixo. Linha discreta e elegante, com 1 m de comprimento, para mesa de jantar e ilha.",
-   "material": "Metal · vidro leitoso",
-   "cabo": "1,8 m",
-   "tensao": "Bivolt",
+   "galeria": [
+    {
+     "f": "isi-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "isi-2.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
+   "sobre": "Lâmina fina de alumínio preto com uma faixa de luz difusa por baixo, que ilumina o tampo sem ofuscar. Tem 1 m de comprimento e 30 W, linha discreta e elegante para mesa de jantar e ilha.",
+   "material": "Alumínio · difusor leitoso",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 790,
    "por": 579.9
@@ -1372,7 +1446,15 @@
    "foto": "kalla-7-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/05c0ea56-07af-4d16-bf32-8422b1dc63eb",
    "ref": "Nordecor Kalla 2435 (preto e dourado)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "kalla-7-spots-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Barra de 1,55 m com sete spots direcionáveis em dourado e preto, presos em hastes de três alturas. Cada spot aponta para onde o projeto pedir, e a troca de lâmpada é por rosca, sem ferramenta. Usa lâmpadas GU10 (MR16), que não vêm inclusas.",
+   "material": "Metal · alumínio",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × GU10",
    "bloco": "",
    "de": 1365,
    "por": 1090
@@ -1548,7 +1630,24 @@
    "foto": "teol.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/5c5cd831-4f03-4c08-a236-53f53e3d5d05",
    "ref": "Nordecor Teol 2602 (preto) / 2603 (dourado)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "teol-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "teol-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "teol-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Cúpula cônica em tela metálica preta, com lâmpada aparente por dentro. Acesa, a trama desenha sombras no ambiente. Pequena e industrial, vai bem em cabeceiras, bancadas e lavabos.",
+   "material": "Metal (tela vazada)",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · 1 × E27",
    "bloco": "",
    "de": 99,
    "por": 69.9
