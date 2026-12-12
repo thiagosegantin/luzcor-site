@@ -1809,7 +1809,16 @@
    "foto": "golf.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "golf-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "golf-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Barra linear de 1,20 m com três globos leitosos reunidos em um dos lados. O desenho assimétrico deixa a peça mais leve e solta, interessante sobre mesas, aparadores e bancadas.",
    "material": "Metal branco · vidro leitoso",
    "cabo": "Regulável até 1,20 m",
@@ -3361,7 +3370,12 @@
    "foto": "soho.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "soho-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Cúpula industrial em formato de sino, em preto com detalhe em bronze. Luz direta para baixo, ótima em sequência sobre bancadas e balcões.",
    "material": "Metal preto e bronze",
    "bloco": "/pronta-entrega/blocos-3d/soho.zip",
