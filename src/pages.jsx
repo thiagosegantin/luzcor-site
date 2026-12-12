@@ -24,6 +24,7 @@ function Header() {
         <a href="/parceria-com-arquitetos-telemaco-borba/">Arquitetos</a>
         <a href="/orcamento-iluminacao-para-arquitetos/">Envie seu projeto</a>
       </nav>
+      <a className="p-cart" href="/carrinho/" aria-label="Carrinho">Carrinho <span data-cart-count hidden></span></a>
       <a className="p-wa" href={WA()} target="_blank" rel="noopener">WhatsApp</a>
     </header>
   );
@@ -70,6 +71,7 @@ function Shell({ crumb, h1, kicker, lead, children, wide, parent, head = true })
         <Visit />
       </main>
       <Footer />
+      <script src="/carrinho.js" defer></script>
     </>
   );
 }
@@ -977,6 +979,18 @@ const PE_INTRO = {
   'Infantil': 'Peças lúdicas para quartos de criança.',
 };
 
+const peAdd = (it, v) => JSON.stringify({
+  id: it.slug + (v ? '-' + PE_SLUG(v.rot) : ''), nome: it.nome, variante: v ? v.rot : undefined,
+  codigo: v && it.codigo.includes('·') ? (it.codigo.split('·').find((c) => c.toLowerCase().includes(v.rot.toLowerCase().slice(0, 4))) || it.codigo).replace(/\s*\(?(dourado|branco|preto|30 cm|50 cm)\)?\s*$/i, '').trim() : it.codigo,
+  preco: v ? v.por : it.por, de: v ? v.de : it.de, url: `/pronta-entrega/${it.slug}/`, foto: `/pronta-entrega/fotos/${it.foto}`, max: it.ultima ? 1 : undefined,
+});
+
+function AddBtns({ it, small }) {
+  const cls = small ? 'pe-add pe-add-sm' : 'btn pe-add';
+  if (it.variantes) return <div className="pe-adds">{it.variantes.map((v) => <button key={v.rot} type="button" className={cls} data-add={peAdd(it, v)}>{small ? '+ ' + v.rot : 'Adicionar · ' + v.rot}</button>)}</div>;
+  return <button type="button" className={cls} data-add={peAdd(it)}>{small ? '+ Carrinho' : 'Adicionar ao carrinho'}</button>;
+}
+
 function PePrice({ it, big }) {
   const cls = big ? 'pe-price pe-big' : 'pe-price';
   if (it.variantes) return (
@@ -1007,6 +1021,7 @@ function PeCard({ it }) {
         <p className="pe-med">{it.medidas.split(' · ')[0]}</p>
         <PePrice it={it} />
       </a>
+      <AddBtns it={it} small />
     </li>
   );
 }
@@ -1096,6 +1111,57 @@ const PE_ARQ = {
   ),
 };
 
+
+const PE_CART = {
+  path: 'carrinho/',
+  crumb: 'Carrinho',
+  private: true,
+  title: 'Carrinho | Luzcor',
+  desc: 'Seu carrinho na Luzcor: confira as peças, o total e envie o pedido pelo WhatsApp.',
+  body: () => (
+    <Shell
+      wide
+      crumb="Carrinho"
+      kicker="Seu pedido"
+      h1="Carrinho"
+      lead="Confira as peças e o total. Ao enviar, o pedido chega completo no WhatsApp da loja, com os modelos, os códigos e os preços. A Luzcor confirma a disponibilidade, o frete e combina o pagamento com você."
+    >
+      <div className="cart-wrap">
+        <div>
+          <ul id="cart-root" className="cart-list" aria-live="polite"></ul>
+          <div id="cart-empty" className="cart-empty" hidden>
+            <p>Seu carrinho está vazio.</p>
+            <a className="btn" href="/pronta-entrega/">Ver peças à pronta entrega</a>
+          </div>
+        </div>
+        <form id="cart-form" className="cart-form" hidden>
+          <p className="chap-label">Resumo</p>
+          <p className="cart-total-l">Total</p>
+          <p id="cart-total" className="cart-total"></p>
+          <label>Seu nome<input name="nome" required autoComplete="name" /></label>
+          <label>Cidade<input name="cidade" autoComplete="address-level2" placeholder="Ex.: Ponta Grossa" /></label>
+          <fieldset><legend>Entrega</legend>
+            <label className="opt"><input type="radio" name="entrega" value="Retirar na loja em Telêmaco Borba" defaultChecked /> Retirar na loja</label>
+            <label className="opt"><input type="radio" name="entrega" value="Entregar no endereço / obra" /> Entregar no endereço ou na obra</label>
+          </fieldset>
+          <fieldset><legend>Forma de pagamento</legend>
+            <label className="opt"><input type="radio" name="pagamento" value="Pix" defaultChecked /> Pix</label>
+            <label className="opt"><input type="radio" name="pagamento" value="Cartão de crédito (parcelado)" /> Cartão de crédito</label>
+            <label className="opt"><input type="radio" name="pagamento" value="Cartão de débito" /> Cartão de débito</label>
+            <label className="opt"><input type="radio" name="pagamento" value="Combinar com a loja" /> Combinar com a loja</label>
+          </fieldset>
+          <label>Observação<textarea name="obs" rows="3" placeholder="Ex.: preciso para o dia 20, quero ver a peça acesa…"></textarea></label>
+          <button className="btn cart-send" type="submit">Enviar pedido pelo WhatsApp</button>
+          <p id="cart-sent" className="cart-sent" hidden>Pedido aberto no WhatsApp. É só tocar em enviar por lá.</p>
+          <p className="cart-note">Estoque da loja, sujeito à disponibilidade. Os preços de oferta valem enquanto durarem as peças. Frete combinado no atendimento.</p>
+          <button id="cart-clear" type="button" className="cart-clear">Esvaziar carrinho</button>
+        </form>
+      </div>
+      <p className="pe-back"><a href="/pronta-entrega/">← Continuar escolhendo</a></p>
+    </Shell>
+  ),
+};
+
 const PE_INDEX = {
   path: 'pronta-entrega/',
   crumb: 'Pronta entrega',
@@ -1171,7 +1237,8 @@ const peProduct = (it) => {
               <dt>Entrega</dt><dd>Pronta entrega: retire na loja em Telêmaco Borba ou receba na obra em Ponta Grossa e região.</dd>
             </dl>
             <div className="p-cta">
-              <a className="btn" href={WA(peMsg(it))} target="_blank" rel="noopener">Quero esta peça</a>
+              <AddBtns it={it} />
+              <a className="btn btn-line" href={WA(peMsg(it))} target="_blank" rel="noopener">Comprar só esta pelo WhatsApp</a>
               <a className="btn btn-line" href={'https://wa.me/?text=' + encodeURIComponent(`${it.nome}, à pronta entrega na Luzcor: https://www.luzcor.com.br/pronta-entrega/${it.slug}/`)} target="_blank" rel="noopener">Enviar para alguém</a>
             </div>
             <a className="pe-arqlink" href={`/pronta-entrega/area-do-arquiteto/#${it.slug}`}>
@@ -1192,6 +1259,6 @@ const peProduct = (it) => {
   };
 };
 
-export const PAGES = [...BASE, PE_INDEX, PE_ARQ, ...PE_ITENS.map(peProduct), REGIAO, GUIA, ...CIDADES.map(cidadePage)];
+export const PAGES = [...BASE, PE_INDEX, PE_ARQ, PE_CART, ...PE_ITENS.map(peProduct), REGIAO, GUIA, ...CIDADES.map(cidadePage)];
 
 export { SITE };

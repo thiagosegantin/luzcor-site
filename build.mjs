@@ -168,6 +168,7 @@ ${p.html}
   for (const f of readdirSync('assets-fonte/pronta-entrega')) copyFileSync('assets-fonte/pronta-entrega/' + f, (f.endsWith('.pdf') ? 'docs/pronta-entrega/' : 'docs/pronta-entrega/fotos/') + f);
   copyFileSync('assets-fonte/logo-light.png', 'docs/logo-luzcor.png');
   copyFileSync('assets-fonte/favicon.png', 'docs/favicon.png');
+  copyFileSync('src/carrinho.js', 'docs/carrinho.js');
   const urls = [SITE, ...pages.filter((p) => !p.private).map((p) => SITE + p.path)];
   writeFileSync('docs/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`);
   writeFileSync('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u, i) => `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><priority>${i ? '0.8' : '1.0'}</priority></url>`).join('\n')}\n</urlset>\n`);
