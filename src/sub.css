@@ -419,3 +419,6 @@ button.btn { border: 0; cursor: pointer; font-family: inherit; }
 .pe-galnote { font-size: 12px; color: var(--ivory-3); }
 .pe-photo img#pe-main { object-fit: contain; }
 .loja .pe-litag { background: #2a0c06; color: #fdc20c; }
+.pe-sobre { margin: 22px 0 4px; }
+.pe-sobre h2 { font: 700 11px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: #a8740a; margin: 0 0 10px; }
+.pe-sobre p { margin: 0; line-height: 1.65; }

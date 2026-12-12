@@ -1260,9 +1260,13 @@ const peProduct = (it) => {
               {it.medidas && <><dt>Medidas</dt><dd>{it.medidas}</dd></>}
               <dt>Luz</dt><dd>{it.luz}</dd>
               <dt>Acabamento</dt><dd>{it.acabamento}</dd>
+              {it.material && <><dt>Material</dt><dd>{it.material}</dd></>}
               {it.potencia && <><dt>Potência</dt><dd>{it.potencia}</dd></>}
+              {it.cabo && <><dt>Cabo</dt><dd>{it.cabo}</dd></>}
+              {it.tensao && <><dt>Elétrica</dt><dd>{it.tensao}</dd></>}
               <dt>Entrega</dt><dd>Pronta entrega: retire na loja em Telêmaco Borba ou receba na obra em Ponta Grossa e região.</dd>
             </dl>
+            {it.sobre && <div className="pe-sobre"><h2>Sobre a peça</h2><p>{it.sobre}</p></div>}
             <div className="p-cta">
               <AddBtns it={it} />
               <a className="btn btn-line" href={WA(peMsg(it))} target="_blank" rel="noopener">Comprar só esta pelo WhatsApp</a>

@@ -29,6 +29,9 @@
    "skp": "https://3dwarehouse.sketchup.com/model/cdccc543-de7b-4af5-8c38-e1bdadd10c0e",
    "ref": "Nordecor Tamis 2 módulos (preto)",
    "galeria": [],
+   "sobre": "Dois aros concêntricos em alumínio que se cruzam em onda, com difusor acrílico que espalha a luz de forma contínua e sem pontos. Com 115 W, ilumina bem uma sala inteira e funciona como peça escultural sobre mesa ou estar.",
+   "material": "Alumínio · difusor acrílico",
+   "tensao": "Bivolt",
    "bloco": "",
    "de": 1290,
    "por": 990
@@ -60,6 +63,10 @@
      "tipo": "Acesa · detalhe"
     }
    ],
+   "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
+   "material": "Alumínio · acrílico cristal",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1999,
    "por": 949.9
@@ -82,6 +89,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/a0cc5b1b-c948-44ac-8942-80f64846f3c2",
    "ref": "Nordecor Misa 2086 (marrom)",
    "galeria": [],
+   "sobre": "Corpo único de alumínio desenhado em laços que se cruzam, com LED embutido em toda a volta. É a maior da família Missa: 62 W e 6.200 lúmens, luz geral de verdade para salas de jantar e estar.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1216,
    "por": 959.9
@@ -109,6 +120,10 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "A versão compacta da Missa: um laço de alumínio com LED embutido que desenha uma linha de luz contínua. Proporção boa para mesas de 4 lugares, quartos e espaços menores.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 890,
    "por": 690
@@ -140,6 +155,10 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Fita de alumínio entrelaçada em laço, com faixa de acrílico cristal acompanhando o desenho. A luz sai contínua ao longo de toda a peça, cerca de 3.600 lúmens, e o formato alongado acompanha bem mesas retangulares.",
+   "material": "Alumínio · acrílico cristal",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1290,
    "por": 890
@@ -265,6 +284,9 @@
    "skp": "https://3dwarehouse.sketchup.com/model/0d3907ee-67ca-4d3f-b23a-0fa5e6863a2c",
    "ref": "Nordecor Tep 2083 (marrom)",
    "galeria": [],
+   "sobre": "Uma única fita de alumínio dobrada em laços tridimensionais, com LED embutido. De qualquer ângulo a peça muda de desenho, por isso funciona bem no centro do ambiente.",
+   "material": "Alumínio",
+   "tensao": "Bivolt",
    "bloco": "",
    "de": 1399,
    "por": 890
@@ -287,6 +309,9 @@
    "skp": "",
    "ref": "Astraled Izar PL-9814 (dourado)",
    "galeria": [],
+   "sobre": "Três quadrados de luz em alumínio, montados em cascata e presos por cabos com cristais. Com 64 W e cerca de 5.100 lúmens, ilumina bem e marca presença em salas e halls.",
+   "material": "Alumínio · cristais no cabeamento",
+   "tensao": "Bivolt",
    "bloco": "/pronta-entrega/blocos-3d/izar-quadrado-triplo.zip",
    "variantes": [
     {
@@ -573,6 +598,10 @@
      "tipo": "Medidas"
     }
    ],
+   "sobre": "Cinco aros iluminados, de Ø 120 a Ø 40 cm, cada um com altura regulável, para montar a composição no local. Feita para pé-direito alto, halls e vãos de escada: são 4 metros de cabo e 243 W. O LED não é dimerizável.",
+   "material": "Alumínio · difusor acrílico",
+   "cabo": "4 m (alturas reguláveis)",
+   "tensao": "Bivolt · uso interno (IP20) · não dimerizável",
    "bloco": "/pronta-entrega/blocos-3d/cosmos-400-5-aneis.zip",
    "de": 3990,
    "por": 3490
@@ -595,6 +624,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/1a5b43b4-753b-41dc-8818-bb408d1164a4",
    "ref": "Nordecor Inverse 4 aros 2167 (preto)",
    "galeria": [],
+   "sobre": "Quatro aros de alumínio com difusor de silicone, inclinados e encaixados em espiral. O cabo chega a 5 metros, o que deixa a peça certa para pé-direito duplo, mezaninos e escadas. São 99 W e cerca de 7.900 lúmens.",
+   "material": "Alumínio · difusor de silicone",
+   "cabo": "Regulável até 5 m",
+   "tensao": "Bivolt · uso interno (IP20)",
    "bloco": "",
    "de": 1990,
    "por": 1690
@@ -652,6 +685,9 @@
      "tipo": "Detalhe"
     }
    ],
+   "sobre": "Quatro aros de alumínio de tamanhos diferentes, alinhados lado a lado em fila. A composição tem cerca de 1,15 m de largura e acompanha mesas de jantar compridas e bancadas.",
+   "material": "Alumínio",
+   "tensao": "Bivolt",
    "bloco": "",
    "de": 1190,
    "por": 949.9
@@ -1132,6 +1168,9 @@
      "tipo": "Detalhe"
     }
    ],
+   "sobre": "Haste rígida com braços em preto ônix e detalhes dourados, que seguram globos de vidro leitoso em alturas diferentes. Usa lâmpadas G9, que não vêm inclusas, e a luz sai suave e difusa em volta da peça.",
+   "material": "Metal · vidro leitoso",
+   "tensao": "Bivolt",
    "bloco": "",
    "de": 1490,
    "por": 990
@@ -1264,6 +1303,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/f291b934-f5d1-4243-b00f-688e3079cab4",
    "ref": "Nordecor Isi 2522 (preto)",
    "galeria": [],
+   "sobre": "Lâmina fina de metal preto com difusor em vidro leitoso, que solta uma luz suave por baixo. Linha discreta e elegante, com 1 m de comprimento, para mesa de jantar e ilha.",
+   "material": "Metal · vidro leitoso",
+   "cabo": "1,8 m",
+   "tensao": "Bivolt",
    "bloco": "",
    "de": 790,
    "por": 579.9
@@ -2242,6 +2285,9 @@
    "skp": "https://casoca.com.br/pendente-plantae-gmh-trade.html",
    "ref": "GMH Plantae Fos (preto)",
    "galeria": [],
+   "sobre": "Junta vaso e luminária: um compartimento para plantas suspenso, com LED integrado de 15 W iluminando o conjunto. Cria jardins suspensos sobre bancadas, varandas e cantos de leitura.",
+   "material": "Alumínio",
+   "tensao": "127 V a 220 V",
    "bloco": "",
    "de": 629,
    "por": 499.9
@@ -2488,6 +2534,10 @@
    "skp": "",
    "ref": "GMH Cargo P-CARGO (metal e corda)",
    "galeria": [],
+   "sobre": "Estrutura metálica preta em formato geométrico, com cabo revestido de corda natural e lâmpada aparente. Mistura o industrial com o rústico e combina com lâmpadas de filamento.",
+   "material": "Metal · corda natural",
+   "cabo": "1,5 m",
+   "tensao": "127 V a 220 V · E27 até 60 W · uso interno (IP20)",
    "bloco": "/pronta-entrega/blocos-3d/cargo.zip",
    "de": 209.9,
    "por": 189.9
@@ -2510,6 +2560,10 @@
    "skp": "",
    "ref": "GMH Trapiche P-TRAPICHE (preto)",
    "galeria": [],
+   "sobre": "Cúpula metálica preta arredondada, com faixa trançada em corda e cabo também em corda natural. Fica bem em varandas cobertas, áreas gourmet e cozinhas de estilo rústico.",
+   "material": "Metal · corda natural",
+   "cabo": "1,5 m",
+   "tensao": "127 V a 220 V · E27 até 60 W · uso interno (IP20)",
    "bloco": "/pronta-entrega/blocos-3d/trapiche.zip",
    "de": 399.9,
    "por": 339.9
