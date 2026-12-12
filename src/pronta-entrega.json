@@ -327,7 +327,12 @@
    "foto": "izar-quadrado-triplo.jpg",
    "skp": "",
    "ref": "Astraled Izar PL-9814 (dourado)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "izar-quadrado-triplo-1.jpg",
+     "tipo": "Versão branca"
+    }
+   ],
    "sobre": "Três quadrados de luz em alumínio, montados em cascata e presos por cabos com cristais. Com 64 W e cerca de 5.100 lúmens, ilumina bem e marca presença em salas e halls.",
    "material": "Alumínio · cristais no cabeamento",
    "tensao": "Bivolt",
@@ -471,6 +476,9 @@
    "skp": "",
    "ref": "Astraled Beta Persei PL-9714 (preto) / PL-9715 (dourado)",
    "galeria": [],
+   "sobre": "Composição gráfica de quadrados e réguas de luz sobrepostos, em alumínio e metal. Funciona como desenho no teto, sobre mesas de jantar e em salas com pé-direito generoso.",
+   "material": "Alumínio · metal",
+   "tensao": "Bivolt (100–240 V)",
    "bloco": "/pronta-entrega/blocos-3d/beta-persei.zip",
    "de": 1490,
    "por": 990
@@ -961,6 +969,9 @@
    "skp": "",
    "ref": "Orluce Cosmos III (preto fosco)",
    "galeria": [],
+   "sobre": "Estrutura molecular em aço, com hastes cruzadas que seguram dez mini globos de vidro. Usa lâmpadas G9, que não vêm inclusas. Peça leve, que chama atenção sem pesar no ambiente.",
+   "material": "Aço · vidro",
+   "tensao": "Bivolt · 10 × G9",
    "bloco": "/pronta-entrega/blocos-3d/cosmos-iii-10-g9.zip",
    "de": 1790,
    "por": 1390
@@ -983,6 +994,9 @@
    "skp": "",
    "ref": "Astraled Markab PT-1004 (preto, vidro fumê)",
    "galeria": [],
+   "sobre": "Lustre molecular em metal preto com dez globos de vidro fumê, em um conjunto de cerca de 1,05 m. Fica especialmente bonito com lâmpadas de filamento G45, que não vêm inclusas.",
+   "material": "Metal preto · vidro fumê",
+   "tensao": "Bivolt · uso interno (IP20) · 10 × E27",
    "bloco": "/pronta-entrega/blocos-3d/markab-10-e27.zip",
    "de": 1890,
    "por": 1390
@@ -1079,6 +1093,9 @@
    "skp": "",
    "ref": "Astraled Maunder PT-1015 (dourado, vidro leitoso)",
    "galeria": [],
+   "sobre": "Lustre radial com braços curvos em metal dourado e oito globos de vidro branco fosco em níveis alternados. A luz sai suave e espalhada, boa para salas de jantar e estar. Usa lâmpadas E27, que não vêm inclusas.",
+   "material": "Metal dourado · vidro branco fosco",
+   "tensao": "Bivolt · 8 × E27",
    "bloco": "/pronta-entrega/blocos-3d/maunder.zip",
    "de": 1200,
    "por": 990
@@ -1184,6 +1201,9 @@
      "tipo": "Medidas"
     }
    ],
+   "sobre": "Haste vertical em aço dourado com braços horizontais que seguram globos de vidro transparente com lâmpada aparente. Visual leve e moderno para salas e halls. Usa lâmpadas G9, que não vêm inclusas.",
+   "material": "Aço dourado · vidro transparente",
+   "tensao": "Bivolt · G9",
    "bloco": "/pronta-entrega/blocos-3d/cosmo-ii-dourado.zip",
    "de": 1490,
    "por": 1190
@@ -1258,6 +1278,9 @@
    "skp": "https://3dwarehouse.sketchup.com/model/8bfb75ec-7d11-49f6-bbe6-f81c230aeb7d",
    "ref": "Montare Jade 4+1 313.140",
    "galeria": [],
+   "sobre": "Haste linear de 1,40 m com cinco spots direcionáveis em preto e dourado, em alturas alternadas. Cada spot aponta para onde o projeto pedir: mesa, bancada ou quadro. Usa lâmpadas dicroicas PAR16 (soquete GU10), que não vêm inclusas.",
+   "material": "Metal (alumínio)",
+   "tensao": "Bivolt · 5 × GU10",
    "bloco": "",
    "de": 1290,
    "por": 990
@@ -2186,6 +2209,10 @@
    "skp": "",
    "ref": "Llum Bronzearte São Paulo",
    "galeria": [],
+   "sobre": "Cúpula em PVC revestida de tecido 100% algodão, com pingentes de cristal de alto brilho e suspensão em corrente. Existe em 1 luz (Ø 22 cm) e em 3 luzes (Ø 40 ou Ø 46 cm), com lâmpadas E27 não inclusas.",
+   "material": "Tecido 100% algodão sobre PVC · cristais",
+   "cabo": "1 m",
+   "tensao": "Bivolt · E27 · 5 anos de garantia do fabricante",
    "bloco": "/pronta-entrega/blocos-3d/sao-paulo.zip",
    "de": 450,
    "por": 290
@@ -2274,6 +2301,10 @@
    "skp": "",
    "ref": "GMH Borneu (bambu natural)",
    "galeria": [],
+   "sobre": "Cúpula orgânica feita inteiramente em fibra de bambu natural, tecida à mão, com cabo revestido em corda. A trama filtra a luz e desenha sombras no teto. Por ser material natural, cada peça pode variar um pouco de cor e textura.",
+   "material": "Fibra de bambu natural",
+   "cabo": "1,5 m (Ø 50) · 2 m (Ø 60) · 4 m (Ø 80)",
+   "tensao": "Bivolt · uso interno (IP20) · E27 até 60 W",
    "bloco": "/pronta-entrega/blocos-3d/borneau.zip",
    "de": 689.9,
    "por": 449.9
@@ -2296,6 +2327,10 @@
    "skp": "",
    "ref": "GMH Fatu (madeira e fibra de bambu)",
    "galeria": [],
+   "sobre": "Cúpula em gota, de madeira e fibra de bambu trançada, com cabo em corda. Traz luz quente e filtrada para varandas cobertas, salas e quartos. Por ser material natural, pode variar um pouco de cor e textura.",
+   "material": "Madeira · fibra de bambu",
+   "cabo": "1,5 m",
+   "tensao": "Bivolt · uso interno (IP20) · E27 até 60 W",
    "bloco": "/pronta-entrega/blocos-3d/fatu.zip",
    "de": 729.9,
    "por": 590
@@ -2386,7 +2421,8 @@
    "galeria": [],
    "sobre": "Junta vaso e luminária: um compartimento para plantas suspenso, com LED integrado de 15 W iluminando o conjunto. Cria jardins suspensos sobre bancadas, varandas e cantos de leitura.",
    "material": "Alumínio",
-   "tensao": "127 V a 220 V",
+   "cabo": "1,5 m",
+   "tensao": "Bivolt · uso interno (IP20) · LED integrado, cerca de 900 lúmens",
    "bloco": "",
    "de": 629,
    "por": 499.9
