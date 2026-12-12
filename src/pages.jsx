@@ -1070,7 +1070,7 @@ const PE_ARQ = {
         <a className="btn btn-line" href={WA('Olá, Luzcor! Sou arquiteto(a) e vim pela Área do Arquiteto.')} target="_blank" rel="noopener">WhatsApp</a>
       </div>
       <section className="pe-how">
-        <div><b>1</b><p>Encontre a peça e baixe o bloco 3D (.skp). O link abre o 3D Warehouse, a biblioteca oficial do SketchUp; entre com a conta Trimble/SketchUp e clique em Download.</p></div>
+        <div><b>1</b><p>Encontre a peça e baixe o bloco 3D (.skp). O link abre a biblioteca onde o fabricante publica o bloco (3D Warehouse, do SketchUp, ou Casoca); entre com a sua conta gratuita e clique em Download.</p></div>
         <div><b>2</b><p>Arraste o arquivo para o SketchUp e posicione a luminária no projeto do cliente.</p></div>
         <div><b>3</b><p>Envie o projeto para a Luzcor: a peça está na loja, pronta para entrega na obra.</p></div>
       </section>
