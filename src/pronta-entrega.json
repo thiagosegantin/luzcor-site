@@ -69,14 +69,6 @@
      "tipo": "Acesa"
     },
     {
-     "f": "kile-7.jpg",
-     "tipo": "Acesa"
-    },
-    {
-     "f": "kile-9.jpg",
-     "tipo": "Acesa"
-    },
-    {
      "f": "kile-1.jpg",
      "tipo": "Acesa · detalhe"
     },
@@ -204,10 +196,6 @@
     {
      "f": "bie-1.jpg",
      "tipo": "Acesa · detalhe"
-    },
-    {
-     "f": "bie-2.jpg",
-     "tipo": "Acesa · ambiente"
     }
    ],
    "sobre": "Fita de alumínio entrelaçada em laço, com faixa de acrílico cristal acompanhando o desenho. A luz sai contínua ao longo de toda a peça, cerca de 3.600 lúmens, e o formato alongado acompanha bem mesas retangulares.",
@@ -421,10 +409,6 @@
    "ref": "Astraled Izar PL-9814 (dourado)",
    "galeria": [
     {
-     "f": "izar-quadrado-triplo-2.jpg",
-     "tipo": "Acesa"
-    },
-    {
      "f": "izar-quadrado-triplo-1.jpg",
      "tipo": "Versão branca"
     }
@@ -464,10 +448,6 @@
    "skp": "https://3dwarehouse.sketchup.com/model/047ab3f3-95c4-4a79-bdac-9785985e1771",
    "ref": "Nordecor Daire",
    "galeria": [
-    {
-     "f": "daire-2.jpg",
-     "tipo": "Acesa · ambiente"
-    },
     {
      "f": "daire-6.jpg",
      "tipo": "Acesa · ambiente"
@@ -648,10 +628,6 @@
    "ref": "",
    "galeria": [
     {
-     "f": "5-aneis-cristal-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
      "f": "5-aneis-cristal-2.jpg",
      "tipo": "Acesa · ambiente"
     }
@@ -772,10 +748,6 @@
    "ref": "GMH Cosmos 400",
    "galeria": [
     {
-     "f": "cosmos-400-5-aneis-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
      "f": "cosmos-400-5-aneis-2.jpg",
      "tipo": "Acesa"
     },
@@ -814,10 +786,6 @@
    "skp": "https://3dwarehouse.sketchup.com/model/1a5b43b4-753b-41dc-8818-bb408d1164a4",
    "ref": "Nordecor Inverse 4 aros 2167 (preto)",
    "galeria": [
-    {
-     "f": "inverse-4-aneis-4.jpg",
-     "tipo": "Acesa"
-    },
     {
      "f": "inverse-4-aneis-1.jpg",
      "tipo": "Produto"
@@ -881,10 +849,6 @@
    "skp": "https://3dwarehouse.sketchup.com/model/fa0bd49a-56ad-420a-83db-fff6172f5f43",
    "ref": "Nordecor Cler 2377 (preto)",
    "galeria": [
-    {
-     "f": "cler-5.jpg",
-     "tipo": "Acesa · ambiente"
-    },
     {
      "f": "cler-1.jpg",
      "tipo": "Acesa"
@@ -1030,12 +994,7 @@
    "foto": "6-aneis-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "6-aneis-cristal-2.jpg",
-     "tipo": "Acesa · ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Seis anéis dourados com cristais, em cascata vertical de Ø 80 a Ø 30 cm. Os cristais espalham reflexos quando a peça acende. Pensada para pé-direito duplo, vãos de escada e halls de entrada.",
    "material": "Metal dourado · cristais",
    "bloco": "/pronta-entrega/blocos-3d/6-aneis-cristal.zip",
@@ -1091,10 +1050,6 @@
      "tipo": "Acesa"
     },
     {
-     "f": "dyna-7-globos-2.jpg",
-     "tipo": "Ambiente"
-    },
-    {
      "f": "dyna-7-globos-3.jpg",
      "tipo": "Ambiente"
     }
@@ -1124,12 +1079,7 @@
    "foto": "jabuticaba-lite-8-focos.jpg",
    "skp": "",
    "ref": "Nordecor Jabuticaba Lite 2270 (preto)",
-   "galeria": [
-    {
-     "f": "jabuticaba-lite-8-focos-3.jpg",
-     "tipo": "Acesa · ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Barra preta de 95 cm com oito globos de vidro transparente em alturas diferentes. Desenho clássico de jabuticaba em versão leve, para mesas de jantar retangulares. Usa lâmpadas E14, que não vêm inclusas.",
    "material": "Metal · vidro transparente",
    "cabo": "Altura total até 150 cm",
@@ -1233,10 +1183,6 @@
    "ref": "Astraled Markab PT-1004 (preto, vidro fumê)",
    "galeria": [
     {
-     "f": "markab-10-e27-2.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
      "f": "markab-10-e27-1.jpg",
      "tipo": "Ambiente"
     }
@@ -1266,18 +1212,6 @@
    "skp": "https://3dwarehouse.sketchup.com/model/0ca47fa5-1d3b-4f22-9410-4e006922c4f5",
    "ref": "Nordecor Dornan 2423 (preto)",
    "galeria": [
-    {
-     "f": "dornan-16-globos-5.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
-     "f": "dornan-16-globos-6.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
-     "f": "dornan-16-globos-1.jpg",
-     "tipo": "Ambiente"
-    },
     {
      "f": "dornan-16-globos-2.jpg",
      "tipo": "Produto"
@@ -1345,12 +1279,7 @@
    "foto": "jabuticaba-9-globos.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "jabuticaba-9-globos-1.jpg",
-     "tipo": "Acesa"
-    }
-   ],
+   "galeria": [],
    "sobre": "Barra linear dourada com nove globos de vidro âmbar pendurados em alturas alternadas, como um cacho. O âmbar dá uma luz quente e acolhedora, boa para mesas de jantar e bancadas.",
    "material": "Metal dourado · vidro âmbar",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-9-globos.zip",
@@ -1374,12 +1303,7 @@
    "foto": "maunder.jpg",
    "skp": "",
    "ref": "Astraled Maunder PT-1015 (dourado, vidro leitoso)",
-   "galeria": [
-    {
-     "f": "maunder-1.jpg",
-     "tipo": "Acesa · ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Lustre radial com braços curvos em metal dourado e oito globos de vidro branco fosco em níveis alternados. A luz sai suave e espalhada, boa para salas de jantar e estar. Usa lâmpadas E27, que não vêm inclusas.",
    "material": "Metal dourado · vidro branco fosco",
    "tensao": "Bivolt · 8 × E27",
@@ -1408,10 +1332,6 @@
     {
      "f": "nordico-jabuticaba-8-globos-4.jpg",
      "tipo": "Ambiente"
-    },
-    {
-     "f": "nordico-jabuticaba-8-globos-6.jpg",
-     "tipo": "Acesa · detalhe"
     },
     {
      "f": "nordico-jabuticaba-8-globos-1.jpg",
@@ -1475,12 +1395,7 @@
    "foto": "jabuticaba-11-globos-fume.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "jabuticaba-11-globos-fume-1.jpg",
-     "tipo": "Acesa · ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Onze globos de vidro fumê agrupados sob uma barra dourada e preta. O fumê filtra a luz e deixa o ambiente mais intimista, com brilho âmbar nos globos. Para mesas de jantar e bancadas.",
    "material": "Metal dourado e preto · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-11-globos-fume.zip",
@@ -1505,14 +1420,6 @@
    "skp": "",
    "ref": "Orluce Cosmos II OR1182 (dourado)",
    "galeria": [
-    {
-     "f": "cosmo-ii-dourado-1.jpg",
-     "tipo": "Ambiente"
-    },
-    {
-     "f": "cosmo-ii-dourado-2.jpg",
-     "tipo": "Detalhe"
-    },
     {
      "f": "cosmo-ii-dourado-3.jpg",
      "tipo": "Medidas"
@@ -1696,12 +1603,7 @@
    "foto": "golf.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "golf-1.jpg",
-     "tipo": "Ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Barra linear de 1,20 m com três globos leitosos reunidos em um dos lados. O desenho assimétrico deixa a peça mais leve e solta, interessante sobre mesas, aparadores e bancadas.",
    "material": "Metal branco · vidro leitoso",
    "cabo": "Regulável até 1,20 m",
@@ -1790,16 +1692,7 @@
    "foto": "linear-5-spots-mr11.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "linear-5-spots-mr11-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
-     "f": "linear-5-spots-mr11-2.jpg",
-     "tipo": "Acesa · ambiente"
-    }
-   ],
+   "galeria": [],
    "sobre": "Barra com cinco spots direcionáveis, cada um podendo apontar para um lado. Dá luz de destaque sobre ilhas, bancadas e mesas compridas, em preto com detalhes dourados.",
    "material": "Metal preto e dourado",
    "tensao": "5 × MR11",
@@ -1851,10 +1744,6 @@
    "galeria": [
     {
      "f": "kalla-7-spots-1.jpg",
-     "tipo": "Ambiente"
-    },
-    {
-     "f": "kalla-7-spots-3.jpg",
      "tipo": "Ambiente"
     },
     {
@@ -2302,16 +2191,7 @@
    "foto": "dot-redondo.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f5bc9ae2-da5e-4af0-bc5d-5673c6030cbb",
    "ref": "Spotline Dot (preto)",
-   "galeria": [
-    {
-     "f": "dot-redondo-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
-    {
-     "f": "dot-redondo-2.jpg",
-     "tipo": "Acesa"
-    }
-   ],
+   "galeria": [],
    "sobre": "Disco fino de luz difusa preso por haste. Desenho mínimo que ilumina de forma uniforme, bom para mesas redondas, quartos e escritórios.",
    "material": "Alumínio preto · difusor",
    "tensao": "LED integrado 19 W · 3.000 K",
@@ -2451,10 +2331,6 @@
    "skp": "",
    "ref": "",
    "galeria": [
-    {
-     "f": "lua-vidro-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
     {
      "f": "lua-vidro-3.jpg",
      "tipo": "Acesa · ambiente"
@@ -2701,12 +2577,7 @@
    "foto": "oval-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [
-    {
-     "f": "oval-cristal-1.jpg",
-     "tipo": "Acesa"
-    }
-   ],
+   "galeria": [],
    "sobre": "Elo oval em cristal acrílico texturizado com acabamento dourado. A textura espalha a luz e faz a peça inteira brilhar. Para cabeceiras e bancadas.",
    "material": "Metal dourado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/oval-cristal.zip",
@@ -2839,10 +2710,6 @@
    "skp": "",
    "ref": "G-Light Bioma (fibra de bambu)",
    "galeria": [
-    {
-     "f": "bioma-2.jpg",
-     "tipo": "Acesa · ambiente"
-    },
     {
      "f": "bioma-1.jpg",
      "tipo": "Ambiente"
@@ -3195,10 +3062,6 @@
    "skp": "",
    "ref": "",
    "galeria": [
-    {
-     "f": "corda-dupla-1.jpg",
-     "tipo": "Acesa · ambiente"
-    },
     {
      "f": "corda-dupla-2.jpg",
      "tipo": "Acesa · ambiente"
