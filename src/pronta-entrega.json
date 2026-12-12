@@ -1179,12 +1179,16 @@
    "ref": "Nordecor Jabuticaba Lite 2270 (preto)",
    "galeria": [
     {
-     "f": "jabuticaba-lite-8-focos-1.jpg",
-     "tipo": "Produto"
+     "f": "jabuticaba-lite-8-focos-3.jpg",
+     "tipo": "Acesa · ambiente"
     },
     {
      "f": "jabuticaba-lite-8-focos-2.jpg",
      "tipo": "Ambiente"
+    },
+    {
+     "f": "jabuticaba-lite-8-focos-1.jpg",
+     "tipo": "Produto"
     }
    ],
    "sobre": "Barra preta de 95 cm com oito globos de vidro transparente em alturas diferentes. Desenho clássico de jabuticaba em versão leve, para mesas de jantar retangulares. Usa lâmpadas E14, que não vêm inclusas.",
@@ -1293,6 +1297,10 @@
    "skp": "",
    "ref": "Astraled Markab PT-1004 (preto, vidro fumê)",
    "galeria": [
+    {
+     "f": "markab-10-e27-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
     {
      "f": "markab-10-e27-1.jpg",
      "tipo": "Ambiente"
@@ -1473,6 +1481,10 @@
     {
      "f": "nordico-jabuticaba-8-globos-5.jpg",
      "tipo": "Ambiente"
+    },
+    {
+     "f": "nordico-jabuticaba-8-globos-6.jpg",
+     "tipo": "Acesa · detalhe"
     },
     {
      "f": "nordico-jabuticaba-8-globos-1.jpg",
