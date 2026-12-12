@@ -67,6 +67,10 @@
     {
      "f": "kile-2.jpg",
      "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "kile-3.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
@@ -190,6 +194,10 @@
     {
      "f": "ladja-1.jpg",
      "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "ladja-2.jpg",
+     "tipo": "Ambiente"
     }
    ],
    "sobre": "Disco fino de alumínio com difusor por baixo, que espalha uma luz uniforme e sem ofuscamento. Desenho limpo para quartos, salas e escritórios, quando se quer luz geral sem chamar atenção para a peça.",
@@ -243,6 +251,10 @@
     {
      "f": "ivair-1.jpg",
      "tipo": "Acesa"
+    },
+    {
+     "f": "ivair-2.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Laço alongado de alumínio branco com LED que emite luz para todos os lados (360°). Tem cerca de 1,25 m e acompanha bem mesas de jantar retangulares e bancadas.",
@@ -274,6 +286,10 @@
     {
      "f": "lon-1.jpg",
      "tipo": "Detalhe"
+    },
+    {
+     "f": "lon-2.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Linha de alumínio dourado fosco desenhando uma onda de 1 m, com LED embutido e cabos nas pontas. Leve e gráfica, para mesas de jantar e bancadas.",
@@ -383,6 +399,18 @@
     {
      "f": "daire-4.jpg",
      "tipo": "Medidas"
+    },
+    {
+     "f": "daire-5.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "daire-6.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "daire-7.jpg",
+     "tipo": "Ambiente"
     }
    ],
    "sobre": "Quatro anéis finos de alumínio preto, de 80, 65, 50 e 35 cm, cada um no seu cabo, para montar a composição na altura que o projeto pedir. São 110 W e cerca de 8.800 lúmens, luz para salas amplas e pé-direito alto.",
@@ -657,7 +685,20 @@
    "foto": "inverse-4-aneis.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/1a5b43b4-753b-41dc-8818-bb408d1164a4",
    "ref": "Nordecor Inverse 4 aros 2167 (preto)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "inverse-4-aneis-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "inverse-4-aneis-2.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "inverse-4-aneis-3.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Quatro aros de alumínio com difusor de silicone, inclinados e encaixados em espiral. O cabo chega a 5 metros, o que deixa a peça certa para pé-direito duplo, mezaninos e escadas. São 99 W e cerca de 7.900 lúmens.",
    "material": "Alumínio · difusor de silicone",
    "cabo": "Cabo de aço regulável até 5 m",
@@ -717,6 +758,10 @@
     {
      "f": "cler-3.jpg",
      "tipo": "Detalhe"
+    },
+    {
+     "f": "cler-4.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Quatro aros de alumínio de tamanhos diferentes, alinhados lado a lado em fila. A composição tem cerca de 1,15 m de largura e acompanha mesas de jantar compridas e bancadas.",
@@ -748,6 +793,10 @@
     {
      "f": "hoop-duo-1.jpg",
      "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "hoop-duo-2.jpg",
+     "tipo": "Produto"
     }
    ],
    "sobre": "Dois aros de metal preto com acabamento cobre, de 60 e 40 cm, sobrepostos, com globos de vidro leitoso de 15 cm. Os aros também têm LED e acendem junto com os globos, somando cerca de 6.900 lúmens.",
@@ -870,6 +919,10 @@
     },
     {
      "f": "dyna-7-globos-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "dyna-7-globos-3.jpg",
      "tipo": "Ambiente"
     }
    ],
@@ -1022,6 +1075,10 @@
     {
      "f": "dornan-16-globos-1.jpg",
      "tipo": "Ambiente"
+    },
+    {
+     "f": "dornan-16-globos-2.jpg",
+     "tipo": "Produto"
     }
    ],
    "sobre": "Haste linear de metal preto com 16 globos de vidro leitoso de 10 cm. As hastes têm três alturas (50, 50 e 30 cm), o que deixa a composição em camadas. O fabricante recomenda lâmpadas LED G9 de até 3 W, que não vêm inclusas.",
@@ -1251,6 +1308,14 @@
     {
      "f": "romai-1.jpg",
      "tipo": "Detalhe"
+    },
+    {
+     "f": "romai-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "romai-3.jpg",
+     "tipo": "Detalhe"
     }
    ],
    "sobre": "Estrutura em braços de metal preto ônix com detalhes dourados, segurando sete globos de vidro leitoso de 12 cm em níveis diferentes. A luz sai suave e espalhada, boa para mesas de jantar e estar. Usa lâmpadas G9, que não vêm inclusas.",
@@ -1398,6 +1463,10 @@
     {
      "f": "isi-2.jpg",
      "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "isi-3.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Lâmina fina de alumínio preto com uma faixa de luz difusa por baixo, que ilumina o tampo sem ofuscar. Tem 1 m de comprimento e 30 W, linha discreta e elegante para mesa de jantar e ilha.",
@@ -1473,6 +1542,10 @@
     {
      "f": "kalla-7-spots-1.jpg",
      "tipo": "Ambiente"
+    },
+    {
+     "f": "kalla-7-spots-2.jpg",
+     "tipo": "Produto"
     }
    ],
    "sobre": "Barra de 1,55 m com sete spots direcionáveis em dourado e preto, presos em hastes de três alturas. Cada spot aponta para onde o projeto pedir, e a troca de lâmpada é por rosca, sem ferramenta. Usa lâmpadas GU10 (MR16), que não vêm inclusas.",
