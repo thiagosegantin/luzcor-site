@@ -10,21 +10,24 @@ import { ADDRESS, CITIES, EMAIL, FAQ, HOURS, MAPS, PHONE_TXT, PHONE_TEL, REVIEWS
 
 const WA = (m) => wa(m || 'Olá, Luzcor! Vim pelo site e gostaria de atendimento.');
 
-function Header() {
+function Header({ active = '' }) {
+  const L = [
+    ['/pronta-entrega/', 'Pronta entrega', 'hl'],
+    ['/luzcor-iluminacao-variedade-de-produtos/', 'Produtos'],
+    ['/atelie-luminarias-sob-medida/', 'Ateliê'],
+    ['/consultoria-de-iluminacao-em-telemaco-borba/', 'Consultoria'],
+    ['/pronta-entrega/area-do-arquiteto/', 'Área do Arquiteto'],
+    ['/orcamento-iluminacao-para-arquitetos/', 'Envie seu projeto'],
+  ];
   return (
     <header className="p-nav">
       <a href="/" className="p-logo" aria-label="Luzcor Iluminação, página inicial">
         <img src={logoLight} alt="Luzcor Iluminação" width="407" height="104" />
       </a>
       <nav aria-label="Principal">
-        <a href="/pronta-entrega/">Pronta entrega</a>
-        <a href="/luzcor-iluminacao-variedade-de-produtos/">Produtos</a>
-        <a href="/atelie-luminarias-sob-medida/">Ateliê</a>
-        <a href="/consultoria-de-iluminacao-em-telemaco-borba/">Consultoria</a>
-        <a href="/parceria-com-arquitetos-telemaco-borba/">Arquitetos</a>
-        <a href="/orcamento-iluminacao-para-arquitetos/">Envie seu projeto</a>
+        {L.map(([h, t, hl]) => <a key={h} href={h} className={[hl && 'hl', active === h && 'on'].filter(Boolean).join(' ') || undefined} aria-current={active === h ? 'page' : undefined}>{t}</a>)}
       </nav>
-      <a className="p-cart" href="/carrinho/" aria-label="Carrinho">Carrinho <span data-cart-count hidden></span></a>
+      <a className="p-cart" href="/carrinho/" aria-label="Carrinho"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 4h2.2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/><circle cx="9.5" cy="19.5" r="1.4" fill="currentColor"/><circle cx="17" cy="19.5" r="1.4" fill="currentColor"/></svg><b>Carrinho</b> <span data-cart-count hidden></span></a>
       <a className="p-wa" href={WA()} target="_blank" rel="noopener">WhatsApp</a>
     </header>
   );
@@ -54,10 +57,12 @@ function Visit() {
   );
 }
 
-function Shell({ crumb, h1, kicker, lead, children, wide, parent, head = true }) {
+function Shell({ crumb, h1, kicker, lead, children, wide, parent, head = true, loja, active }) {
   return (
     <>
-      <Header />
+      <Header active={active} />
+      <div className={loja ? 'loja' : undefined}>
+      {loja && <p className="loja-strip"><span>Pronta entrega</span> Peças no showroom · retire hoje em Telêmaco Borba ou receba na obra em Ponta Grossa e região · <a href="/carrinho/">Seu carrinho</a></p>}
       <main className={wide ? 'p-main p-wide' : 'p-main'}>
         <nav className="p-crumb" aria-label="Você está em">
           <a href="/">Início</a> <span aria-hidden="true">/</span> {parent && <><a href={parent[0]}>{parent[1]}</a> <span aria-hidden="true">/</span> </>}<span>{crumb}</span>
@@ -70,6 +75,7 @@ function Shell({ crumb, h1, kicker, lead, children, wide, parent, head = true })
         {children}
         <Visit />
       </main>
+      </div>
       <Footer />
       <script src="/carrinho.js" defer></script>
     </>
@@ -1058,6 +1064,7 @@ const PE_ARQ = {
   body: () => (
     <Shell
       wide
+      active="/pronta-entrega/area-do-arquiteto/"
       crumb="Área do Arquiteto"
       parent={['/pronta-entrega/', 'Pronta entrega']}
       kicker="Área do Arquiteto · pronta entrega"
@@ -1120,6 +1127,7 @@ const PE_CART = {
   body: () => (
     <Shell
       wide
+      loja
       crumb="Carrinho"
       kicker="Seu pedido"
       h1="Carrinho"
@@ -1170,6 +1178,8 @@ const PE_INDEX = {
   body: () => (
     <Shell
       wide
+      loja
+      active="/pronta-entrega/"
       crumb="Pronta entrega"
       kicker="Pronta entrega · iluminação decorativa"
       h1="Lustres e pendentes à pronta entrega"
@@ -1218,7 +1228,7 @@ const peProduct = (it) => {
     image: `pronta-entrega/fotos/${it.foto}`,
     product: it,
     body: () => (
-      <Shell wide head={false} crumb={it.nome} parent={['/pronta-entrega/', 'Pronta entrega']}>
+      <Shell wide loja active="/pronta-entrega/" head={false} crumb={it.nome} parent={['/pronta-entrega/', 'Pronta entrega']}>
         <article className="pe-prod">
           <figure className="pe-photo"><img src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}: ${it.desc}`} width="720" height="720" /></figure>
           <div>
