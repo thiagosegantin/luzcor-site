@@ -12,8 +12,8 @@ const WA = (m) => wa(m || 'Olá, Luzcor! Vim pelo site e gostaria de atendimento
 
 function Header({ active = '' }) {
   const L = [
-    ['/pronta-entrega/', 'Pronta entrega', 'hl'],
-    ['/luzcor-iluminacao-variedade-de-produtos/', 'Produtos'],
+    ['/pronta-entrega/', 'Loja · pronta entrega', 'hl'],
+    ['/luzcor-iluminacao-variedade-de-produtos/', 'Linhas e marcas'],
     ['/atelie-luminarias-sob-medida/', 'Ateliê'],
     ['/consultoria-de-iluminacao-em-telemaco-borba/', 'Consultoria'],
     ['/pronta-entrega/area-do-arquiteto/', 'Área do Arquiteto'],
@@ -354,17 +354,22 @@ const GUIA = {
 const BASE = [
   {
     path: 'luzcor-iluminacao-variedade-de-produtos/',
-    crumb: 'Produtos',
+    crumb: 'Linhas e marcas',
     title: 'Luminárias e material elétrico em Telêmaco Borba | Luzcor',
     desc: 'Lustres, pendentes, arandelas, spots, trilhos, perfis de LED, lâmpadas e material elétrico em Telêmaco Borba. Do essencial ao exclusivo, para todo projeto.',
     service: null,
     body: () => (
       <Shell
-        crumb="Produtos"
+        crumb="Linhas e marcas"
         kicker="Loja de iluminação e material elétrico"
         h1="Luminárias, lâmpadas e material elétrico em Telêmaco Borba"
         lead="A Luzcor reúne iluminação e material elétrico na mesma loja. Das linhas do dia a dia às peças de destaque, para casas, lojas, escritórios e obras de Telêmaco Borba, Ponta Grossa e dos Campos Gerais."
       >
+        <a className="go-loja" href="/pronta-entrega/">
+          <span className="chap-label">Quer comprar agora?</span>
+          <strong>Veja as {PE_ITENS.length} peças à pronta entrega, com foto, medidas e preço</strong>
+          <span className="go-loja-cta">Ir para a loja →</span>
+        </a>
         <section className="p-sec">
           <h2>Iluminação decorativa</h2>
           <List items={[
@@ -1049,7 +1054,7 @@ function ArqBox() {
 function ArqBar() {
   return (
     <a className="pe-arqbar" href="/pronta-entrega/area-do-arquiteto/">
-      <b>Arquiteto?</b> Blocos 3D para SketchUp e fichas técnicas <span>na Área do Arquiteto →</span>
+      <i className="pe-arqbar-ico" aria-hidden="true">3D</i><b>Arquiteto?</b> Blocos 3D para SketchUp e fichas técnicas <span>na Área do Arquiteto <em>→</em></span>
     </a>
   );
 }

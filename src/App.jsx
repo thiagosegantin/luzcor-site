@@ -54,7 +54,7 @@ function useLife() {
 
 function Nav() {
   const [open, setOpen] = useState(false);
-  const links = [['/pronta-entrega/', 'Pronta entrega'], ['#colecao', 'Coleção'], ['#atelie', 'Ateliê'], ['#consultoria', 'Consultoria'], ['#arquitetos', 'Arquitetos'], ['#visite', 'Visite']];
+  const links = [['/pronta-entrega/', 'Loja · pronta entrega'], ['#colecao', 'Coleção'], ['#atelie', 'Ateliê'], ['#consultoria', 'Consultoria'], ['#arquitetos', 'Arquitetos'], ['#visite', 'Visite']];
   return (
     <header className="nav" data-open={open ? '' : undefined}>
       <a href="#inicio" className="nav-logo" aria-label="Luzcor Iluminação, início">
