@@ -61,11 +61,23 @@
    "ref": "Nordecor Kile Cristal 2342 (preto)",
    "galeria": [
     {
+     "f": "kile-8.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
      "f": "kile-3.jpg",
      "tipo": "Acesa"
     },
     {
      "f": "kile-4.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "kile-7.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "kile-9.jpg",
      "tipo": "Acesa"
     },
     {
@@ -83,10 +95,6 @@
     {
      "f": "kile-6.jpg",
      "tipo": "Medidas"
-    },
-    {
-     "f": "kile-7.jpg",
-     "tipo": "Acesa"
     }
    ],
    "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
@@ -344,12 +352,16 @@
    "ref": "Nordecor Lon Uno (dourado)",
    "galeria": [
     {
-     "f": "lon-1.jpg",
-     "tipo": "Detalhe"
+     "f": "lon-3.jpg",
+     "tipo": "Acesa · ambiente"
     },
     {
      "f": "lon-2.jpg",
      "tipo": "Acesa"
+    },
+    {
+     "f": "lon-1.jpg",
+     "tipo": "Detalhe"
     }
    ],
    "sobre": "Linha de alumínio dourado fosco desenhando uma onda de 1 m, com LED embutido e cabos nas pontas. Leve e gráfica, para mesas de jantar e bancadas.",
@@ -379,16 +391,20 @@
    "ref": "Nordecor Tep 2083 (marrom)",
    "galeria": [
     {
+     "f": "tep-58w-5.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
      "f": "tep-58w-2.jpg",
      "tipo": "Acesa"
     },
     {
-     "f": "tep-58w-1.jpg",
-     "tipo": "Produto"
-    },
-    {
      "f": "tep-58w-3.jpg",
      "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "tep-58w-1.jpg",
+     "tipo": "Produto"
     },
     {
      "f": "tep-58w-4.jpg",
@@ -1025,7 +1041,12 @@
    "foto": "retangular-duplo-55w.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "retangular-duplo-55w-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "sobre": "Dois retângulos de luz sobrepostos em planos diferentes, em preto. Desenho reto e limpo, que acompanha bem mesas retangulares e ambientes de linhas contemporâneas. 55 W em LED integrado.",
    "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/retangular-duplo-55w.zip",
@@ -1193,6 +1214,14 @@
    "ref": "Nordecor Jabuticaba Nórdico (dourado)",
    "galeria": [
     {
+     "f": "nordico-7.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "nordico-5.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
      "f": "nordico-4.jpg",
      "tipo": "Produto"
     },
@@ -1207,10 +1236,6 @@
     {
      "f": "nordico-3.jpg",
      "tipo": "Detalhe"
-    },
-    {
-     "f": "nordico-5.jpg",
-     "tipo": "Acesa · detalhe"
     },
     {
      "f": "nordico-6.jpg",
@@ -1267,7 +1292,12 @@
    "foto": "markab-10-e27.jpg",
    "skp": "",
    "ref": "Astraled Markab PT-1004 (preto, vidro fumê)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "markab-10-e27-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Lustre molecular em metal preto com dez globos de vidro fumê, em um conjunto de cerca de 1,05 m. Fica especialmente bonito com lâmpadas de filamento G45, que não vêm inclusas.",
    "material": "Metal preto · vidro fumê",
    "tensao": "Bivolt · uso interno (IP20) · 10 × E27",
@@ -1293,6 +1323,14 @@
    "skp": "https://3dwarehouse.sketchup.com/model/0ca47fa5-1d3b-4f22-9410-4e006922c4f5",
    "ref": "Nordecor Dornan 2423 (preto)",
    "galeria": [
+    {
+     "f": "dornan-16-globos-5.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "dornan-16-globos-6.jpg",
+     "tipo": "Acesa · ambiente"
+    },
     {
      "f": "dornan-16-globos-1.jpg",
      "tipo": "Ambiente"
@@ -1366,6 +1404,10 @@
    "ref": "",
    "galeria": [
     {
+     "f": "jabuticaba-9-globos-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
      "f": "jabuticaba-9-globos-1.jpg",
      "tipo": "Acesa"
     }
@@ -1393,7 +1435,12 @@
    "foto": "maunder.jpg",
    "skp": "",
    "ref": "Astraled Maunder PT-1015 (dourado, vidro leitoso)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "maunder-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "sobre": "Lustre radial com braços curvos em metal dourado e oito globos de vidro branco fosco em níveis alternados. A luz sai suave e espalhada, boa para salas de jantar e estar. Usa lâmpadas E27, que não vêm inclusas.",
    "material": "Metal dourado · vidro branco fosco",
    "tensao": "Bivolt · 8 × E27",
@@ -1421,6 +1468,10 @@
    "galeria": [
     {
      "f": "nordico-jabuticaba-8-globos-4.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "nordico-jabuticaba-8-globos-5.jpg",
      "tipo": "Ambiente"
     },
     {
@@ -1771,7 +1822,16 @@
    "foto": "cetus-3-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/17151a08-5547-41ec-9141-3a0c443857a0",
    "ref": "Montare Cetus 3 314.80",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "cetus-3-spots-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "cetus-3-spots-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Barra preta de 80 cm com três spots cilíndricos de luz direta. A luz cai concentrada sobre a bancada ou a mesa, ótima para áreas de trabalho e cozinhas. Usa lâmpadas MR11.",
    "material": "Metal preto",
    "tensao": "3 × MR11 · lâmpadas não inclusas",
@@ -2379,7 +2439,16 @@
    "foto": "dot-redondo.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/f5bc9ae2-da5e-4af0-bc5d-5673c6030cbb",
    "ref": "Spotline Dot (preto)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "dot-redondo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "dot-redondo-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Disco fino de luz difusa preso por haste. Desenho mínimo que ilumina de forma uniforme, bom para mesas redondas, quartos e escritórios.",
    "material": "Alumínio preto · difusor",
    "tensao": "LED integrado 19 W · 3.000 K",
@@ -2528,7 +2597,20 @@
    "foto": "lua-vidro.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "lua-vidro-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-vidro-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-vidro-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Disco de vidro com bolhas preso por um anel dourado. A luz atravessa as bolhas e cria pequenos pontos de brilho. Delicada para cabeceiras e lavabos.",
    "material": "Metal dourado · vidro com bolhas",
    "bloco": "/pronta-entrega/blocos-3d/lua-vidro.zip",
@@ -2622,7 +2704,16 @@
    "foto": "anel-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "anel-cristal-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "anel-cristal-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "sobre": "Aro dourado aberto com um leque de cristal acrílico na base, que se ilumina quando a peça acende. Para cabeceiras e bancadas, com brilho de joia.",
    "material": "Metal dourado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/anel-cristal.zip",
@@ -2726,7 +2817,12 @@
    "foto": "tubo-2-ponteiras.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "tubo-2-ponteiras-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Tubo com faixa central escura e duas ponteiras de vidro iluminadas, uma em cima e outra embaixo. Desenho vertical e equilibrado para cabeceiras.",
    "material": "Metal dourado e preto · vidro",
    "bloco": "/pronta-entrega/blocos-3d/tubo-2-ponteiras.zip",
@@ -2898,7 +2994,16 @@
    "foto": "sao-paulo.jpg",
    "skp": "",
    "ref": "Llum Bronzearte São Paulo",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "sao-paulo-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "sao-paulo-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Cúpula em PVC revestida de tecido 100% algodão, com pingentes de cristal de alto brilho e suspensão em corrente. Existe em 1 luz (Ø 22 cm) e em 3 luzes (Ø 40 ou Ø 46 cm), com lâmpadas E27 não inclusas.",
    "material": "Tecido 100% algodão sobre PVC · cristais",
    "cabo": "1 m",
@@ -3332,6 +3437,10 @@
    "ref": "",
    "galeria": [
     {
+     "f": "bocal-simples-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
      "f": "bocal-simples-1.jpg",
      "tipo": "Acesa"
     },
@@ -3620,6 +3729,14 @@
    "skp": "",
    "ref": "",
    "galeria": [
+    {
+     "f": "nuvem-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "nuvem-4.jpg",
+     "tipo": "Acesa · ambiente"
+    },
     {
      "f": "nuvem-1.jpg",
      "tipo": "Ambiente"
