@@ -276,6 +276,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Uma fita de luz dourada enrolada em espiral contínua, que de lado parece uma mola e de frente desenha círculos sobrepostos. Com 80 cm, acompanha mesas compridas e bancadas e funciona tanto como luz geral quanto como peça de destaque.",
+   "material": "Alumínio dourado · difusor de LED",
    "bloco": "/pronta-entrega/blocos-3d/aspiral.zip",
    "de": 1290,
    "por": 959.9
@@ -529,6 +531,8 @@
    "skp": "",
    "ref": "Bronzearte Satélite 4 luzes ST20W3KPD",
    "galeria": [],
+   "sobre": "Haste central com quatro braços finos que terminam em pequenos discos de luz, cada um apontando para um lado. O desenho é leve e técnico, lembra uma estrutura de satélite, e a luz quente de 3.000 K cai suave sobre mesas e estares.",
+   "material": "Metal pintado branco · discos de LED",
    "bloco": "/pronta-entrega/blocos-3d/satelite-4-leds.zip",
    "de": 840,
    "por": 590
@@ -551,6 +555,8 @@
    "skp": "",
    "ref": "Bronzearte Satélite 6 luzes ST30W3KPD",
    "galeria": [],
+   "sobre": "A mesma família do Satélite, agora com seis braços e discos de luz em alturas diferentes. Ocupa mais espaço no ar sem pesar, boa escolha para salas de jantar e estar de tamanho médio.",
+   "material": "Metal pintado branco · discos de LED",
    "bloco": "/pronta-entrega/blocos-3d/satelite-6-leds.zip",
    "de": 1086,
    "por": 690
@@ -573,6 +579,8 @@
    "skp": "",
    "ref": "Bronzearte Satélite 8 luzes ST40W3KPD",
    "galeria": [],
+   "sobre": "A maior da família: oito discos de luz espalhados em braços articulados, numa composição de quase 1 m de largura. Em preto, vira uma peça gráfica forte para salas amplas e pé-direito generoso.",
+   "material": "Metal pintado preto · discos de LED",
    "bloco": "/pronta-entrega/blocos-3d/satelite-8-leds.zip",
    "de": 1200,
    "por": 790
@@ -620,6 +628,8 @@
    "skp": "",
    "ref": "Astraled Epsilon Orionis 40W",
    "galeria": [],
+   "sobre": "Um anel prateado que se divide em segmentos deslocados, como se tivesse sido cortado e girado. A luz sai difusa para todos os lados (360°), iluminando o ambiente de forma uniforme. 40 W em luz quente.",
+   "material": "Alumínio prata · difusor",
    "bloco": "/pronta-entrega/blocos-3d/epsilon-orionis.zip",
    "de": 780,
    "por": 199
@@ -651,6 +661,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cinco anéis pretos cravejados de cristais, montados em cascata do maior (Ø 60) ao menor (Ø 20). Quando acesa, os cristais refletem pontos de brilho em volta. Feita para pé-direito duplo, halls e escadas.",
+   "material": "Metal preto · cristais",
    "bloco": "/pronta-entrega/blocos-3d/5-aneis-cristal.zip",
    "de": 2990,
    "por": 2600
@@ -673,6 +685,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Quatro quadrados de luz em cascata, de 80 a 20 cm, presos por cabos finos. Com 128 W, é luz geral de verdade para salas grandes, pé-direito alto e vãos de escada, e o branco deixa a composição leve.",
+   "material": "Alumínio branco · difusor",
    "bloco": "/pronta-entrega/blocos-3d/izar-4-quadrados.zip",
    "de": 1019,
    "por": 840
@@ -738,6 +752,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Composição gráfica que mistura dois quadrados de luz e um perfil reto, sobrepostos em planos diferentes. Em preto, desenha linhas no ar e funciona bem sobre mesas de jantar e em ambientes contemporâneos.",
+   "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/multi-quadrados-linear.zip",
    "de": 490,
    "por": 390
@@ -855,6 +871,8 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Dois hexágonos de luz sobrepostos, presos a uma canopla também hexagonal. A forma geométrica foge do anel redondo tradicional e o preto dá contraste em tetos claros. Boa para mesas de jantar e salas.",
+   "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/hexagonal-duplo.zip",
    "de": 790,
    "por": 440
@@ -984,6 +1002,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cinco anéis finos em dourado e cromo, cada um preso por seus próprios cabos, o que permite montar a composição em alturas diferentes. De Ø 70 a Ø 30 cm, é uma peça de destaque para salas e halls.",
+   "material": "Alumínio dourado e cromado · difusor",
    "bloco": "/pronta-entrega/blocos-3d/5-aneis-dourado.zip",
    "de": 2490,
    "por": 1990
@@ -1006,6 +1026,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Dois retângulos de luz sobrepostos em planos diferentes, em preto. Desenho reto e limpo, que acompanha bem mesas retangulares e ambientes de linhas contemporâneas. 55 W em LED integrado.",
+   "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/retangular-duplo-55w.zip",
    "de": 590,
    "por": 390
@@ -1037,6 +1059,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Seis anéis dourados com cristais, em cascata vertical de Ø 80 a Ø 30 cm. Os cristais espalham reflexos quando a peça acende. Pensada para pé-direito duplo, vãos de escada e halls de entrada.",
+   "material": "Metal dourado · cristais",
    "bloco": "/pronta-entrega/blocos-3d/6-aneis-cristal.zip",
    "de": 3990,
    "por": 3490
@@ -1068,6 +1092,10 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Barra retangular vazada em dourado, com três globos de vidro leitoso encaixados em linha. A luz sai suave e bem distribuída ao longo de 1 m, ideal sobre mesas de jantar e bancadas. Usa três lâmpadas E27.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Regulável até 1,5 m",
+   "tensao": "3 × E27 · até 40 W cada",
    "bloco": "",
    "de": 1499,
    "por": 890
@@ -1189,6 +1217,10 @@
      "tipo": "Medidas"
     }
    ],
+   "sobre": "Lustre radial em dois níveis, com quinze braços terminando em globos de vidro âmbar, preso por haste e corrente. O âmbar deixa a luz quente e dourada. Desenho clássico molecular que dá presença a salas de jantar e estar.",
+   "material": "Metal dourado · vidro âmbar",
+   "cabo": "Haste de 75 cm com corrente",
+   "tensao": "15 × E27 · lâmpadas não inclusas",
    "bloco": "",
    "de": 2289,
    "por": 1890
@@ -1308,6 +1340,9 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Estrutura radial dourada com oito braços em alturas diferentes, cada um com um globo de vidro leitoso. Fica com haste rígida, o que mantém a composição firme e centralizada sobre a mesa.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Haste rígida",
    "bloco": "/pronta-entrega/blocos-3d/doppler-8-globos-dourado.zip",
    "de": 1540,
    "por": 1190
@@ -1335,6 +1370,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Barra linear dourada com nove globos de vidro âmbar pendurados em alturas alternadas, como um cacho. O âmbar dá uma luz quente e acolhedora, boa para mesas de jantar e bancadas.",
+   "material": "Metal dourado · vidro âmbar",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-9-globos.zip",
    "de": 1599,
    "por": 1290
@@ -1434,6 +1471,8 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Barra de 1,20 m com onze globos de vidro leitoso em alturas variadas, formando um cacho alongado. Ilumina bem mesas de jantar grandes e ilhas, com luz difusa e sem ofuscar.",
+   "material": "Metal dourado · vidro leitoso",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-11-globos.zip",
    "de": 990,
    "por": 780
@@ -1461,6 +1500,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Onze globos de vidro fumê agrupados sob uma barra dourada e preta. O fumê filtra a luz e deixa o ambiente mais intimista, com brilho âmbar nos globos. Para mesas de jantar e bancadas.",
+   "material": "Metal dourado e preto · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-11-globos-fume.zip",
    "de": 1590,
    "por": 1190
@@ -1530,6 +1571,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Seis globos de vidro fumê pendurados por cabos curvos que saem de braços na canopla, formando uma copa de quase 80 cm. Acabamento bronze. Luz filtrada e envolvente, boa para salas de jantar.",
+   "material": "Metal bronze · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/rion-6-globos.zip",
    "de": 1699,
    "por": 990
@@ -1645,6 +1688,9 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Três réguas de luz de 90 cm, cruzadas em ângulos livres no ar. A composição muda conforme se monta, e cria uma peça gráfica e moderna sobre mesas de jantar.",
+   "material": "Alumínio preto · difusor",
+   "cabo": "120 cm",
    "bloco": "/pronta-entrega/blocos-3d/linear-triplo.zip",
    "de": 590,
    "por": 390
@@ -1676,6 +1722,9 @@
      "tipo": "Detalhe"
     }
    ],
+   "sobre": "Junta dois tipos de luz em uma peça só: um perfil de luz difusa para iluminar a mesa toda e um spot direcionável para destacar um ponto, como um arranjo ou um quadro.",
+   "material": "Alumínio preto e dourado · difusor",
+   "cabo": "Altura ajustável até 1,20 m",
    "bloco": "/pronta-entrega/blocos-3d/misto-perfil-e-spot.zip",
    "de": 599,
    "por": 459
@@ -1698,6 +1747,9 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Barra linear de 1,20 m com três globos leitosos reunidos em um dos lados. O desenho assimétrico deixa a peça mais leve e solta, interessante sobre mesas, aparadores e bancadas.",
+   "material": "Metal branco · vidro leitoso",
+   "cabo": "Regulável até 1,20 m",
    "bloco": "/pronta-entrega/blocos-3d/golf.zip",
    "de": 990,
    "por": 790
@@ -1720,6 +1772,9 @@
    "skp": "https://3dwarehouse.sketchup.com/model/17151a08-5547-41ec-9141-3a0c443857a0",
    "ref": "Montare Cetus 3 314.80",
    "galeria": [],
+   "sobre": "Barra preta de 80 cm com três spots cilíndricos de luz direta. A luz cai concentrada sobre a bancada ou a mesa, ótima para áreas de trabalho e cozinhas. Usa lâmpadas MR11.",
+   "material": "Metal preto",
+   "tensao": "3 × MR11 · lâmpadas não inclusas",
    "bloco": "",
    "de": 690,
    "por": 590
@@ -1790,6 +1845,9 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Barra com cinco spots direcionáveis, cada um podendo apontar para um lado. Dá luz de destaque sobre ilhas, bancadas e mesas compridas, em preto com detalhes dourados.",
+   "material": "Metal preto e dourado",
+   "tensao": "5 × MR11",
    "bloco": "/pronta-entrega/blocos-3d/linear-5-spots-mr11.zip",
    "de": 599,
    "por": 490
@@ -1812,6 +1870,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Perfis de luz em linha reta cruzados em planos diferentes, em preto. Desenho mínimo e arquitetônico, para mesas, bancadas e ambientes de linhas retas.",
+   "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/perfil-linear.zip",
    "de": 690,
    "por": 419.9
@@ -1876,6 +1936,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Perfil de luz dourado dobrado em degrau, em formato de Z. Uma linha só que muda de nível no ar, criando um desenho leve sobre mesas e bancadas.",
+   "material": "Alumínio dourado · difusor",
    "bloco": "/pronta-entrega/blocos-3d/perfil-z.zip",
    "de": 599,
    "por": 419.9
@@ -1898,6 +1960,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Cinco réguas de luz em comprimentos e alturas diferentes, presas a uma canopla retangular. A composição forma uma cascata linear sobre mesas compridas e ilhas, com 66 W de luz.",
+   "material": "Alumínio preto · difusor",
    "bloco": "/pronta-entrega/blocos-3d/alhena-66w-preto.zip",
    "de": 1690,
    "por": 1199
@@ -1920,6 +1984,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Peça autoral de Thiago Segantin, produzida no ateliê da Luzcor. Um perfil de metal costurado com couro e macramê, que leva o trabalho manual para a iluminação. A luz se divide em duas: direta e quente sobre a mesa, indireta e mais clara no teto, com dois spots de destaque.",
+   "material": "Metal · couro · macramê",
    "bloco": "/pronta-entrega/blocos-3d/alinhavo.zip",
    "de": 1759,
    "por": 1590
@@ -1947,6 +2013,8 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "O pendente clássico de bancada: um globo de vidro leitoso de 15 cm preso a uma canopla redonda preta. A luz sai suave e espalhada. Funciona sozinho, em dupla ou em trio.",
+   "material": "Metal preto · vidro leitoso",
    "bloco": "/pronta-entrega/blocos-3d/globo.zip",
    "de": 229,
    "por": 190
@@ -1974,6 +2042,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Um anel de luz em pé, preso a um pequeno disco no cabo. Desenho minimalista que vira um ponto gráfico ao lado da cama ou sobre a bancada.",
+   "material": "Metal preto · LED integrado",
    "bloco": "/pronta-entrega/blocos-3d/anel.zip",
    "de": 249,
    "por": 189
@@ -2009,6 +2079,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Um elo oval vertical de luz, em preto. Fino e gráfico, desenha uma linha de luz ao lado da cama, sobre a bancada ou em um canto de leitura.",
+   "material": "Metal preto · LED integrado",
    "bloco": "/pronta-entrega/blocos-3d/oval.zip",
    "de": 359,
    "por": 129.9
@@ -2040,6 +2112,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Um tubo cilíndrico de 50 cm com luz direta para baixo. Discreto e alongado, fica bem em dupla nas cabeceiras ou em sequência sobre bancadas. Disponível em branco, champanhe, dourado e preto.",
+   "material": "Alumínio",
    "bloco": "/pronta-entrega/blocos-3d/tubular.zip",
    "de": 139,
    "por": 99
@@ -2110,6 +2184,10 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Globo de vidro com bolhas, com a lâmpada aparente no centro. Quando acesa, as bolhas espalham pequenos pontos de brilho. Peça delicada para cabeceiras, lavabos e bancadas.",
+   "material": "Metal dourado · vidro com bolhas",
+   "cabo": "Regulável de 150 a 170 cm",
+   "tensao": "1 × G9 · até 40 W",
    "bloco": "/pronta-entrega/blocos-3d/eris.zip",
    "de": 140,
    "por": 99.9
@@ -2141,6 +2219,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Globo de vidro fumê envolvido por um aro dourado de 25 cm. O fumê filtra a luz e deixa o brilho mais quente; o aro dá desenho mesmo com a peça apagada. Para cabeceiras, bancadas e mesas pequenas.",
+   "material": "Metal dourado · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/globo-fume.zip",
    "de": 369,
    "por": 199
@@ -2168,6 +2248,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cúpula em formato de cápsula de vidro fumê, com canopla preta. A luz atravessa o vidro em tom âmbar, intimista. Boa em sequência sobre bancadas ou nas cabeceiras.",
+   "material": "Metal preto · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/glass-fume.zip",
    "de": 329,
    "por": 229
@@ -2199,6 +2281,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Esfera de vidro transparente de 20 cm com a lâmpada à vista. Pede uma lâmpada de filamento bonita, que vira o centro da peça. Para bancadas, cabeceiras e mesas de canto.",
+   "material": "Metal preto · vidro transparente",
    "bloco": "/pronta-entrega/blocos-3d/glass-esfera.zip",
    "de": 329,
    "por": 229
@@ -2234,6 +2318,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "O elo oval vertical de luz na versão dourada. Fino e gráfico, desenha uma linha de luz quente ao lado da cama ou sobre a bancada.",
+   "material": "Metal dourado · LED integrado",
    "bloco": "/pronta-entrega/blocos-3d/oval-dourado.zip",
    "de": 279,
    "por": 180
@@ -2269,6 +2355,9 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Pequeno globo de vidro leitoso sob um disco metálico preto, como uma lua em eclipse. Compacto (12 × 17 cm), com LED integrado de luz quente, para cabeceiras e bancadas.",
+   "material": "Metal preto · vidro leitoso",
+   "tensao": "LED integrado 3 W · 3.000 K",
    "bloco": "/pronta-entrega/blocos-3d/black-moon.zip",
    "de": 239,
    "por": 196
@@ -2291,6 +2380,9 @@
    "skp": "https://3dwarehouse.sketchup.com/model/f5bc9ae2-da5e-4af0-bc5d-5673c6030cbb",
    "ref": "Spotline Dot (preto)",
    "galeria": [],
+   "sobre": "Disco fino de luz difusa preso por haste. Desenho mínimo que ilumina de forma uniforme, bom para mesas redondas, quartos e escritórios.",
+   "material": "Alumínio preto · difusor",
+   "tensao": "LED integrado 19 W · 3.000 K",
    "bloco": "",
    "de": 740,
    "por": 569.9
@@ -2318,6 +2410,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cúpula cônica branca com topo preto, de luz direta para baixo. O cone concentra a luz sobre a bancada ou a mesa. Clássico para cozinhas e áreas gourmet, sozinho ou em sequência.",
+   "material": "Metal branco e preto",
    "bloco": "/pronta-entrega/blocos-3d/cone.zip",
    "de": 189.9,
    "por": 99.9
@@ -2345,6 +2439,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Três pendentes de lâmpada aparente em alturas diferentes (55, 70 e 82 cm), saindo de uma canopla redonda única. Fica bonito com lâmpadas de filamento, sobre aparadores, cantos e mesas laterais.",
+   "material": "Metal dourado ou preto",
    "bloco": "/pronta-entrega/blocos-3d/triplo.zip",
    "de": 169.9,
    "por": 99.9
@@ -2372,6 +2468,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cápsula de vidro fumê com um segundo vidro interno e acabamento dourado. A luz atravessa as duas camadas e sai suave e âmbar. Elegante em cabeceiras e sobre bancadas.",
+   "material": "Metal dourado · vidro fumê",
    "bloco": "/pronta-entrega/blocos-3d/capsula-fume-gold.zip",
    "de": 329.9,
    "por": 229.9
@@ -2407,6 +2505,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Uma meia-lua de vidro texturizado com borda dourada. Acesa, a textura do vidro espalha a luz em brilho suave. Peça joia para cabeceiras e nichos.",
+   "material": "Metal dourado · vidro texturizado",
    "bloco": "/pronta-entrega/blocos-3d/lua-minguante.zip",
    "de": 279.9,
    "por": 199.9
@@ -2429,6 +2529,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Disco de vidro com bolhas preso por um anel dourado. A luz atravessa as bolhas e cria pequenos pontos de brilho. Delicada para cabeceiras e lavabos.",
+   "material": "Metal dourado · vidro com bolhas",
    "bloco": "/pronta-entrega/blocos-3d/lua-vidro.zip",
    "de": 227,
    "por": 159.9
@@ -2464,6 +2566,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Asas de acrílico translúcido presas a um corpo dourado, com pequenas esferas na haste. Acesa, as asas ficam iluminadas por inteiro. Para cabeceiras, quartos e cantos especiais.",
+   "material": "Metal dourado · acrílico",
    "bloco": "/pronta-entrega/blocos-3d/borboleta.zip",
    "de": 279.9,
    "por": 119.9
@@ -2495,6 +2599,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Tubo fino de cristal acrílico de 30 cm com ponteira dourada. A luz percorre o tubo inteiro e brilha nas bordas. Discreto e elegante em dupla nas cabeceiras.",
+   "material": "Metal dourado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/tubular-30-cm-redondo.zip",
    "de": 229,
    "por": 109.9
@@ -2517,6 +2623,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Aro dourado aberto com um leque de cristal acrílico na base, que se ilumina quando a peça acende. Para cabeceiras e bancadas, com brilho de joia.",
+   "material": "Metal dourado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/anel-cristal.zip",
    "de": 259.9,
    "por": 159.9
@@ -2552,6 +2660,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Anel de vidro com bolhas, preso lateralmente por uma peça dourada. A luz se espalha pelas bolhas e o anel inteiro brilha. Delicado para cabeceiras.",
+   "material": "Metal dourado · vidro com bolhas",
    "bloco": "/pronta-entrega/blocos-3d/anel-bolha-vidro.zip",
    "de": 229,
    "por": 129.9
@@ -2583,6 +2693,8 @@
      "tipo": "Acesa · detalhe"
     }
    ],
+   "sobre": "Prisma quadrado de cristal acrílico com bolhas, em acabamento cromado. A luz atravessa o prisma e acende as bolhas por dentro. Em duas alturas, 30 e 50 cm.",
+   "material": "Metal cromado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/tubular-quadrado.zip",
    "variantes": [
     {
@@ -2615,6 +2727,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Tubo com faixa central escura e duas ponteiras de vidro iluminadas, uma em cima e outra embaixo. Desenho vertical e equilibrado para cabeceiras.",
+   "material": "Metal dourado e preto · vidro",
    "bloco": "/pronta-entrega/blocos-3d/tubo-2-ponteiras.zip",
    "de": 239,
    "por": 139
@@ -2637,6 +2751,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Esfera dourada com lâminas de acrílico abertas em leque, que se acendem em volta. Parece uma joia suspensa. Para cabeceiras, nichos e cantos de destaque.",
+   "material": "Metal dourado · acrílico",
    "bloco": "/pronta-entrega/blocos-3d/disco-giratorio.zip",
    "de": 259,
    "por": 169
@@ -2668,6 +2784,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Elo oval em cristal acrílico texturizado com acabamento dourado. A textura espalha a luz e faz a peça inteira brilhar. Para cabeceiras e bancadas.",
+   "material": "Metal dourado · cristal acrílico",
    "bloco": "/pronta-entrega/blocos-3d/oval-cristal.zip",
    "de": 159.9,
    "por": 76.9
@@ -2690,6 +2808,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Um anel dourado espelhado que reflete o ambiente em volta e acende com luz suave. Pequeno (17 × 15 cm) e brilhante, para cabeceiras e nichos.",
+   "material": "Metal dourado espelhado · LED integrado",
    "bloco": "/pronta-entrega/blocos-3d/sonic.zip",
    "de": 239.9,
    "por": 159.9
@@ -2717,6 +2837,9 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cúpula de vidro texturizado em camadas, em formato de cogumelo, com haste rígida dourada. A luz se filtra pelas camadas do vidro, macia e decorativa.",
+   "material": "Metal dourado · vidro texturizado",
+   "cabo": "Haste rígida",
    "bloco": "/pronta-entrega/blocos-3d/cogumelo.zip",
    "de": 259,
    "por": 190
@@ -2752,6 +2875,8 @@
      "tipo": "Acesa · detalhe"
     }
    ],
+   "sobre": "Disco fino com uma saia de vidro ondulado em volta, que lembra uma saia de bailarina. A luz se espalha pelas ondas do vidro. Preto com detalhes dourados.",
+   "material": "Metal preto e dourado · vidro ondulado",
    "bloco": "/pronta-entrega/blocos-3d/bailarina.zip",
    "de": 239,
    "por": 109
@@ -2813,6 +2938,10 @@
      "tipo": "Detalhe"
     }
    ],
+   "sobre": "Cúpula esférica em trama de fibra natural, com canopla de madeira. A trama filtra a luz e desenha sombras suaves no teto e nas paredes. Aconchegante em salas, varandas e quartos.",
+   "material": "Fibra natural · madeira",
+   "cabo": "150 cm",
+   "tensao": "1 × E27 · lâmpada não inclusa",
    "bloco": "/pronta-entrega/blocos-3d/bioma.zip",
    "de": 679,
    "por": 579
@@ -2844,6 +2973,10 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Cúpula de bambu natural em camadas escalonadas, com desenho de lanterna oriental. A luz passa entre as camadas e fica quente e filtrada.",
+   "material": "Bambu natural · madeira",
+   "cabo": "1,5 m",
+   "tensao": "1 × E27 · lâmpada não inclusa",
    "bloco": "/pronta-entrega/blocos-3d/flora.zip",
    "de": 394.9,
    "por": 294.9
@@ -2879,6 +3012,8 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Cúpula larga em formato de chapéu, de fibra natural trançada, com 50 cm de diâmetro. Joga a luz para baixo e cria clima de casa de praia em varandas, áreas gourmet e salas.",
+   "material": "Fibra natural · madeira",
    "bloco": "/pronta-entrega/blocos-3d/oca.zip",
    "de": 499,
    "por": 390
@@ -2975,6 +3110,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Haste vertical com duas pequenas cúpulas cônicas em alturas diferentes. Luz direta e um desenho em escada, bom para cabeceiras e cantos.",
+   "material": "Metal preto",
    "bloco": "/pronta-entrega/blocos-3d/2-cupulas.zip",
    "de": 690,
    "por": 490
@@ -3006,6 +3143,8 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Barra de 90 cm com quatro pequenas cúpulas cônicas alternadas. Distribui luz direta ao longo de mesas compridas e bancadas.",
+   "material": "Metal preto",
    "bloco": "/pronta-entrega/blocos-3d/4-cupulas.zip",
    "de": 1390,
    "por": 990
@@ -3045,6 +3184,10 @@
      "tipo": "Medidas"
     }
    ],
+   "sobre": "Cúpula metálica larga em formato de chapéu, em ouro fosco, com uma esfera de detalhe na haste. Com 50 cm, marca presença sobre mesas redondas e ilhas.",
+   "material": "Metal ouro fosco",
+   "cabo": "1 m",
+   "tensao": "1 × E27 · lâmpada não inclusa",
    "bloco": "",
    "de": 1390,
    "por": 990
@@ -3102,6 +3245,8 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Cúpula industrial em formato de sino, em preto com detalhe em bronze. Luz direta para baixo, ótima em sequência sobre bancadas e balcões.",
+   "material": "Metal preto e bronze",
    "bloco": "/pronta-entrega/blocos-3d/soho.zip",
    "de": 350,
    "por": 250
@@ -3129,6 +3274,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Meia-esfera de tela aramada com o soquete à vista. Pede lâmpada de filamento, que aparece pela tela e desenha sombras quadriculadas em volta.",
+   "material": "Metal aramado preto e dourado",
    "bloco": "/pronta-entrega/blocos-3d/aramado-eco.zip",
    "de": 229,
    "por": 199.9
@@ -3160,6 +3307,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Dois pendentes com cabo revestido em corda natural e soquete aparente. Rústico e simples, combina com lâmpadas de filamento em varandas, bares e cozinhas.",
+   "material": "Corda natural · metal",
    "bloco": "/pronta-entrega/blocos-3d/corda-dupla.zip",
    "de": 79.9,
    "por": 59.9
@@ -3191,6 +3340,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "O pendente mais simples: soquete preto aparente e canopla. É a base para lâmpadas decorativas de filamento, que viram a própria peça. Bom em sequência sobre bancadas.",
+   "material": "Metal preto",
    "bloco": "/pronta-entrega/blocos-3d/bocal-simples.zip",
    "de": 59.9,
    "por": 54.9
@@ -3222,6 +3373,8 @@
      "tipo": "Acesa"
     }
    ],
+   "sobre": "Pendente individual com cabo revestido em corda natural e lâmpada aparente. Com 1,80 m, dá liberdade para ajustar a altura e fazer nós decorativos.",
+   "material": "Corda natural · metal",
    "bloco": "/pronta-entrega/blocos-3d/corda.zip",
    "por": 38.66
   },
@@ -3248,6 +3401,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Cúpula alongada em tela aramada preta com topo dourado. A lâmpada aparece pela tela e projeta sombras em linhas. Para bancadas e cabeceiras.",
+   "material": "Metal aramado preto e dourado",
    "bloco": "/pronta-entrega/blocos-3d/orbis.zip",
    "de": 198,
    "por": 149.9
@@ -3279,6 +3434,8 @@
      "tipo": "Acesa · detalhe"
     }
    ],
+   "sobre": "Dois pendentes com cabo em corda preta e nó decorativo, com soquete aparente. Versão mais urbana da corda natural, combina com lâmpadas de filamento.",
+   "material": "Corda preta · metal",
    "bloco": "/pronta-entrega/blocos-3d/corda-dupla-preta.zip",
    "de": 89.9,
    "por": 69.9
@@ -3306,6 +3463,8 @@
      "tipo": "Acesa · ambiente"
     }
    ],
+   "sobre": "Lanterna industrial com chapéu metálico, grade e vidro. Robusta e com cara de galpão, fica bem em varandas cobertas, bares e áreas gourmet.",
+   "material": "Metal preto · vidro",
    "bloco": "/pronta-entrega/blocos-3d/gradeado-chapeu.zip",
    "de": 229.9,
    "por": 198.9
@@ -3341,6 +3500,9 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Composição vertical que junta um cilindro de tela aramada e um globo de vidro leitoso. A luz sai pelo globo e a tela dá desenho. Com 1,72 m de altura total, para cabeceiras e cantos.",
+   "material": "Metal aramado preto · vidro leitoso",
+   "tensao": "LED integrado 13 W · 3.000 K",
    "bloco": "/pronta-entrega/blocos-3d/aureola.zip",
    "de": 259.9,
    "por": 149.9
@@ -3363,6 +3525,9 @@
    "skp": "",
    "ref": "G-Light Lui Long (preto)",
    "galeria": [],
+   "sobre": "Composição horizontal de 1,15 m que alterna cápsulas de tela aramada e globos leitosos. Luz quente e difusa ao longo de mesas e bancadas, com 1.400 lúmens.",
+   "material": "Metal aramado preto · vidro leitoso",
+   "tensao": "LED integrado 28 W · 3.000 K",
    "bloco": "/pronta-entrega/blocos-3d/lui-longo.zip",
    "de": 589.9,
    "por": 390
@@ -3464,6 +3629,9 @@
      "tipo": "Ambiente"
     }
    ],
+   "sobre": "Uma nuvem branca com pequenas nuvens penduradas embaixo. Luz suave e lúdica para quarto de bebê e infantil.",
+   "material": "Material branco translúcido",
+   "tensao": "10 W",
    "bloco": "/pronta-entrega/blocos-3d/nuvem.zip",
    "de": 229,
    "por": 150
@@ -3486,6 +3654,10 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Cúpula cilíndrica com estampa do personagem, para quarto infantil. Luz direta para baixo e cabo curto, para tetos de altura comum.",
+   "material": "Cúpula estampada",
+   "cabo": "0,90 m",
+   "tensao": "15 W",
    "bloco": "/pronta-entrega/blocos-3d/homem-aranha.zip",
    "de": 219,
    "por": 169.9
@@ -3508,6 +3680,10 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Cúpula cilíndrica com estampa de super-heróis, para quarto infantil. Luz direta para baixo e cabo curto, para tetos de altura comum.",
+   "material": "Cúpula estampada",
+   "cabo": "0,90 m",
+   "tensao": "15 W",
    "bloco": "/pronta-entrega/blocos-3d/herois.zip",
    "de": 219,
    "por": 169.9
@@ -3530,6 +3706,9 @@
    "skp": "",
    "ref": "",
    "galeria": [],
+   "sobre": "Luminária redonda inspirada nos botões de um controle de videogame. Para quarto gamer, infantil ou adolescente.",
+   "material": "Acrílico branco",
+   "tensao": "15 W",
    "bloco": "/pronta-entrega/blocos-3d/botao-play.zip",
    "de": 179.9,
    "por": 139.9
