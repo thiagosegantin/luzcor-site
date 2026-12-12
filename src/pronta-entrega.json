@@ -83,6 +83,10 @@
     {
      "f": "kile-6.jpg",
      "tipo": "Medidas"
+    },
+    {
+     "f": "kile-7.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
@@ -262,7 +266,16 @@
    "foto": "aspiral.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "aspiral-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "aspiral-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/aspiral.zip",
    "de": 1290,
    "por": 959.9
@@ -296,6 +309,10 @@
     {
      "f": "ivair-3.jpg",
      "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "ivair-4.jpg",
+     "tipo": "Acesa"
     }
    ],
    "sobre": "Laço alongado de alumínio branco com LED que emite luz para todos os lados (360°). Tem cerca de 1,25 m e acompanha bem mesas de jantar retangulares e bancadas.",
@@ -402,6 +419,10 @@
    "skp": "",
    "ref": "Astraled Izar PL-9814 (dourado)",
    "galeria": [
+    {
+     "f": "izar-quadrado-triplo-2.jpg",
+     "tipo": "Acesa"
+    },
     {
      "f": "izar-quadrado-triplo-1.jpg",
      "tipo": "Versão branca"
@@ -620,7 +641,16 @@
    "foto": "5-aneis-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "5-aneis-cristal-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "5-aneis-cristal-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/5-aneis-cristal.zip",
    "de": 2990,
    "por": 2600
@@ -819,7 +849,12 @@
    "foto": "hexagonal-duplo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "hexagonal-duplo-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/hexagonal-duplo.zip",
    "de": 790,
    "por": 440
@@ -943,7 +978,12 @@
    "foto": "5-aneis-dourado.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "5-aneis-dourado-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/5-aneis-dourado.zip",
    "de": 2490,
    "por": 1990
@@ -987,7 +1027,16 @@
    "foto": "6-aneis-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "6-aneis-cristal-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "6-aneis-cristal-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/6-aneis-cristal.zip",
    "de": 3990,
    "por": 3490
@@ -1009,7 +1058,16 @@
    "foto": "baya-3-globos.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/00635885-6af4-4bce-8168-67ffc6f00bcf",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "baya-3-globos-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "baya-3-globos-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "",
    "de": 1499,
    "por": 890
@@ -1244,7 +1302,12 @@
    "foto": "doppler-8-globos-dourado.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "doppler-8-globos-dourado-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/doppler-8-globos-dourado.zip",
    "de": 1540,
    "por": 1190
@@ -1266,7 +1329,12 @@
    "foto": "jabuticaba-9-globos.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "jabuticaba-9-globos-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-9-globos.zip",
    "de": 1599,
    "por": 1290
@@ -1315,6 +1383,10 @@
    "ref": "Nordecor Jabuticaba Nórdico 2074 (preto, globos âmbar)",
    "galeria": [
     {
+     "f": "nordico-jabuticaba-8-globos-4.jpg",
+     "tipo": "Ambiente"
+    },
+    {
      "f": "nordico-jabuticaba-8-globos-1.jpg",
      "tipo": "Produto"
     },
@@ -1352,7 +1424,16 @@
    "foto": "jabuticaba-11-globos.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "jabuticaba-11-globos-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "jabuticaba-11-globos-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-11-globos.zip",
    "de": 990,
    "por": 780
@@ -1374,7 +1455,12 @@
    "foto": "jabuticaba-11-globos-fume.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "jabuticaba-11-globos-fume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/jabuticaba-11-globos-fume.zip",
    "de": 1590,
    "por": 1190
@@ -1397,6 +1483,10 @@
    "skp": "",
    "ref": "Orluce Cosmos II OR1182 (dourado)",
    "galeria": [
+    {
+     "f": "cosmo-ii-dourado-4.jpg",
+     "tipo": "Acesa · ambiente"
+    },
     {
      "f": "cosmo-ii-dourado-1.jpg",
      "tipo": "Ambiente"
@@ -1434,7 +1524,12 @@
    "foto": "rion-6-globos.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "rion-6-globos-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/rion-6-globos.zip",
    "de": 1699,
    "por": 990
@@ -1457,6 +1552,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/ec974b31-e56a-46ef-ab86-a8be289d98fe",
    "ref": "Nordecor Romai Ori 2195 (preto ônix e dourado)",
    "galeria": [
+    {
+     "f": "romai-7.jpg",
+     "tipo": "Ambiente"
+    },
     {
      "f": "romai-4.jpg",
      "tipo": "Acesa"
@@ -1506,7 +1605,16 @@
    "foto": "jade-5-spots.jpg",
    "skp": "https://3dwarehouse.sketchup.com/model/8bfb75ec-7d11-49f6-bbe6-f81c230aeb7d",
    "ref": "Montare Jade 4+1 313.140",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "jade-5-spots-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "jade-5-spots-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Haste linear de 1,40 m com cinco spots direcionáveis em preto e dourado, em alturas alternadas. Cada spot aponta para onde o projeto pedir: mesa, bancada ou quadro. Usa lâmpadas dicroicas PAR16 (soquete GU10), que não vêm inclusas.",
    "material": "Metal (alumínio)",
    "tensao": "Bivolt · 5 × GU10",
@@ -1531,7 +1639,12 @@
    "foto": "linear-triplo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "linear-triplo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/linear-triplo.zip",
    "de": 590,
    "por": 390
@@ -1553,7 +1666,16 @@
    "foto": "misto-perfil-e-spot.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "misto-perfil-e-spot-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "misto-perfil-e-spot-2.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/misto-perfil-e-spot.zip",
    "de": 599,
    "por": 459
@@ -1658,7 +1780,16 @@
    "foto": "linear-5-spots-mr11.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "linear-5-spots-mr11-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "linear-5-spots-mr11-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/linear-5-spots-mr11.zip",
    "de": 599,
    "por": 490
@@ -1708,8 +1839,16 @@
      "tipo": "Ambiente"
     },
     {
+     "f": "kalla-7-spots-3.jpg",
+     "tipo": "Ambiente"
+    },
+    {
      "f": "kalla-7-spots-2.jpg",
      "tipo": "Produto"
+    },
+    {
+     "f": "kalla-7-spots-4.jpg",
+     "tipo": "Detalhe"
     }
    ],
    "sobre": "Barra de 1,55 m com sete spots direcionáveis em dourado e preto, presos em hastes de três alturas. Cada spot aponta para onde o projeto pedir, e a troca de lâmpada é por rosca, sem ferramenta. Usa lâmpadas GU10 (MR16), que não vêm inclusas.",
@@ -1802,7 +1941,12 @@
    "foto": "globo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "globo-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/globo.zip",
    "de": 229,
    "por": 190
@@ -1824,7 +1968,12 @@
    "foto": "anel.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "anel-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/anel.zip",
    "de": 249,
    "por": 189
@@ -1846,7 +1995,20 @@
    "foto": "oval.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "oval-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/oval.zip",
    "de": 359,
    "por": 129.9
@@ -1868,7 +2030,16 @@
    "foto": "tubular.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "tubular-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "tubular-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/tubular.zip",
    "de": 139,
    "por": 99
@@ -1929,7 +2100,16 @@
    "foto": "eris.jpg",
    "skp": "",
    "ref": "GMH Éris",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "eris-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "eris-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/eris.zip",
    "de": 140,
    "por": 99.9
@@ -1951,7 +2131,16 @@
    "foto": "globo-fume.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "globo-fume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "globo-fume-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/globo-fume.zip",
    "de": 369,
    "por": 199
@@ -1973,7 +2162,12 @@
    "foto": "glass-fume.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "glass-fume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/glass-fume.zip",
    "de": 329,
    "por": 229
@@ -1995,7 +2189,16 @@
    "foto": "glass-esfera.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "glass-esfera-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "glass-esfera-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/glass-esfera.zip",
    "de": 329,
    "por": 229
@@ -2017,7 +2220,20 @@
    "foto": "oval-dourado.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "oval-dourado-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-dourado-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-dourado-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/oval-dourado.zip",
    "de": 279,
    "por": 180
@@ -2039,7 +2255,20 @@
    "foto": "black-moon.jpg",
    "skp": "",
    "ref": "GMH Black Moon P-BLACK-MOON",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "black-moon-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "black-moon-3.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "black-moon-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/black-moon.zip",
    "de": 239,
    "por": 196
@@ -2083,7 +2312,12 @@
    "foto": "cone.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "cone-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/cone.zip",
    "de": 189.9,
    "por": 99.9
@@ -2105,7 +2339,12 @@
    "foto": "triplo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "triplo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/triplo.zip",
    "de": 169.9,
    "por": 99.9
@@ -2127,7 +2366,12 @@
    "foto": "capsula-fume-gold.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "capsula-fume-gold-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/capsula-fume-gold.zip",
    "de": 329.9,
    "por": 229.9
@@ -2149,7 +2393,20 @@
    "foto": "lua-minguante.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "lua-minguante-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-minguante-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-minguante-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/lua-minguante.zip",
    "de": 279.9,
    "por": 199.9
@@ -2193,7 +2450,20 @@
    "foto": "borboleta.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "borboleta-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borboleta-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borboleta-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/borboleta.zip",
    "de": 279.9,
    "por": 119.9
@@ -2215,7 +2485,16 @@
    "foto": "tubular-30-cm-redondo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "tubular-30-cm-redondo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "tubular-30-cm-redondo-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/tubular-30-cm-redondo.zip",
    "de": 229,
    "por": 109.9
@@ -2259,7 +2538,20 @@
    "foto": "anel-bolha-vidro.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "anel-bolha-vidro-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "anel-bolha-vidro-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "anel-bolha-vidro-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/anel-bolha-vidro.zip",
    "de": 229,
    "por": 129.9
@@ -2281,7 +2573,16 @@
    "foto": "tubular-quadrado.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "tubular-quadrado-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "tubular-quadrado-2.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/tubular-quadrado.zip",
    "variantes": [
     {
@@ -2357,7 +2658,16 @@
    "foto": "oval-cristal.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "oval-cristal-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-cristal-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/oval-cristal.zip",
    "de": 159.9,
    "por": 76.9
@@ -2401,7 +2711,12 @@
    "foto": "cogumelo.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "cogumelo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/cogumelo.zip",
    "de": 259,
    "por": 190
@@ -2423,7 +2738,20 @@
    "foto": "bailarina.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "bailarina-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "bailarina-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "bailarina-3.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/bailarina.zip",
    "de": 239,
    "por": 109
@@ -2471,7 +2799,20 @@
    "foto": "bioma.jpg",
    "skp": "",
    "ref": "G-Light Bioma (fibra de bambu)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "bioma-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "bioma-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "bioma-3.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/bioma.zip",
    "de": 679,
    "por": 579
@@ -2493,7 +2834,16 @@
    "foto": "flora.jpg",
    "skp": "",
    "ref": "G-Light Flora 310 (fibra de bambu)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "flora-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "flora-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/flora.zip",
    "de": 394.9,
    "por": 294.9
@@ -2515,7 +2865,20 @@
    "foto": "oca.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "oca-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oca-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oca-3.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/oca.zip",
    "de": 499,
    "por": 390
@@ -2537,7 +2900,20 @@
    "foto": "borneau.jpg",
    "skp": "",
    "ref": "GMH Borneu (bambu natural)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "borneau-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borneau-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borneau-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Cúpula orgânica feita inteiramente em fibra de bambu natural, tecida à mão, com cabo revestido em corda. A trama filtra a luz e desenha sombras no teto. Por ser material natural, cada peça pode variar um pouco de cor e textura.",
    "material": "Fibra de bambu natural",
    "cabo": "1,5 m (Ø 50) · 2 m (Ø 60) · 4 m (Ø 80)",
@@ -2563,7 +2939,16 @@
    "foto": "fatu.jpg",
    "skp": "",
    "ref": "GMH Fatu (madeira e fibra de bambu)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "fatu-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "fatu-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Cúpula em gota, de madeira e fibra de bambu trançada, com cabo em corda. Traz luz quente e filtrada para varandas cobertas, salas e quartos. Por ser material natural, pode variar um pouco de cor e textura.",
    "material": "Madeira · fibra de bambu",
    "cabo": "1,5 m",
@@ -2611,7 +2996,16 @@
    "foto": "4-cupulas.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "4-cupulas-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "4-cupulas-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/4-cupulas.zip",
    "de": 1390,
    "por": 990
@@ -2634,6 +3028,10 @@
    "skp": "https://3dwarehouse.sketchup.com/model/73136fef-9fb9-42de-bb77-080bc77ed35c",
    "ref": "Nordecor Alus 2580 (ouro fosco)",
    "galeria": [
+    {
+     "f": "alus-4.jpg",
+     "tipo": "Ambiente"
+    },
     {
      "f": "alus-1.jpg",
      "tipo": "Produto"
@@ -2668,7 +3066,16 @@
    "foto": "plantae.jpg",
    "skp": "https://casoca.com.br/pendente-plantae-gmh-trade.html",
    "ref": "GMH Plantae Fos (preto)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "plantae-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "plantae-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Junta vaso e luminária: um compartimento para plantas suspenso, com LED integrado de 15 W iluminando o conjunto. Cria jardins suspensos sobre bancadas, varandas e cantos de leitura.",
    "material": "Alumínio",
    "cabo": "1,5 m",
@@ -2716,7 +3123,12 @@
    "foto": "aramado-eco.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "aramado-eco-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/aramado-eco.zip",
    "de": 229,
    "por": 199.9
@@ -2738,7 +3150,16 @@
    "foto": "corda-dupla.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "corda-dupla-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "corda-dupla-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/corda-dupla.zip",
    "de": 79.9,
    "por": 59.9
@@ -2760,7 +3181,16 @@
    "foto": "bocal-simples.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "bocal-simples-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "bocal-simples-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/bocal-simples.zip",
    "de": 59.9,
    "por": 54.9
@@ -2782,7 +3212,16 @@
    "foto": "corda.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "corda-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "corda-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/corda.zip",
    "por": 38.66
   },
@@ -2803,7 +3242,12 @@
    "foto": "orbis.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "orbis-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/orbis.zip",
    "de": 198,
    "por": 149.9
@@ -2825,7 +3269,16 @@
    "foto": "corda-dupla-preta.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "corda-dupla-preta-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "corda-dupla-preta-2.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/corda-dupla-preta.zip",
    "de": 89.9,
    "por": 69.9
@@ -2847,7 +3300,12 @@
    "foto": "gradeado-chapeu.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "gradeado-chapeu-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/gradeado-chapeu.zip",
    "de": 229.9,
    "por": 198.9
@@ -2873,6 +3331,14 @@
     {
      "f": "aureola-1.jpg",
      "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "aureola-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "aureola-3.jpg",
+     "tipo": "Ambiente"
     }
    ],
    "bloco": "/pronta-entrega/blocos-3d/aureola.zip",
@@ -2918,7 +3384,12 @@
    "foto": "cargo.jpg",
    "skp": "",
    "ref": "GMH Cargo P-CARGO (metal e corda)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "cargo-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "sobre": "Estrutura metálica preta em formato geométrico, com cabo revestido de corda natural e lâmpada aparente. Mistura o industrial com o rústico e combina com lâmpadas de filamento.",
    "material": "Metal · corda natural",
    "cabo": "1,5 m",
@@ -2944,7 +3415,20 @@
    "foto": "trapiche.jpg",
    "skp": "",
    "ref": "GMH Trapiche P-TRAPICHE (preto)",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "trapiche-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "trapiche-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "trapiche-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
    "sobre": "Cúpula metálica preta arredondada, com faixa trançada em corda e cabo também em corda natural. Fica bem em varandas cobertas, áreas gourmet e cozinhas de estilo rústico.",
    "material": "Metal · corda natural",
    "cabo": "1,5 m",
@@ -2970,7 +3454,16 @@
    "foto": "nuvem.jpg",
    "skp": "",
    "ref": "",
-   "galeria": [],
+   "galeria": [
+    {
+     "f": "nuvem-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "nuvem-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
    "bloco": "/pronta-entrega/blocos-3d/nuvem.zip",
    "de": 229,
    "por": 150
