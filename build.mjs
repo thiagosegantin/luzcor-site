@@ -165,10 +165,12 @@ ${p.html}
 
   copyFileSync('assets-fonte/destino.jpg', 'docs/fachada-luzcor.jpg');
   mkdirSync('docs/pronta-entrega/fotos', { recursive: true });
-  for (const f of readdirSync('assets-fonte/pronta-entrega')) copyFileSync('assets-fonte/pronta-entrega/' + f, (f.endsWith('.pdf') ? 'docs/pronta-entrega/' : 'docs/pronta-entrega/fotos/') + f);
+  for (const f of readdirSync('assets-fonte/pronta-entrega').filter((f) => f.includes('.'))) copyFileSync('assets-fonte/pronta-entrega/' + f, (f.endsWith('.pdf') ? 'docs/pronta-entrega/' : 'docs/pronta-entrega/fotos/') + f);
   copyFileSync('assets-fonte/logo-light.png', 'docs/logo-luzcor.png');
   copyFileSync('assets-fonte/favicon.png', 'docs/favicon.png');
   copyFileSync('src/carrinho.js', 'docs/carrinho.js');
+  mkdirSync('docs/pronta-entrega/galeria', { recursive: true });
+  for (const f of readdirSync('assets-fonte/pronta-entrega/galeria')) copyFileSync('assets-fonte/pronta-entrega/galeria/' + f, 'docs/pronta-entrega/galeria/' + f);
   mkdirSync('docs/pronta-entrega/blocos-3d', { recursive: true });
   for (const f of readdirSync('assets-fonte/blocos-3d')) copyFileSync('assets-fonte/blocos-3d/' + f, 'docs/pronta-entrega/blocos-3d/' + f);
   const urls = [SITE, ...pages.filter((p) => !p.private).map((p) => SITE + p.path)];

@@ -1018,6 +1018,7 @@ function PeBadges({ it }) {
       {it.superOferta ? <span className="pe-tag pe-hot">Super oferta</span> : (it.de || it.variantes) && <span className="pe-tag pe-off">Oferta</span>}
       {it.ultima && <span className="pe-tag pe-last">Última peça</span>}
       {it.autoral && <span className="pe-tag pe-aut">Autoral · Ateliê Luzcor</span>}
+      {it.galeria && it.galeria.some((g) => /Acesa/.test(g.tipo)) && <span className="pe-tag pe-litag">Veja acesa</span>}
     </div>
   );
 }
@@ -1235,7 +1236,19 @@ const peProduct = (it) => {
     body: () => (
       <Shell wide loja active="/pronta-entrega/" head={false} crumb={it.nome} parent={['/pronta-entrega/', 'Pronta entrega']}>
         <article className="pe-prod">
-          <figure className="pe-photo"><img src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}: ${it.desc}`} width="720" height="720" /></figure>
+          <div className="pe-gal">
+            <figure className="pe-photo"><img id="pe-main" src={`/pronta-entrega/fotos/${it.foto}`} alt={`${it.nome}: ${it.desc}`} width="720" height="720" /><figcaption id="pe-cap" hidden></figcaption></figure>
+            {it.galeria && it.galeria.length > 0 && (
+              <ul className="pe-thumbs" aria-label="Mais fotos">
+                <li><button type="button" className="on" data-src={`/pronta-entrega/fotos/${it.foto}`} data-cap="" aria-label="Foto principal"><img src={`/pronta-entrega/fotos/${it.foto}`} alt="" width="80" height="80" /></button></li>
+                {it.galeria.map((g) => (
+                  <li key={g.f}><button type="button" data-src={`/pronta-entrega/galeria/${g.f}`} data-cap={g.tipo} aria-label={`Foto: ${g.tipo}`}><img src={`/pronta-entrega/galeria/${g.f}`} alt="" width="80" height="80" loading="lazy" />{/Acesa/.test(g.tipo) && <span className="pe-lit">Acesa</span>}</button></li>
+                ))}
+              </ul>
+            )}
+            {it.galeria && it.galeria.length > 0 && <p className="pe-galnote">Fotos de referência do fabricante. A peça da loja pode ter pequenas variações de acabamento.</p>}
+            {it.galeria && it.galeria.length > 0 && <script dangerouslySetInnerHTML={{ __html: "document.querySelectorAll('.pe-thumbs button').forEach(function(b){b.addEventListener('click',function(){var m=document.getElementById('pe-main'),c=document.getElementById('pe-cap');m.src=b.dataset.src;c.textContent=b.dataset.cap;c.hidden=!b.dataset.cap;document.querySelectorAll('.pe-thumbs button').forEach(function(x){x.classList.toggle('on',x===b)})})})" }} />}
+          </div>
           <div>
             <p className="chap-label">{it.colecao} · pronta entrega</p>
             <h1>{it.nome}</h1>
