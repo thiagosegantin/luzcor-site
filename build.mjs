@@ -30,7 +30,7 @@ async function ssr(loader, publicPath, tag) {
 }
 
 /* ---------------- textos e dados estruturados ---------------- */
-const title = 'Loja de iluminação Telêmaco Borba e Ponta Grossa | Luzcor';
+const title = 'Loja de iluminação em Telêmaco Borba e Campos Gerais | Luzcor';
 const desc = 'Lustres, pendentes, LED, perfis sob medida e material elétrico em Telêmaco Borba, com entrega na obra em Ponta Grossa e nos Campos Gerais.';
 const STORE_ID = SITE + '#loja';
 const LOGO = SITE + 'logo-luzcor.png', PHOTO = SITE + 'fachada-luzcor.jpg';

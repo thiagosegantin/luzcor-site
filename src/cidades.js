@@ -60,7 +60,8 @@ export const CIDADES = [
   {
     slug: 'iluminacao-reserva/',
     n: 'Reserva',
-    desc: 'Iluminação para casa, comércio e propriedade rural em Reserva: refletores LED, luz externa, luminárias e material elétrico entregues na obra.',
+    tt: 'Iluminação em Reserva-PR: LED, refletores e lustres | Luzcor',
+    desc: 'Lustres, refletores LED, luz para barracão e pátio e material elétrico entregues na obra em Reserva-PR. Orçamento pelo WhatsApp e nota 5,0 no Google.',
     lead: 'A Luzcor atende Reserva com iluminação residencial e comercial, refletores e iluminação externa, perfis e fitas de LED e material elétrico, tudo orçado pelo WhatsApp e entregue na obra.',
     foco: {
       t: 'Casa, comércio e propriedade rural em Reserva',

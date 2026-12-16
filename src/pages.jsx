@@ -155,7 +155,7 @@ const cidadePage = (c) => {
   return {
     path: c.slug,
     crumb: c.n,
-    title: `Loja de iluminação e LED para ${c.n} | Luzcor`,
+    title: c.tt || `Loja de iluminação e LED para ${c.n} | Luzcor`,
     desc: c.desc,
     service: { name: `Iluminação, LED e material elétrico em ${c.n}`, type: 'Venda de iluminação com entrega na obra e consultoria' },
     faqItems: faq,
@@ -727,8 +727,8 @@ const BASE = [
   {
     path: 'iluminacao-ponta-grossa/',
     crumb: 'Ponta Grossa',
-    title: 'Loja de iluminação para Ponta Grossa | Luzcor',
-    desc: 'Lustres, pendentes, LED, perfis sob medida e material elétrico para Ponta Grossa, com orçamento à distância e entrega na obra. Para arquitetos e obras.',
+    title: 'Loja de iluminação para Ponta Grossa, com entrega na obra | Luzcor',
+    desc: 'Lustres, pendentes, perfis de LED sob medida e material elétrico entregues na sua obra em Ponta Grossa. Orçamento pelo WhatsApp e nota 5,0 no Google.',
     service: { name: 'Loja de iluminação e material elétrico para Ponta Grossa', type: 'Venda de iluminação com entrega na obra e consultoria' },
     city: 'Ponta Grossa',
     faqItems: PG_FAQ.map(([q, a]) => ({ q, a })),
