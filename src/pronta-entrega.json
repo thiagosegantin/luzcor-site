@@ -1,0 +1,3286 @@
+{
+ "colecoes": [
+  "LED contemporâneo",
+  "Anéis e geometrias",
+  "Globos e jabuticabas",
+  "Lineares, perfis e spots",
+  "Pendentes de bancada",
+  "Cristal e vidro artístico",
+  "Fibras naturais",
+  "Industrial e rústico",
+  "Infantil"
+ ],
+ "itens": [
+  {
+   "n": 1,
+   "slug": "ondule-duplo",
+   "nome": "Ondulê Duplo",
+   "colecao": "LED contemporâneo",
+   "desc": "Dois aros sobrepostos em forma de onda, com luz contínua. Leitura escultural para salas e halls.",
+   "medidas": "63 cm (comprimento) × 21 cm (altura)",
+   "luz": "115 W · 3.000 K · 8.050 lm",
+   "acabamento": "Preto · difusor branco",
+   "potencia": "",
+   "codigo": "LZ-001",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "ondule-duplo.jpg",
+   "galeria": [
+    {
+     "f": "ondule-duplo-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Dois aros concêntricos em alumínio que se cruzam em onda, com difusor acrílico que espalha a luz de forma contínua e sem pontos. São dois módulos, de 63 e 48 cm, somando 115 W e cerca de 8.000 lúmens: ilumina uma sala inteira e funciona como peça escultural sobre mesa ou estar.",
+   "material": "Alumínio · difusor acrílico",
+   "cabo": "Regulável até 3 m",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/ondule-duplo.dae",
+   "de": 1290,
+   "por": 990
+  },
+  {
+   "n": 2,
+   "slug": "serpelume",
+   "nome": "Serpelume",
+   "colecao": "LED contemporâneo",
+   "desc": "Fita espiral orgânica com faixa cravejada de cristal acrílico. Peça de impacto para pé-direito alto.",
+   "medidas": "Ø 55 cm × 16 cm de altura · cabo regulável até 180 cm",
+   "luz": "55 W · 3.000 K",
+   "acabamento": "Preto · cristal acrílico",
+   "potencia": "",
+   "codigo": "LZ-002",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "serpelume.jpg",
+   "galeria": [
+    {
+     "f": "serpelume-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "serpelume-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "serpelume-3.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "serpelume-4.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "serpelume-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "serpelume-6.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Fita de alumínio em espiral aberta, com uma faixa de acrílico cristal que brilha quando a peça acende. Entrega cerca de 3.850 lúmens, luz suficiente para iluminar o ambiente, e o cabo regulável permite acertar a altura sobre mesa ou estar.",
+   "material": "Alumínio · acrílico cristal",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/serpelume.dae",
+   "de": 1999,
+   "por": 949.9
+  },
+  {
+   "n": 3,
+   "slug": "lacaluz-54",
+   "nome": "Laçaluz 54",
+   "colecao": "LED contemporâneo",
+   "desc": "Laços contínuos entrelaçados em círculo, com luz difusa. Versão maior da família Laçaluz.",
+   "medidas": "Ø 54 cm × 21–22,5 cm de altura · cabo regulável até 180 cm · canopla 20 cm",
+   "luz": "62 W · 3.000 K · 4.960 lm",
+   "acabamento": "Marrom · difusor branco",
+   "potencia": "",
+   "codigo": "LZ-003",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "lacaluz-54.jpg",
+   "galeria": [
+    {
+     "f": "lacaluz-54-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "lacaluz-54-2.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "lacaluz-54-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Corpo único de alumínio desenhado em laços que se cruzam, com LED embutido em toda a volta. É a maior da família Laçaluz: 62 W e cerca de 5.000 lúmens, luz geral de verdade para salas de jantar e estar.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/lacaluz-54.dae",
+   "de": 1216,
+   "por": 959.9
+  },
+  {
+   "n": 4,
+   "slug": "lacaluz-40",
+   "nome": "Laçaluz 40",
+   "colecao": "LED contemporâneo",
+   "desc": "Laço único orgânico, mesma linguagem do Laçaluz 54 em escala menor. Bom para mesas de 4 lugares e quartos.",
+   "medidas": "Ø 40 cm × 22 cm de altura · cabo regulável até 180 cm",
+   "luz": "40 W · 3.000 K · 3.200 lm",
+   "acabamento": "Marrom · difusor branco",
+   "potencia": "",
+   "codigo": "LZ-004",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "lacaluz-40.jpg",
+   "galeria": [
+    {
+     "f": "lacaluz-40-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "lacaluz-40-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "lacaluz-40-3.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "lacaluz-40-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "A versão compacta do Laçaluz: um laço de alumínio com LED embutido que desenha uma linha de luz contínua. Proporção boa para mesas de 4 lugares, quartos e espaços menores.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/lacaluz-40.dae",
+   "de": 890,
+   "por": 690
+  },
+  {
+   "n": 5,
+   "slug": "rodope",
+   "nome": "Rodopê",
+   "colecao": "LED contemporâneo",
+   "desc": "Fita orgânica branca com difusor liso e laço central em espiral. Luz quente 3.000 K, contínua e sem pontos.",
+   "medidas": "74 cm (largura) × 23 cm (profundidade) × 19 cm (altura) · cabo regulável até 180 cm",
+   "luz": "45 W · 3.000 K",
+   "acabamento": "Branco · difusor liso",
+   "potencia": "",
+   "codigo": "LZ-005",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "rodope.jpg",
+   "galeria": [
+    {
+     "f": "rodope-1.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
+   "sobre": "Fita de alumínio branco entrelaçada em laço, com difusor liso acompanhando todo o desenho. A luz sai contínua ao longo de toda a peça, cerca de 3.600 lúmens, e o formato alongado acompanha bem mesas retangulares.",
+   "material": "Alumínio · difusor de silicone",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/rodope.dae",
+   "de": 1290,
+   "por": 890
+  },
+  {
+   "n": 6,
+   "slug": "discalume",
+   "nome": "Discalume",
+   "colecao": "LED contemporâneo",
+   "desc": "Disco cilíndrico com difusor inferior. Luz geral uniforme, desenho limpo para salas e quartos.",
+   "medidas": "Ø 42 cm × 6 cm de altura · canopla Ø 18 cm · cabo regulável até 180 cm",
+   "luz": "19 W · 3.000 K · 1.520 lm",
+   "acabamento": "Preto · difusor branco",
+   "potencia": "",
+   "codigo": "LZ-006",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "discalume.jpg",
+   "galeria": [
+    {
+     "f": "discalume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "discalume-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Disco fino de alumínio com difusor por baixo, que espalha uma luz uniforme e sem ofuscamento. Desenho limpo para quartos, salas e escritórios, quando se quer luz geral sem chamar atenção para a peça.",
+   "bloco": "/pronta-entrega/blocos-3d/discalume.dae",
+   "material": "Alumínio · difusor",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "de": 690,
+   "por": 429.9
+  },
+  {
+   "n": 7,
+   "slug": "molalume",
+   "estoque": "reposicao",
+   "nome": "Molalume",
+   "colecao": "LED contemporâneo",
+   "desc": "Espiral linear contínua em fita de luz, para mesas compridas e bancadas.",
+   "medidas": "80 cm de comprimento",
+   "luz": "LED integrado",
+   "acabamento": "Dourado",
+   "potencia": "",
+   "codigo": "LZ-007",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "molalume.jpg",
+   "galeria": [],
+   "sobre": "Uma fita de luz dourada enrolada em espiral contínua, que de lado parece uma mola e de frente desenha círculos sobrepostos. Com 80 cm, acompanha mesas compridas e bancadas e funciona tanto como luz geral quanto como peça de destaque.",
+   "material": "Alumínio dourado · difusor de LED",
+   "bloco": "/pronta-entrega/blocos-3d/molalume.dae",
+   "de": 1290,
+   "por": 959.9
+  },
+  {
+   "n": 8,
+   "slug": "nodaluz",
+   "nome": "Nodaluz",
+   "colecao": "LED contemporâneo",
+   "desc": "Laço orgânico alongado em fita de luz, para mesas e bancadas.",
+   "medidas": "≈ 125 cm (comprimento) · cabo regulável até 180 cm",
+   "luz": "27 W · 3.000 K · 2.160 lm",
+   "acabamento": "Branco",
+   "potencia": "",
+   "codigo": "LZ-008",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "nodaluz.jpg",
+   "galeria": [
+    {
+     "f": "nodaluz-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "nodaluz-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "nodaluz-3.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "nodaluz-4.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Laço alongado de alumínio branco com LED que emite luz para todos os lados (360°). Tem cerca de 1,25 m e acompanha bem mesas de jantar retangulares e bancadas.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/nodaluz.dae",
+   "de": 1290,
+   "por": 990
+  },
+  {
+   "n": 9,
+   "slug": "contorne",
+   "nome": "Contornê",
+   "colecao": "LED contemporâneo",
+   "desc": "Contorno ondulado em linha de luz, com cabos nas extremidades.",
+   "medidas": "100 cm (comprimento) × 30 cm (altura)",
+   "luz": "27 W · 3.000 K",
+   "acabamento": "Dourado",
+   "potencia": "",
+   "codigo": "LZ-009",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "contorne.jpg",
+   "galeria": [
+    {
+     "f": "contorne-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "contorne-2.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
+   "sobre": "Linha de alumínio dourado fosco desenhando uma onda de 1 m, com LED embutido e cabos nas pontas. Leve e gráfica, para mesas de jantar e bancadas.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/contorne.dae",
+   "de": 690,
+   "por": 420
+  },
+  {
+   "n": 10,
+   "slug": "voltalume",
+   "nome": "Voltalume",
+   "colecao": "LED contemporâneo",
+   "desc": "Fita de luz orgânica em laços tridimensionais.",
+   "medidas": "60 cm (largura) × 20 cm (altura) · cabo regulável até 180 cm",
+   "luz": "58 W · 3.000 K · 4.060 lm",
+   "acabamento": "Marrom",
+   "potencia": "",
+   "codigo": "LZ-010",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "voltalume.jpg",
+   "galeria": [
+    {
+     "f": "voltalume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "voltalume-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "voltalume-3.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "voltalume-4.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "voltalume-5.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Uma única fita de alumínio dobrada em laços tridimensionais, com LED embutido. De qualquer ângulo a peça muda de desenho, por isso funciona bem no centro do ambiente.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/voltalume.dae",
+   "de": 1399,
+   "por": 890
+  },
+  {
+   "n": 11,
+   "slug": "quadralume-3",
+   "nome": "Quadralume 3",
+   "colecao": "Anéis e geometrias",
+   "desc": "Três quadrados de luz em cascata, com LED na face externa. Em dourado ou branco.",
+   "medidas": "quadrados de 60, 40 e 20 cm · altura total máx. 200 cm (cabo regulável)",
+   "luz": "64 W · 3.000 K · 5.120 lm",
+   "acabamento": "Dourado ou branco",
+   "potencia": "",
+   "codigo": "LZ-011D dourado · LZ-011B branco",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "quadralume-3.jpg",
+   "galeria": [
+    {
+     "f": "quadralume-3-1.jpg",
+     "tipo": "Versão branca"
+    }
+   ],
+   "sobre": "Três quadrados de luz em alumínio, montados em cascata e presos por cabos de aço finos. O LED fica na face de fora e o acabamento aparece por dentro. Com 64 W e cerca de 5.100 lúmens, ilumina bem e marca presença em salas e halls.",
+   "material": "Alumínio e metal",
+   "tensao": "Bivolt",
+   "bloco": "/pronta-entrega/blocos-3d/quadralume-3.dae",
+   "blocoRot": "dourado",
+   "bloco2": "/pronta-entrega/blocos-3d/quadralume-3-branco.dae",
+   "bloco2Rot": "branco",
+   "variantes": [
+    {
+     "rot": "Dourado",
+     "de": 1069,
+     "por": 890
+    },
+    {
+     "rot": "Branco",
+     "de": 919,
+     "por": 740
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "orbele",
+   "nome": "Orbelê",
+   "colecao": "Anéis e geometrias",
+   "desc": "Anéis finos sobrepostos em níveis livres, com cabos independentes.",
+   "medidas": "anéis de Ø 80, 65, 50 e 35 cm",
+   "luz": "110 W · 3.000 K · 8.800 lm",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-012",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "orbele.jpg",
+   "galeria": [
+    {
+     "f": "orbele-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "orbele-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "orbele-3.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "orbele-4.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "orbele-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "orbele-6.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "orbele-7.jpg",
+     "tipo": "Medidas"
+    },
+    {
+     "f": "orbele-8.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Quatro anéis finos de alumínio preto, de 80, 65, 50 e 35 cm, cada um no seu cabo, para montar a composição na altura que o projeto pedir. São 110 W e cerca de 8.800 lúmens, luz para salas amplas e pé-direito alto.",
+   "bloco": "/pronta-entrega/blocos-3d/orbele.dae",
+   "material": "Alumínio",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "de": 2690,
+   "por": 1999
+  },
+  {
+   "n": 13,
+   "slug": "giralume-4",
+   "nome": "Giralume 4",
+   "colecao": "Anéis e geometrias",
+   "desc": "Haste central com 4 braços articulados e aros de luz. Desenho leve e técnico.",
+   "medidas": "65 cm (largura) × 100,5 cm (profundidade) × 55 cm (altura)",
+   "luz": "20 W · 3.000 K",
+   "acabamento": "Branco",
+   "potencia": "",
+   "codigo": "LZ-013",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "giralume-4.jpg",
+   "galeria": [],
+   "sobre": "Haste central com quatro braços finos que terminam em pequenos aros de luz, cada um apontando para um lado. O desenho é leve e técnico, lembra uma pequena constelação, e a luz quente de 3.000 K cai suave sobre mesas e estares.",
+   "material": "Metal pintado branco · aros de LED",
+   "bloco": "/pronta-entrega/blocos-3d/giralume-4.dae",
+   "de": 840,
+   "por": 590
+  },
+  {
+   "n": 14,
+   "slug": "giralume-6",
+   "nome": "Giralume 6",
+   "colecao": "Anéis e geometrias",
+   "desc": "Mesma família do Giralume 4, com 6 braços e aros de luz em níveis diferentes.",
+   "medidas": "85 cm (largura) × 93 cm (profundidade) × 62 cm (altura)",
+   "luz": "30 W · 3.000 K",
+   "acabamento": "Branco",
+   "potencia": "",
+   "codigo": "LZ-014",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "giralume-6.jpg",
+   "galeria": [],
+   "sobre": "A mesma família do Giralume 4, agora com seis braços e aros de luz em alturas diferentes. Ocupa mais espaço no ar sem pesar, boa escolha para salas de jantar e estar de tamanho médio.",
+   "material": "Metal pintado branco · aros de LED",
+   "bloco": "/pronta-entrega/blocos-3d/giralume-6.dae",
+   "de": 1086,
+   "por": 690
+  },
+  {
+   "n": 15,
+   "slug": "giralume-8",
+   "nome": "Giralume 8",
+   "colecao": "Anéis e geometrias",
+   "desc": "Versão maior com 8 aros de luz em braços articulados, para salas amplas.",
+   "medidas": "92 × 92 cm · 72 cm de altura · 2,0 kg",
+   "luz": "40 W · 3.000 K",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-015",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "giralume-8.jpg",
+   "galeria": [],
+   "sobre": "A maior da família: oito aros de luz espalhados em braços articulados, numa composição de quase 1 m de largura. Em preto, vira uma peça gráfica forte para salas amplas e pé-direito generoso.",
+   "material": "Metal pintado preto · aros de LED",
+   "bloco": "/pronta-entrega/blocos-3d/giralume-8.dae",
+   "de": 1200,
+   "por": 790
+  },
+  {
+   "n": 16,
+   "slug": "tracaluz",
+   "nome": "Traçaluz",
+   "colecao": "Anéis e geometrias",
+   "desc": "Dois quadrados e duas réguas de luz sobrepostos em composição gráfica.",
+   "medidas": "80 cm × 35 cm de altura · altura total até 150 cm",
+   "luz": "76 W · 3.000 K · 6.080 lm",
+   "acabamento": "Preto ou dourado",
+   "potencia": "",
+   "codigo": "LZ-016",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "tracaluz.jpg",
+   "galeria": [],
+   "sobre": "Composição gráfica de dois quadrados e duas réguas de luz sobrepostos, em alumínio e metal. O LED ilumina para baixo nas réguas e para dentro nos quadrados. Funciona como desenho no teto, sobre mesas de jantar e em salas com pé-direito generoso.",
+   "material": "Alumínio · metal",
+   "tensao": "Bivolt (100–240 V)",
+   "bloco": "/pronta-entrega/blocos-3d/tracaluz.dae",
+   "blocoRot": "preto",
+   "bloco2": "/pronta-entrega/blocos-3d/tracaluz-dourado.dae",
+   "bloco2Rot": "dourado",
+   "de": 1490,
+   "por": 990
+  },
+  {
+   "n": 17,
+   "slug": "duorbe",
+   "nome": "Duorbe",
+   "colecao": "Anéis e geometrias",
+   "desc": "Anel em dois níveis, com arcos desencontrados e luz voltada para dentro.",
+   "medidas": "40 cm de diâmetro · canopla 15 cm · altura total até 150 cm",
+   "luz": "40 W · 3.000 K · 3.200 lm",
+   "acabamento": "Prata",
+   "potencia": "",
+   "codigo": "LZ-017",
+   "ultima": false,
+   "superOferta": true,
+   "autoral": false,
+   "foto": "duorbe.jpg",
+   "galeria": [],
+   "sobre": "Um anel prateado em dois níveis, com arcos desencontrados, como se tivesse sido cortado e girado. O LED fica na face de dentro do anel, e a luz sai difusa, sem ponto aparente. 40 W em luz quente.",
+   "material": "Alumínio prata · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/duorbe.dae",
+   "de": 780,
+   "por": 199
+  },
+  {
+   "n": 18,
+   "slug": "5-aneis-cristal",
+   "nome": "5 Anéis Cristal",
+   "colecao": "Anéis e geometrias",
+   "desc": "Cinco anéis cravejados de cristal em cascata. Peça de destaque para pé-direito duplo.",
+   "medidas": "anéis de Ø 60, 50, 40, 30 e 20 cm",
+   "luz": "LED integrado",
+   "acabamento": "Preto · cristal",
+   "potencia": "",
+   "codigo": "LZ-018",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "5-aneis-cristal.jpg",
+   "galeria": [
+    {
+     "f": "5-aneis-cristal-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Cinco anéis pretos cravejados de cristais, montados em cascata do maior (Ø 60) ao menor (Ø 20). Quando acesa, os cristais refletem pontos de brilho em volta. Feita para pé-direito duplo, halls e escadas.",
+   "material": "Metal preto · cristais",
+   "bloco": "/pronta-entrega/blocos-3d/5-aneis-cristal.dae",
+   "de": 2990,
+   "por": 2600
+  },
+  {
+   "n": 19,
+   "slug": "quadralume-4",
+   "nome": "Quadralume 4",
+   "colecao": "Anéis e geometrias",
+   "desc": "Quatro quadrados de luz em cascata, com LED na face externa.",
+   "medidas": "quadrados de 80, 60, 40 e 20 cm · altura total máx. 200 cm (cabo regulável)",
+   "luz": "128 W · 3.000 K · 10.240 lm",
+   "acabamento": "Branco",
+   "potencia": "",
+   "codigo": "LZ-019",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "quadralume-4.jpg",
+   "galeria": [],
+   "sobre": "Quatro quadrados de luz em cascata, de 80 a 20 cm, presos por cabos de aço finos. O LED fica na face de fora e o branco aparece por dentro. Com 128 W e cerca de 10.200 lúmens, é luz geral de verdade para salas grandes, pé-direito alto e vãos de escada, e o branco deixa a composição leve.",
+   "material": "Alumínio branco · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/quadralume-4.dae",
+   "de": 1019,
+   "por": 840
+  },
+  {
+   "n": 20,
+   "slug": "coroaluz",
+   "nome": "Coroaluz",
+   "colecao": "Anéis e geometrias",
+   "desc": "Aro largo com luz difusa e mini spots direcionáveis embutidos.",
+   "medidas": "Ø 80 cm · aro de 4,2 cm de altura · cabo regulável (até 3 m)",
+   "luz": "37 W + 5 spots de 3 W · 3.000 K",
+   "acabamento": "Dourado",
+   "potencia": "",
+   "codigo": "LZ-020",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "coroaluz.jpg",
+   "galeria": [
+    {
+     "f": "coroaluz-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "coroaluz-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "coroaluz-3.jpg",
+     "tipo": "Detalhe do spot"
+    },
+    {
+     "f": "coroaluz-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Aro largo de alumínio com difusor de silicone, que dá luz geral, e cinco mini spots embutidos que você direciona para a mesa ou para um quadro. Une as duas luzes numa peça só.",
+   "material": "Alumínio · difusor de silicone",
+   "cabo": "Regulável até 3 m",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/coroaluz.dae",
+   "de": 1290,
+   "por": 990
+  },
+  {
+   "n": 21,
+   "slug": "multi-quadrados-linear",
+   "nome": "Multi Quadrados Linear",
+   "colecao": "Anéis e geometrias",
+   "desc": "Retângulos e linhas de luz sobrepostos em composição gráfica.",
+   "medidas": "quadrado de 40 cm · quadrado de 30 cm · perfil de 60 cm",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-021",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "multi-quadrados-linear.jpg",
+   "galeria": [],
+   "sobre": "Composição gráfica que mistura dois quadrados de luz e um perfil reto, sobrepostos em planos diferentes. Em preto, desenha linhas no ar e funciona bem sobre mesas de jantar e em ambientes contemporâneos.",
+   "material": "Alumínio preto · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/multi-quadrados-linear.dae",
+   "de": 490,
+   "por": 390
+  },
+  {
+   "n": 22,
+   "slug": "cascalume-5",
+   "nome": "Cascalume 5",
+   "colecao": "Anéis e geometrias",
+   "desc": "Cinco anéis em cascata, luz difusa. Disponível em gold, cobre e prata.",
+   "medidas": "aros de Ø 120, 100, 80, 60 e 40 cm · cabo até 4 m",
+   "luz": "243 W · 3.000 K · 6.561 lm",
+   "acabamento": "Gold · cobre · prata",
+   "potencia": "",
+   "codigo": "LZ-022",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cascalume-5.jpg",
+   "galeria": [
+    {
+     "f": "cascalume-5-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "cascalume-5-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "cascalume-5-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Cinco aros iluminados, de Ø 120 a Ø 40 cm, cada um com altura regulável, para montar a composição no local. Feita para pé-direito alto, halls e vãos de escada: são 4 metros de cabo e 243 W. O LED não é dimerizável.",
+   "material": "Alumínio · difusor acrílico",
+   "cabo": "4 m (alturas reguláveis)",
+   "tensao": "Bivolt · uso interno (IP20) · não dimerizável",
+   "bloco": "/pronta-entrega/blocos-3d/cascalume-5.dae",
+   "blocoRot": "gold",
+   "de": 3990,
+   "por": 3490
+  },
+  {
+   "n": 23,
+   "slug": "rodamunho-4",
+   "nome": "Rodamunho 4",
+   "colecao": "Anéis e geometrias",
+   "desc": "Quatro anéis inclinados em espiral. Para pé-direito duplo e vãos de escada.",
+   "medidas": "4 aros de Ø 20, 40, 60 e 80 cm · cabo regulável até 5 m",
+   "luz": "99 W · 3.000 K",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-023",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "rodamunho-4.jpg",
+   "galeria": [
+    {
+     "f": "rodamunho-4-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "rodamunho-4-2.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "rodamunho-4-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Quatro aros de alumínio com difusor de silicone, inclinados e encaixados em espiral. O cabo chega a 5 metros, o que deixa a peça certa para pé-direito duplo, mezaninos e escadas. São 99 W e cerca de 7.900 lúmens.",
+   "material": "Alumínio · difusor de silicone",
+   "cabo": "Cabo de aço regulável até 5 m",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/rodamunho-4.dae",
+   "de": 1990,
+   "por": 1690
+  },
+  {
+   "n": 24,
+   "slug": "hexagonal-duplo",
+   "nome": "Hexagonal Duplo",
+   "colecao": "Anéis e geometrias",
+   "desc": "Dois hexágonos de luz sobrepostos com canopla hexagonal.",
+   "medidas": "hexágono maior 60 × 55 cm · hexágono menor 40 × 35 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-024",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "hexagonal-duplo.jpg",
+   "galeria": [],
+   "sobre": "Dois hexágonos de luz sobrepostos, presos a uma canopla também hexagonal. A forma geométrica foge do anel redondo tradicional e o preto dá contraste em tetos claros. Boa para mesas de jantar e salas.",
+   "material": "Alumínio preto · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/hexagonal-duplo.dae",
+   "de": 790,
+   "por": 440
+  },
+  {
+   "n": 25,
+   "slug": "elolume",
+   "nome": "Elolume",
+   "colecao": "Anéis e geometrias",
+   "desc": "Quatro aros de luz alinhados lado a lado.",
+   "medidas": "4 anéis de Ø 20, 25, 30 e 40 cm encostados em sequência (≈ 100 cm de comprimento) · cabo regulável até 180 cm",
+   "luz": "57 W · 3.000 K · 4.560 lm",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-025",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "elolume.jpg",
+   "galeria": [
+    {
+     "f": "elolume-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "elolume-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "elolume-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "elolume-4.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "elolume-5.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
+   "sobre": "Quatro aros de alumínio de tamanhos diferentes, alinhados lado a lado em fila. A composição tem cerca de 1 m de largura e acompanha mesas de jantar compridas e bancadas.",
+   "material": "Alumínio",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/elolume.dae",
+   "de": 1190,
+   "por": 949.9
+  },
+  {
+   "n": 26,
+   "slug": "cirando",
+   "nome": "Cirandô",
+   "colecao": "Anéis e geometrias",
+   "desc": "Dois aros horizontais com globos leitosos. Os dois aros, o maior e o menor, também têm LED e acendem junto com os globos.",
+   "medidas": "aros de Ø 80 e Ø 60 cm · globos Ø 15 cm · cabo até 180 cm",
+   "luz": "LED nos aros + 10 × E27 · 86 W · 3.000 K · 6.880 lm",
+   "acabamento": "Branco e cobre",
+   "potencia": "",
+   "codigo": "LZ-026",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cirando.jpg",
+   "galeria": [
+    {
+     "f": "cirando-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "cirando-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "cirando-3.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "cirando-4.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "cirando-5.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "cirando-6.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Dois aros de metal preto com acabamento cobre, de 80 e 60 cm, sobrepostos, com globos de vidro leitoso de 15 cm. Os aros também têm LED e acendem junto com os globos, somando cerca de 6.900 lúmens.",
+   "material": "Metal · vidro leitoso",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 10 × E27",
+   "bloco": "/pronta-entrega/blocos-3d/cirando.dae",
+   "de": 1790,
+   "por": 990
+  },
+  {
+   "n": 27,
+   "slug": "5-aneis-dourado",
+   "nome": "5 Anéis Dourado",
+   "colecao": "Anéis e geometrias",
+   "desc": "Cinco anéis finos sobrepostos, fixação por cabos independentes.",
+   "medidas": "anéis de Ø 70, 60, 50, 40 e 30 cm",
+   "luz": "LED integrado",
+   "acabamento": "Dourado e cromo",
+   "potencia": "",
+   "codigo": "LZ-027",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "5-aneis-dourado.jpg",
+   "galeria": [],
+   "sobre": "Cinco anéis finos em dourado e cromo, cada um preso por seus próprios cabos, o que permite montar a composição em alturas diferentes. De Ø 70 a Ø 30 cm, é uma peça de destaque para salas e halls.",
+   "material": "Alumínio dourado e cromado · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/5-aneis-dourado.dae",
+   "de": 2490,
+   "por": 1990
+  },
+  {
+   "n": 28,
+   "slug": "retangular-duplo-55w",
+   "nome": "Retangular Duplo 55W",
+   "colecao": "Anéis e geometrias",
+   "desc": "Dois quadrados de luz sobrepostos.",
+   "medidas": "quadrado maior 60 × 30 cm · quadrado menor 40 × 20 cm",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-028",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "retangular-duplo-55w.jpg",
+   "galeria": [],
+   "sobre": "Dois retângulos de luz sobrepostos em planos diferentes, em preto. Desenho reto e limpo, que acompanha bem mesas retangulares e ambientes de linhas contemporâneas. 55 W em LED integrado.",
+   "material": "Alumínio preto · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/retangular-duplo-55w.dae",
+   "de": 590,
+   "por": 390
+  },
+  {
+   "n": 29,
+   "slug": "6-aneis-cristal",
+   "nome": "6 Anéis Cristal",
+   "colecao": "Anéis e geometrias",
+   "desc": "Seis anéis com cristal em cascata vertical. Para pé-direito duplo e escadas.",
+   "medidas": "anéis de Ø 80, 70, 60, 50, 40 e 30 cm",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · cristal",
+   "potencia": "",
+   "codigo": "LZ-029",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "6-aneis-cristal.jpg",
+   "galeria": [],
+   "sobre": "Seis anéis dourados com cristais, em cascata vertical de Ø 80 a Ø 30 cm. Os cristais espalham reflexos quando a peça acende. Pensada para pé-direito duplo, vãos de escada e halls de entrada.",
+   "material": "Metal dourado · cristais",
+   "bloco": "/pronta-entrega/blocos-3d/6-aneis-cristal.dae",
+   "de": 3990,
+   "por": 3490
+  },
+  {
+   "n": 30,
+   "slug": "bercaluz",
+   "nome": "Berçaluz",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Barra retangular vazada com 3 globos de vidro leitoso encaixados. Ideal sobre mesa de jantar ou bancada.",
+   "medidas": "100 × 18 × 18 cm (C × L × A) · cabo regulável até 1,5 m",
+   "luz": "3 lâmpadas (globos)",
+   "acabamento": "Dourado · vidro leitoso",
+   "potencia": "3 × E27 · 40 W",
+   "codigo": "LZ-030",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "bercaluz.jpg",
+   "galeria": [],
+   "sobre": "Barra retangular vazada em dourado, com três globos de vidro leitoso encaixados em linha. A luz sai suave e bem distribuída ao longo de 1 m, ideal sobre mesas de jantar e bancadas. Usa três lâmpadas E27.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Regulável até 1,5 m",
+   "tensao": "3 × E27 · até 40 W cada",
+   "bloco": "/pronta-entrega/blocos-3d/bercaluz.dae",
+   "de": 1499,
+   "por": 890
+  },
+  {
+   "n": 31,
+   "slug": "varalume",
+   "nome": "Varalume",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Sete globos leitosos com aro dourado, em cabos de alturas livres. Composição em cacho.",
+   "medidas": "Ø 112 cm · altura total 180 cm · 6,8 kg",
+   "luz": "7 × E27 (lâmpadas não inclusas)",
+   "acabamento": "Dourado · vidro leitoso · canopla madeira",
+   "potencia": "",
+   "codigo": "LZ-031",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "varalume.jpg",
+   "galeria": [
+    {
+     "f": "varalume-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "varalume-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Sete globos de vidro leitoso de 15 cm, presos em cabos de alturas livres, formando um cacho que se monta no local. A estrutura dourada tem cerca de 1,12 m de largura. Usa lâmpadas E27, que não vêm inclusas.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Altura total até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × E27",
+   "bloco": "/pronta-entrega/blocos-3d/varalume.dae",
+   "de": 1599,
+   "por": 1290
+  },
+  {
+   "n": 32,
+   "slug": "talhaluz",
+   "nome": "Talhaluz",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Barra horizontal com braços cruzados e 8 globos abertos de vidro transparente, com corte em diagonal. Para mesa de jantar retangular.",
+   "medidas": "95 × 20 cm · altura total até 150 cm · globos abertos Ø 15 cm · canopla 48 × 12 cm",
+   "luz": "8 × E14 (lâmpadas não inclusas)",
+   "acabamento": "Preto · vidro transparente",
+   "potencia": "",
+   "codigo": "LZ-032",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "talhaluz.jpg",
+   "galeria": [],
+   "sobre": "Barra preta com três braços cruzados e oito globos de vidro transparente. Cada globo é aberto: tem um corte em diagonal que forma uma boca redonda, virada para um lado diferente em cada braço. Desenho de jabuticaba em versão leve, para mesas de jantar retangulares. Usa lâmpadas E14, que não vêm inclusas.",
+   "material": "Metal · vidro transparente",
+   "cabo": "Altura total até 150 cm",
+   "tensao": "Bivolt · uso interno (IP20) · 8 × E14",
+   "bloco": "/pronta-entrega/blocos-3d/talhaluz.dae",
+   "de": 1590,
+   "por": 1190
+  },
+  {
+   "n": 33,
+   "slug": "pomare",
+   "nome": "Pomarê",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Lustre radial em dois níveis com globos de vidro âmbar e haste com corrente. Clássico molecular.",
+   "medidas": "≈ 90 cm de largura · corpo 30 cm de altura · haste 75 cm · globos Ø 13 cm",
+   "luz": "15 × E27 (lâmpadas não inclusas)",
+   "acabamento": "Dourado · vidro âmbar",
+   "potencia": "",
+   "codigo": "LZ-033",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "pomare.jpg",
+   "galeria": [
+    {
+     "f": "pomare-1.jpg",
+     "tipo": "Acesa · detalhe"
+    },
+    {
+     "f": "pomare-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "pomare-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "pomare-4.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "pomare-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "pomare-6.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Lustre radial em dois níveis, com quinze braços terminando em globos de vidro âmbar, preso por haste e corrente. O âmbar deixa a luz quente e dourada. Desenho clássico molecular que dá presença a salas de jantar e estar.",
+   "bloco": "/pronta-entrega/blocos-3d/pomare.dae",
+   "material": "Metal dourado · vidro âmbar",
+   "cabo": "Haste de 75 cm com corrente",
+   "tensao": "15 × E27 · lâmpadas não inclusas",
+   "de": 2289,
+   "por": 1890
+  },
+  {
+   "n": 34,
+   "slug": "gravete",
+   "nome": "Gravetê",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Estrutura molecular em hastes cruzadas com 10 mini globos de vidro.",
+   "medidas": "80 × 80 cm · corpo 31 cm de altura · altura total até 181 cm",
+   "luz": "10 × G9 (lâmpadas não inclusas)",
+   "acabamento": "Preto · vidro transparente",
+   "potencia": "",
+   "codigo": "LZ-034",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "gravete.jpg",
+   "galeria": [],
+   "sobre": "Estrutura molecular em aço, com hastes cruzadas que seguram dez mini globos de vidro. Usa lâmpadas G9, que não vêm inclusas. Peça leve, que chama atenção sem pesar no ambiente.",
+   "material": "Aço · vidro",
+   "tensao": "Bivolt · 10 × G9",
+   "bloco": "/pronta-entrega/blocos-3d/gravete.dae",
+   "de": 1790,
+   "por": 1390
+  },
+  {
+   "n": 35,
+   "slug": "constele",
+   "estoque": "esgotado",
+   "nome": "Constelê",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Lustre molecular tridimensional com 10 globos de vidro fumê. Presença forte em sala de estar.",
+   "medidas": "105 × 105 cm · 85 cm de altura",
+   "luz": "10 × E27 (lâmpadas não inclusas)",
+   "acabamento": "Preto · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-035",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "constele.jpg",
+   "galeria": [
+    {
+     "f": "constele-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Lustre molecular em metal preto com dez globos de vidro fumê, em um conjunto de cerca de 1,05 m. Fica especialmente bonito com lâmpadas de filamento G45, que não vêm inclusas.",
+   "material": "Metal preto · vidro fumê",
+   "tensao": "Bivolt · uso interno (IP20) · 10 × E27",
+   "bloco": "/pronta-entrega/blocos-3d/constele.dae",
+   "de": 1890,
+   "por": 1390
+  },
+  {
+   "n": 36,
+   "slug": "nevaluz-16",
+   "nome": "Nevaluz 16",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Estrutura linear em haste com 16 globos de vidro branco leitoso.",
+   "medidas": "90 × 25 cm (C × A) · canopla Ø 12 cm · haste 130 cm",
+   "luz": "16 × G9 (máx. 40 W cada)",
+   "acabamento": "Preto · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-036",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "nevaluz-16.jpg",
+   "galeria": [
+    {
+     "f": "nevaluz-16-1.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "nevaluz-16-2.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "nevaluz-16-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Haste linear de metal preto com 16 globos de vidro leitoso de 10 cm. As hastes têm três alturas (50, 50 e 30 cm), o que deixa a composição em camadas. Recomendamos lâmpadas LED G9 de até 3 W, que não vêm inclusas.",
+   "material": "Metal · vidro leitoso",
+   "tensao": "Bivolt · uso interno (IP20) · 16 × G9",
+   "bloco": "/pronta-entrega/blocos-3d/nevaluz-16.dae",
+   "de": 1699,
+   "por": 1290
+  },
+  {
+   "n": 37,
+   "slug": "rodaneve-8",
+   "nome": "Rodaneve 8",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Estrutura radial com 8 globos de vidro leitoso e haste rígida.",
+   "medidas": "78 cm de largura × 73 cm de altura · globos Ø 13 cm · canopla Ø 12 cm",
+   "luz": "8 lâmpadas (globos)",
+   "acabamento": "Dourado · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-037",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "rodaneve-8.jpg",
+   "galeria": [
+    {
+     "f": "rodaneve-8-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Estrutura radial dourada com oito braços em alturas diferentes, cada um com um globo de vidro leitoso. Fica com haste rígida, o que mantém a composição firme e centralizada sobre a mesa.",
+   "material": "Metal dourado · vidro leitoso",
+   "cabo": "Haste rígida",
+   "bloco": "/pronta-entrega/blocos-3d/rodaneve-8.dae",
+   "de": 1540,
+   "por": 1190
+  },
+  {
+   "n": 38,
+   "slug": "melaluz-9",
+   "nome": "Melaluz 9",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Barra linear com 9 globos de vidro âmbar em alturas alternadas.",
+   "medidas": "85 cm de comprimento · altura total 1,10 m · globos Ø 10 cm",
+   "luz": "9 lâmpadas (globos)",
+   "acabamento": "Dourado · vidro âmbar",
+   "potencia": "",
+   "codigo": "LZ-038",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "melaluz-9.jpg",
+   "galeria": [],
+   "sobre": "Barra linear dourada com nove globos de vidro âmbar pendurados em alturas alternadas, como um cacho. O âmbar dá uma luz quente e acolhedora, boa para mesas de jantar e bancadas.",
+   "material": "Metal dourado · vidro âmbar",
+   "bloco": "/pronta-entrega/blocos-3d/melaluz-9.dae",
+   "de": 1599,
+   "por": 1290
+  },
+  {
+   "n": 39,
+   "slug": "ramalume",
+   "nome": "Ramalume",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Lustre radial com braços curvos e 8 globos de vidro leitoso em níveis alternados.",
+   "medidas": "73 × 73 cm",
+   "luz": "8 × E27 (lâmpadas não inclusas)",
+   "acabamento": "Dourado · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-039",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "ramalume.jpg",
+   "galeria": [],
+   "sobre": "Lustre radial com braços curvos em metal dourado e oito globos de vidro branco fosco em níveis alternados. A luz sai suave e espalhada, boa para salas de jantar e estar. Usa lâmpadas E27, que não vêm inclusas.",
+   "material": "Metal dourado · vidro branco fosco",
+   "tensao": "Bivolt · 8 × E27",
+   "bloco": "/pronta-entrega/blocos-3d/ramalume.dae",
+   "de": 1200,
+   "por": 990
+  },
+  {
+   "n": 40,
+   "slug": "galhambar",
+   "nome": "Galhambar",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Haste vertical com 8 globos de vidro âmbar em alturas diferentes.",
+   "medidas": "Ø 58 cm × 95 cm de altura · globos Ø 12 a 15 cm",
+   "luz": "8 × G9 (lâmpadas não inclusas)",
+   "acabamento": "Preto · vidro âmbar",
+   "potencia": "",
+   "codigo": "LZ-040",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "galhambar.jpg",
+   "galeria": [
+    {
+     "f": "galhambar-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "galhambar-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "galhambar-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "galhambar-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Haste vertical preta com oito globos de vidro âmbar em alturas diferentes, num conjunto de 58 cm de diâmetro. A corrente é ajustável, para regular a altura na hora da instalação. Usa lâmpadas G9, que não vêm inclusas.",
+   "material": "Metal · vidro âmbar",
+   "cabo": "Corrente ajustável",
+   "tensao": "Bivolt · uso interno (IP20) · 8 × G9",
+   "bloco": "/pronta-entrega/blocos-3d/galhambar.dae",
+   "de": 1699,
+   "por": 1290
+  },
+  {
+   "n": 41,
+   "slug": "perolume-11",
+   "nome": "Perolume 11",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Barra linear com 11 globos leitosos em alturas variadas.",
+   "medidas": "120 cm de comprimento · altura total 1,40 m · globos Ø 10 cm",
+   "luz": "11 lâmpadas (globos)",
+   "acabamento": "Dourado · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-041",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "perolume-11.jpg",
+   "galeria": [],
+   "sobre": "Barra de 1,20 m com onze globos de vidro leitoso em alturas variadas, formando um cacho alongado. Ilumina bem mesas de jantar grandes e ilhas, com luz difusa e sem ofuscar.",
+   "material": "Metal dourado · vidro leitoso",
+   "bloco": "/pronta-entrega/blocos-3d/perolume-11.dae",
+   "de": 990,
+   "por": 780
+  },
+  {
+   "n": 42,
+   "slug": "brumaluz-11",
+   "nome": "Brumaluz 11",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Barra linear com 11 globos de vidro fumê agrupados.",
+   "medidas": "100 cm de comprimento · altura total 1,20 m · globos Ø 10 cm",
+   "luz": "11 lâmpadas (globos)",
+   "acabamento": "Dourado e preto · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-042",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "brumaluz-11.jpg",
+   "galeria": [],
+   "sobre": "Onze globos de vidro fumê agrupados sob uma barra dourada e preta. O fumê filtra a luz e deixa o ambiente mais intimista, com brilho âmbar nos globos. Para mesas de jantar e bancadas.",
+   "material": "Metal dourado e preto · vidro fumê",
+   "bloco": "/pronta-entrega/blocos-3d/brumaluz-11.dae",
+   "de": 1590,
+   "por": 1190
+  },
+  {
+   "n": 43,
+   "slug": "degralume",
+   "nome": "Degralume",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Haste vertical com braços horizontais e globos de vidro transparente.",
+   "medidas": "75 × 75 cm · 100 cm de altura",
+   "luz": "G9 (lâmpadas não inclusas)",
+   "acabamento": "Dourado · vidro transparente",
+   "potencia": "",
+   "codigo": "LZ-043",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "degralume.jpg",
+   "galeria": [
+    {
+     "f": "degralume-1.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Haste vertical em aço dourado com braços horizontais que seguram globos de vidro transparente com lâmpada aparente. Visual leve e moderno para salas e halls. Usa lâmpadas G9, que não vêm inclusas.",
+   "material": "Aço dourado · vidro transparente",
+   "tensao": "Bivolt · G9",
+   "bloco": "/pronta-entrega/blocos-3d/degralume.dae",
+   "de": 1490,
+   "por": 1190
+  },
+  {
+   "n": 44,
+   "slug": "cipoluz",
+   "nome": "Cipoluz",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Seis globos de vidro fumê suspensos por cabos curvos a partir de canopla com braços.",
+   "medidas": "estrutura Ø 80 cm · altura total 1,10 m · globos Ø 20 cm",
+   "luz": "6 lâmpadas (globos)",
+   "acabamento": "Bronze · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-044",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cipoluz.jpg",
+   "galeria": [],
+   "sobre": "Seis globos de vidro fumê pendurados por cabos curvos que saem de braços na canopla, formando uma copa de quase 80 cm. Acabamento bronze. Luz filtrada e envolvente, boa para salas de jantar.",
+   "material": "Metal bronze · vidro fumê",
+   "bloco": "/pronta-entrega/blocos-3d/cipoluz.dae",
+   "de": 1699,
+   "por": 990
+  },
+  {
+   "n": 45,
+   "slug": "balance",
+   "nome": "Balançê",
+   "colecao": "Globos e jabuticabas",
+   "desc": "Estrutura em braços com globos leitosos em níveis diferentes.",
+   "medidas": "85 cm (largura) × 58 cm (profundidade) × 50 cm (altura) · haste 25 cm · globos Ø 12 cm",
+   "luz": "7 × G9 (lâmpadas não inclusas)",
+   "acabamento": "Preto e dourado · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-045",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "balance.jpg",
+   "galeria": [
+    {
+     "f": "balance-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "balance-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "balance-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "balance-4.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "balance-5.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "balance-6.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Estrutura em braços de metal preto ônix com detalhes dourados, segurando sete globos de vidro leitoso de 12 cm em níveis diferentes. A luz sai suave e espalhada, boa para mesas de jantar e estar. Usa lâmpadas G9, que não vêm inclusas.",
+   "material": "Metal · vidro leitoso",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × G9",
+   "bloco": "/pronta-entrega/blocos-3d/balance.dae",
+   "de": 1490,
+   "por": 990
+  },
+  {
+   "n": 46,
+   "slug": "compasse-5",
+   "nome": "Compassê 5",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Haste linear com 5 spots cilíndricos direcionáveis em alturas alternadas. Luz de destaque sobre mesa ou bancada.",
+   "medidas": "140 cm (comprimento) × 10 cm (profundidade) × 40 cm (altura) · cabo até 2 m",
+   "luz": "5 × MR16 (lâmpadas não inclusas)",
+   "acabamento": "Preto e dourado",
+   "potencia": "",
+   "codigo": "LZ-046",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "compasse-5.jpg",
+   "galeria": [],
+   "sobre": "Haste linear de 1,40 m com cinco spots direcionáveis em preto e dourado, em alturas alternadas. Cada spot aponta para onde o projeto pedir: mesa, bancada ou quadro. Usa lâmpadas dicroicas PAR16 (soquete GU10), que não vêm inclusas.",
+   "material": "Metal (alumínio)",
+   "tensao": "Bivolt · 5 × GU10",
+   "bloco": "/pronta-entrega/blocos-3d/compasse-5.dae",
+   "de": 1290,
+   "por": 990
+  },
+  {
+   "n": 47,
+   "slug": "linear-triplo",
+   "nome": "Linear Triplo",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Três réguas de luz cruzadas em ângulos livres. Composição gráfica para mesa de jantar.",
+   "medidas": "réguas de 90 cm · cabo de 120 cm",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-047",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "linear-triplo.jpg",
+   "galeria": [],
+   "sobre": "Três réguas de luz de 90 cm, cruzadas em ângulos livres no ar. A composição muda conforme se monta, e cria uma peça gráfica e moderna sobre mesas de jantar.",
+   "material": "Alumínio preto · difusor",
+   "cabo": "120 cm",
+   "bloco": "/pronta-entrega/blocos-3d/linear-triplo.dae",
+   "de": 590,
+   "por": 390
+  },
+  {
+   "n": 48,
+   "slug": "misto-perfil-e-spot",
+   "nome": "Misto Perfil e Spot",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Perfil linear de luz difusa com um spot direcionável acoplado. Luz geral + destaque em uma só peça.",
+   "medidas": "91 cm de comprimento · altura total ajustável até 1,20 m",
+   "luz": "LED integrado + spot",
+   "acabamento": "Preto e dourado",
+   "potencia": "",
+   "codigo": "LZ-048P (preto) · LZ-048D (dourado)",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "misto-perfil-e-spot.jpg",
+   "galeria": [
+    {
+     "f": "misto-perfil-e-spot-2.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
+   "sobre": "Junta dois tipos de luz em uma peça só: um perfil de luz difusa para iluminar a mesa toda e um spot direcionável para destacar um ponto, como um arranjo ou um quadro.",
+   "material": "Alumínio preto e dourado · difusor",
+   "cabo": "Altura ajustável até 1,20 m",
+   "bloco": "/pronta-entrega/blocos-3d/misto-perfil-e-spot.dae",
+   "blocoRot": "preto",
+   "bloco2": "/pronta-entrega/blocos-3d/misto-perfil-e-spot-dourado.dae",
+   "bloco2Rot": "dourado",
+   "de": 599,
+   "por": 459
+  },
+  {
+   "n": 49,
+   "slug": "bilhare",
+   "nome": "Bilharê",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Barra linear longa com 3 globos leitosos concentrados em um dos lados. Desenho assimétrico.",
+   "medidas": "120 cm de comprimento · globos Ø 10 cm · altura regulável até 1,20 m",
+   "luz": "3 lâmpadas (globos)",
+   "acabamento": "Branco · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-049",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "bilhare.jpg",
+   "galeria": [],
+   "sobre": "Barra linear de 1,20 m com três globos leitosos reunidos em um dos lados. O desenho assimétrico deixa a peça mais leve e solta, interessante sobre mesas, aparadores e bancadas.",
+   "material": "Metal branco · vidro leitoso",
+   "cabo": "Regulável até 1,20 m",
+   "bloco": "/pronta-entrega/blocos-3d/bilhare.dae",
+   "de": 990,
+   "por": 790
+  },
+  {
+   "n": 50,
+   "slug": "flautalume-3",
+   "nome": "Flautalume 3",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Barra linear com 3 spots cilíndricos de luz direta.",
+   "medidas": "80 cm (comprimento) × 10 cm (largura) × 25 cm (altura)",
+   "luz": "3 × MR11 (lâmpadas não inclusas)",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-050",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "flautalume-3.jpg",
+   "galeria": [],
+   "sobre": "Barra preta de 80 cm com três spots cilíndricos de luz direta. A luz cai concentrada sobre a bancada ou a mesa, ótima para áreas de trabalho e cozinhas. Usa lâmpadas MR11.",
+   "material": "Metal preto",
+   "tensao": "3 × MR11 · lâmpadas não inclusas",
+   "bloco": "/pronta-entrega/blocos-3d/flautalume-3.dae",
+   "de": 690,
+   "por": 590
+  },
+  {
+   "n": 51,
+   "slug": "abalume",
+   "nome": "Abalume",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Lâmina linear com refletor de luz e régua inferior. Desenho fino para mesa de jantar.",
+   "medidas": "100 × 18 cm · altura total até 198 cm",
+   "luz": "30 W · 3.000 K",
+   "acabamento": "Preto e dourado",
+   "potencia": "",
+   "codigo": "LZ-051",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "abalume.jpg",
+   "galeria": [
+    {
+     "f": "abalume-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "abalume-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Lâmina fina de alumínio preto com uma faixa de luz difusa por baixo, que ilumina o tampo sem ofuscar. Tem 1 m de comprimento e 30 W, linha discreta e elegante para mesa de jantar e ilha.",
+   "material": "Alumínio · difusor leitoso",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/abalume.dae",
+   "de": 790,
+   "por": 579.9
+  },
+  {
+   "n": 52,
+   "slug": "linear-5-spots-mr11",
+   "nome": "Linear 5 Spots MR11",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Barra linear com 5 spots direcionáveis para lâmpada MR11.",
+   "medidas": "85 cm de comprimento · spots de 9 cm · altura total 1,20 m",
+   "luz": "5 × MR11",
+   "acabamento": "Dourado e preto",
+   "potencia": "",
+   "codigo": "LZ-052",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "linear-5-spots-mr11.jpg",
+   "galeria": [],
+   "sobre": "Barra com cinco spots direcionáveis, cada um podendo apontar para um lado. Dá luz de destaque sobre ilhas, bancadas e mesas compridas, em preto com detalhes dourados.",
+   "material": "Metal preto e dourado",
+   "tensao": "5 × MR11",
+   "bloco": "/pronta-entrega/blocos-3d/linear-5-spots-mr11.dae",
+   "de": 599,
+   "por": 490
+  },
+  {
+   "n": 53,
+   "slug": "perfil-linear",
+   "nome": "Perfil Linear",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Composição de perfis lineares de luz cruzados.",
+   "medidas": "perfil de 1 m · perfil horizontal de 30 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-053",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "perfil-linear.jpg",
+   "galeria": [],
+   "sobre": "Perfis de luz em linha reta cruzados em planos diferentes, em preto. Desenho mínimo e arquitetônico, para mesas, bancadas e ambientes de linhas retas.",
+   "material": "Alumínio preto · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/perfil-linear.dae",
+   "de": 690,
+   "por": 419.9
+  },
+  {
+   "n": 54,
+   "slug": "setelume",
+   "nome": "Setelume",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Barra longa com 7 spots direcionáveis.",
+   "medidas": "155 cm (comprimento) × 12 cm (profundidade) × 130 cm (altura total)",
+   "luz": "7 × GU10 (MR16) · lâmpadas não inclusas",
+   "acabamento": "Dourado e preto",
+   "potencia": "",
+   "codigo": "LZ-054",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "setelume.jpg",
+   "galeria": [
+    {
+     "f": "setelume-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "setelume-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "setelume-3.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
+   "sobre": "Barra de 1,55 m com sete spots direcionáveis em dourado e preto, presos em hastes de três alturas. Cada spot aponta para onde o projeto pedir, e a troca de lâmpada é por rosca, sem ferramenta. Usa lâmpadas GU10 (MR16), que não vêm inclusas.",
+   "material": "Metal · alumínio",
+   "tensao": "Bivolt · uso interno (IP20) · 7 × GU10",
+   "bloco": "/pronta-entrega/blocos-3d/setelume.dae",
+   "de": 1365,
+   "por": 1090
+  },
+  {
+   "n": 55,
+   "slug": "perfil-z",
+   "nome": "Perfil Z",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Perfil linear em degrau (formato Z).",
+   "medidas": "1 m de comprimento · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado",
+   "potencia": "",
+   "codigo": "LZ-055",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "perfil-z.jpg",
+   "galeria": [],
+   "sobre": "Perfil de luz dourado dobrado em degrau, em formato de Z. Uma linha só que muda de nível no ar, criando um desenho leve sobre mesas e bancadas.",
+   "material": "Alumínio dourado · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/perfil-z.dae",
+   "de": 599,
+   "por": 419.9
+  },
+  {
+   "n": 56,
+   "slug": "pautaluz",
+   "nome": "Pautaluz",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Cinco réguas de luz em níveis e comprimentos diferentes.",
+   "medidas": "réguas de 93 e 53 cm · canopla 75 × 30 cm",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "66 W",
+   "codigo": "LZ-056",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "pautaluz.jpg",
+   "galeria": [],
+   "sobre": "Cinco réguas de luz em comprimentos e alturas diferentes, presas a uma canopla retangular. A composição forma uma cascata linear sobre mesas compridas e ilhas, com 66 W de luz.",
+   "material": "Alumínio preto · difusor",
+   "bloco": "/pronta-entrega/blocos-3d/pautaluz.dae",
+   "de": 1690,
+   "por": 1199
+  },
+  {
+   "n": 57,
+   "slug": "alinhavo",
+   "nome": "Alinhavo",
+   "colecao": "Lineares, perfis e spots",
+   "desc": "Peça assinada por Thiago Segantin, exclusiva da Luzcor. Barra de metal com couro caramelo e macramê; luz direta 3.000 K na mesa e indireta 4.000 K no teto.",
+   "medidas": "200 × 10 × 4 cm (C × L × A) · cabo regulável",
+   "luz": "LED integrado · direta 3.000 K + indireta 4.000 K + 2 spots",
+   "acabamento": "Metal preto · couro caramelo · macramê",
+   "potencia": "",
+   "codigo": "3602",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": true,
+   "assinatura": {
+    "autor": "Thiago Segantin",
+    "foto": "alinhavo-4.jpg",
+    "alt": "Detalhe do Alinhavo: ponta em couro caramelo e macramê na saída do cabo",
+    "frase": "Alinhavo é o ponto feito à mão que junta os tecidos antes da costura. Nesta peça, ele junta o couro, o metal e a luz.",
+    "confeccao": "Uma a uma, no ateliê da Luzcor, com couro caramelo e macramê feito à mão.",
+    "exclusividade": "Desenho exclusivo. Você só encontra na Luzcor."
+   },
+   "foto": "alinhavo.jpg",
+   "galeria": [
+    {
+     "f": "alinhavo-gourmet.jpg",
+     "tipo": "Acesa · área gourmet"
+    },
+    {
+     "f": "alinhavo-sala.jpg",
+     "tipo": "Acesa · sala de jantar"
+    },
+    {
+     "f": "alinhavo-2.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "alinhavo-3.jpg",
+     "tipo": "Luz indireta, vista de cima"
+    },
+    {
+     "f": "alinhavo-4.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
+   "sobre": "Uma barra de 2 metros em metal preto, com couro caramelo que corre por baixo e se enrola nas pontas, e macramê de couro na saída dos cabos. A luz se divide em três: dois filetes quentes para a mesa, luz indireta e mais clara para o teto e dois spots de destaque. Foi pensada para áreas gourmet rústicas, com madeira, metal e plantas.",
+   "material": "Metal preto · couro caramelo · macramê · difusor leitoso",
+   "bloco": "/pronta-entrega/blocos-3d/alinhavo.dae",
+   "por": 1590
+  },
+  {
+   "n": 58,
+   "slug": "globo",
+   "nome": "Globo",
+   "colecao": "Pendentes de bancada",
+   "desc": "Pendente individual com globo de vidro leitoso e canopla redonda. Clássico para bancada.",
+   "medidas": "globo Ø 15 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-058",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "globo.jpg",
+   "galeria": [],
+   "sobre": "O pendente clássico de bancada: um globo de vidro leitoso de 15 cm preso a uma canopla redonda preta. A luz sai suave e espalhada. Funciona sozinho, em dupla ou em trio.",
+   "material": "Metal preto · vidro leitoso",
+   "bloco": "/pronta-entrega/blocos-3d/globo.dae",
+   "de": 229,
+   "por": 190
+  },
+  {
+   "n": 59,
+   "slug": "anel",
+   "nome": "Anel",
+   "colecao": "Pendentes de bancada",
+   "desc": "Anel de luz vertical com disco de fixação. Pendente minimalista para cabeceira e bancada.",
+   "medidas": "20 × 25 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-059",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "anel.jpg",
+   "galeria": [],
+   "sobre": "Um anel de luz em pé, preso a um pequeno disco no cabo. Desenho minimalista que vira um ponto gráfico ao lado da cama ou sobre a bancada.",
+   "material": "Metal preto · LED integrado",
+   "bloco": "/pronta-entrega/blocos-3d/anel.dae",
+   "de": 249,
+   "por": 189
+  },
+  {
+   "n": 60,
+   "slug": "oval",
+   "nome": "Oval",
+   "colecao": "Pendentes de bancada",
+   "desc": "Elo oval vertical de luz. Desenho gráfico para cabeceiras e bancadas.",
+   "medidas": "36 × 10 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-060",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "oval.jpg",
+   "galeria": [
+    {
+     "f": "oval-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "oval-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Um elo oval vertical de luz, em preto. Fino e gráfico, desenha uma linha de luz ao lado da cama, sobre a bancada ou em um canto de leitura.",
+   "material": "Metal preto · LED integrado",
+   "bloco": "/pronta-entrega/blocos-3d/oval.dae",
+   "de": 359,
+   "por": 129.9
+  },
+  {
+   "n": 61,
+   "slug": "tubular",
+   "nome": "Tubular",
+   "colecao": "Pendentes de bancada",
+   "desc": "Tubo cilíndrico de luz direta. Disponível em 4 acabamentos.",
+   "medidas": "50 cm × Ø 4 cm",
+   "luz": "1 lâmpada",
+   "acabamento": "Branco · champanhe · dourado · preto",
+   "potencia": "",
+   "codigo": "LZ-061",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "tubular.jpg",
+   "galeria": [
+    {
+     "f": "tubular-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "tubular-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Um tubo cilíndrico de 50 cm com luz direta para baixo. Discreto e alongado, fica bem em dupla nas cabeceiras ou em sequência sobre bancadas. Disponível em branco, champanhe, dourado e preto.",
+   "material": "Alumínio",
+   "bloco": "/pronta-entrega/blocos-3d/tubular.dae",
+   "blocoRot": "branco",
+   "bloco2": "/pronta-entrega/blocos-3d/tubular-champanhe.dae",
+   "bloco2Rot": "champanhe",
+   "bloco3": "/pronta-entrega/blocos-3d/tubular-dourado.dae",
+   "bloco3Rot": "dourado",
+   "bloco4": "/pronta-entrega/blocos-3d/tubular-preto.dae",
+   "bloco4Rot": "preto",
+   "de": 139,
+   "por": 99
+  },
+  {
+   "n": 62,
+   "slug": "peneire",
+   "nome": "Peneirê",
+   "colecao": "Pendentes de bancada",
+   "desc": "Cúpula em cone metálico com trama vazada; toque industrial.",
+   "medidas": "Ø 17 cm × 20 cm de altura · cabo regulável até 180 cm",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Preto · tela fumê",
+   "potencia": "",
+   "codigo": "LZ-062",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "peneire.jpg",
+   "galeria": [
+    {
+     "f": "peneire-1.jpg",
+     "tipo": "Acesa"
+    },
+    {
+     "f": "peneire-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "peneire-3.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Cúpula cônica em tela metálica preta, com lâmpada aparente por dentro. Acesa, a trama desenha sombras no ambiente. Pequena e industrial, vai bem em cabeceiras, bancadas e lavabos.",
+   "material": "Metal (tela vazada)",
+   "cabo": "Regulável até 180 cm",
+   "tensao": "Bivolt · 1 × E27",
+   "bloco": "/pronta-entrega/blocos-3d/peneire.dae",
+   "de": 99,
+   "por": 69.9
+  },
+  {
+   "n": 63,
+   "slug": "bolhaluz",
+   "nome": "Bolhaluz",
+   "colecao": "Pendentes de bancada",
+   "desc": "Globo de vidro com bolhas e lâmpada aparente.",
+   "medidas": "globo Ø 13 cm · canopla Ø 12 cm · cabo regulável 150–170 cm",
+   "luz": "1 × G9 (até 40 W)",
+   "acabamento": "Dourado · vidro com bolhas",
+   "potencia": "",
+   "codigo": "LZ-063",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "bolhaluz.jpg",
+   "galeria": [
+    {
+     "f": "bolhaluz-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Globo de vidro com bolhas, com a lâmpada aparente no centro. Quando acesa, as bolhas espalham pequenos pontos de brilho. Peça delicada para cabeceiras, lavabos e bancadas.",
+   "material": "Metal dourado · vidro com bolhas",
+   "cabo": "Regulável de 150 a 170 cm",
+   "tensao": "1 × G9 · até 40 W",
+   "bloco": "/pronta-entrega/blocos-3d/bolhaluz.dae",
+   "de": 140,
+   "por": 99.9
+  },
+  {
+   "n": 64,
+   "slug": "globo-fume",
+   "nome": "Globo Fumê",
+   "colecao": "Pendentes de bancada",
+   "desc": "Globo de vidro fumê envolvido por aro metálico.",
+   "medidas": "aro Ø 25 cm · globo Ø 15 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Dourado · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-064",
+   "ultima": true,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "globo-fume.jpg",
+   "galeria": [],
+   "sobre": "Globo de vidro fumê envolvido por um aro dourado de 25 cm. O fumê filtra a luz e deixa o brilho mais quente; o aro dá desenho mesmo com a peça apagada. Para cabeceiras, bancadas e mesas pequenas.",
+   "material": "Metal dourado · vidro fumê",
+   "bloco": "/pronta-entrega/blocos-3d/globo-fume.dae",
+   "de": 369,
+   "por": 199
+  },
+  {
+   "n": 65,
+   "slug": "casule-fume",
+   "nome": "Casulê Fumê",
+   "colecao": "Pendentes de bancada",
+   "desc": "Cúpula em vidro cápsula fumê.",
+   "medidas": "20 cm de altura × 15 cm de largura · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-065",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "casule-fume.jpg",
+   "galeria": [
+    {
+     "f": "casule-fume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Cúpula em formato de cápsula de vidro fumê, com canopla preta. A luz atravessa o vidro em tom âmbar, intimista. Boa em sequência sobre bancadas ou nas cabeceiras.",
+   "material": "Metal preto · vidro fumê",
+   "bloco": "/pronta-entrega/blocos-3d/casule-fume.dae",
+   "de": 329,
+   "por": 229
+  },
+  {
+   "n": 66,
+   "slug": "esferalume",
+   "nome": "Esferalume",
+   "colecao": "Pendentes de bancada",
+   "desc": "Esfera de vidro transparente com lâmpada aparente.",
+   "medidas": "20 × 20 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto · vidro transparente",
+   "potencia": "",
+   "codigo": "LZ-066",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "esferalume.jpg",
+   "galeria": [
+    {
+     "f": "esferalume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "esferalume-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Esfera de vidro transparente de 20 cm com a lâmpada à vista. Pede uma lâmpada de filamento bonita, que vira o centro da peça. Para bancadas, cabeceiras e mesas de canto.",
+   "material": "Metal preto · vidro transparente",
+   "bloco": "/pronta-entrega/blocos-3d/esferalume.dae",
+   "de": 329,
+   "por": 229
+  },
+  {
+   "n": 67,
+   "slug": "oval-dourado",
+   "nome": "Oval Dourado",
+   "colecao": "Pendentes de bancada",
+   "desc": "Elo oval vertical de luz em acabamento dourado.",
+   "medidas": "36 × 10 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado",
+   "potencia": "",
+   "codigo": "LZ-067",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "oval-dourado.jpg",
+   "galeria": [],
+   "sobre": "O elo oval vertical de luz na versão dourada. Fino e gráfico, desenha uma linha de luz quente ao lado da cama ou sobre a bancada.",
+   "material": "Metal dourado · LED integrado",
+   "bloco": "/pronta-entrega/blocos-3d/oval-dourado.dae",
+   "de": 279,
+   "por": 180
+  },
+  {
+   "n": 68,
+   "slug": "eclipse",
+   "nome": "Eclipsê",
+   "colecao": "Pendentes de bancada",
+   "desc": "Disco de vidro transparente ondulado, preso por uma presilha preta. Pendente compacto para cabeceiras e bancadas.",
+   "medidas": "12 cm (largura) × 17 cm (altura)",
+   "luz": "3 W · 3.000 K (LED integrado)",
+   "acabamento": "Preto · vidro transparente",
+   "potencia": "",
+   "codigo": "LZ-068",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "eclipse.jpg",
+   "galeria": [
+    {
+     "f": "eclipse-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "eclipse-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "eclipse-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Pequeno disco de vidro transparente preso por uma presilha metálica preta, como uma lua acesa. Compacto (12 × 17 cm), com LED integrado de luz quente, para cabeceiras e bancadas.",
+   "material": "Metal preto · vidro transparente",
+   "tensao": "LED integrado 3 W · 3.000 K",
+   "bloco": "/pronta-entrega/blocos-3d/eclipse.dae",
+   "de": 239,
+   "por": 196
+  },
+  {
+   "n": 69,
+   "slug": "pontalume",
+   "nome": "Pontalume",
+   "colecao": "Pendentes de bancada",
+   "desc": "Disco fino de luz difusa com haste. Desenho minimalista.",
+   "medidas": "Ø 55 cm × 13 cm de altura (há versão menor de 12 W)",
+   "luz": "19 W · 3.000 K (LED integrado)",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-069",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "pontalume.jpg",
+   "galeria": [],
+   "sobre": "Disco fino de luz difusa preso por haste. Desenho mínimo que ilumina de forma uniforme, bom para mesas redondas, quartos e escritórios.",
+   "material": "Alumínio preto · difusor",
+   "tensao": "LED integrado 19 W · 3.000 K",
+   "bloco": "/pronta-entrega/blocos-3d/pontalume.dae",
+   "de": 740,
+   "por": 569.9
+  },
+  {
+   "n": 70,
+   "slug": "cone",
+   "nome": "Cone",
+   "colecao": "Pendentes de bancada",
+   "desc": "Cúpula cônica de luz direta.",
+   "medidas": "Ø 23 cm × 45 cm · altura total 1 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Branco e preto",
+   "potencia": "",
+   "codigo": "LZ-070",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cone.jpg",
+   "galeria": [
+    {
+     "f": "cone-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Cúpula cônica branca com topo preto, de luz direta para baixo. O cone concentra a luz sobre a bancada ou a mesa. Clássico para cozinhas e áreas gourmet, sozinho ou em sequência.",
+   "material": "Metal branco e preto",
+   "bloco": "/pronta-entrega/blocos-3d/cone.dae",
+   "de": 189.9,
+   "por": 99.9
+  },
+  {
+   "n": 71,
+   "slug": "triplo",
+   "nome": "Triplo",
+   "colecao": "Pendentes de bancada",
+   "desc": "Três pendentes com lâmpadas aparentes em canopla única redonda.",
+   "medidas": "pendentes de 55, 70 e 82 cm · canopla Ø 15 cm",
+   "luz": "3 lâmpadas",
+   "acabamento": "Dourado ou preto",
+   "potencia": "",
+   "codigo": "LZ-071D (dourado) · LZ-071P (preto)",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "triplo.jpg",
+   "galeria": [],
+   "sobre": "Três pendentes de lâmpada aparente em alturas diferentes (55, 70 e 82 cm), saindo de uma canopla redonda única. Fica bonito com lâmpadas de filamento, sobre aparadores, cantos e mesas laterais.",
+   "material": "Metal dourado ou preto",
+   "bloco": "/pronta-entrega/blocos-3d/triplo.dae",
+   "blocoRot": "dourado",
+   "bloco2": "/pronta-entrega/blocos-3d/triplo-preto.dae",
+   "bloco2Rot": "preto",
+   "de": 169.9,
+   "por": 99.9
+  },
+  {
+   "n": 72,
+   "slug": "capsula-fume-gold",
+   "nome": "Cápsula Fumê Gold",
+   "colecao": "Pendentes de bancada",
+   "desc": "Cúpula em vidro cápsula com lâmpada interna.",
+   "medidas": "cúpula 30 × 10 cm · vidro interno 15 × 9 cm",
+   "luz": "1 lâmpada",
+   "acabamento": "Dourado · vidro fumê",
+   "potencia": "",
+   "codigo": "LZ-072",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "capsula-fume-gold.jpg",
+   "galeria": [],
+   "sobre": "Cápsula de vidro fumê com um segundo vidro interno e acabamento dourado. A luz atravessa as duas camadas e sai suave e âmbar. Elegante em cabeceiras e sobre bancadas.",
+   "material": "Metal dourado · vidro fumê",
+   "bloco": "/pronta-entrega/blocos-3d/capsula-fume-gold.dae",
+   "de": 329.9,
+   "por": 229.9
+  },
+  {
+   "n": 73,
+   "slug": "lua-minguante",
+   "nome": "Lua Minguante",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Meia-lua em vidro texturizado com borda metálica.",
+   "medidas": "20 × 19 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · vidro texturizado",
+   "potencia": "",
+   "codigo": "LZ-073",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "lua-minguante.jpg",
+   "galeria": [
+    {
+     "f": "lua-minguante-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-minguante-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-minguante-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Uma meia-lua de vidro texturizado com borda dourada. Acesa, a textura do vidro espalha a luz em brilho suave. Peça joia para cabeceiras e nichos.",
+   "material": "Metal dourado · vidro texturizado",
+   "bloco": "/pronta-entrega/blocos-3d/lua-minguante.dae",
+   "de": 279.9,
+   "por": 199.9
+  },
+  {
+   "n": 74,
+   "slug": "lua-vidro",
+   "nome": "Lua Vidro",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Disco de vidro com bolhas, preso por anel metálico. Brilho decorativo para cabeceiras.",
+   "medidas": "Ø 16 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · vidro com bolhas",
+   "potencia": "",
+   "codigo": "LZ-074",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "lua-vidro.jpg",
+   "galeria": [
+    {
+     "f": "lua-vidro-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "lua-vidro-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Disco de vidro com bolhas preso por um anel dourado. A luz atravessa as bolhas e cria pequenos pontos de brilho. Delicada para cabeceiras e lavabos.",
+   "material": "Metal dourado · vidro com bolhas",
+   "bloco": "/pronta-entrega/blocos-3d/lua-vidro.dae",
+   "de": 227,
+   "por": 159.9
+  },
+  {
+   "n": 75,
+   "slug": "borboleta",
+   "nome": "Borboleta",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Asas em acrílico translúcido com corpo metálico e detalhes esféricos na haste.",
+   "medidas": "20 × 16 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · acrílico",
+   "potencia": "",
+   "codigo": "LZ-075",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "borboleta.jpg",
+   "galeria": [
+    {
+     "f": "borboleta-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borboleta-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "borboleta-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Asas de acrílico translúcido presas a um corpo dourado, com pequenas esferas na haste. Acesa, as asas ficam iluminadas por inteiro. Para cabeceiras, quartos e cantos especiais.",
+   "material": "Metal dourado · acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/borboleta.dae",
+   "de": 279.9,
+   "por": 119.9
+  },
+  {
+   "n": 76,
+   "slug": "tubular-30-cm-redondo",
+   "nome": "Tubular 30 cm Redondo",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Tubo de cristal acrílico com ponteira metálica. Pendente fino para cabeceiras.",
+   "medidas": "30 cm de altura do corpo",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · cristal acrílico",
+   "potencia": "",
+   "codigo": "LZ-076",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "tubular-30-cm-redondo.jpg",
+   "galeria": [
+    {
+     "f": "tubular-30-cm-redondo-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "tubular-30-cm-redondo-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Tubo fino de cristal acrílico de 30 cm com ponteira dourada. A luz percorre o tubo inteiro e brilha nas bordas. Discreto e elegante em dupla nas cabeceiras.",
+   "material": "Metal dourado · cristal acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/tubular-30-cm-redondo.dae",
+   "de": 229,
+   "por": 109.9
+  },
+  {
+   "n": 77,
+   "slug": "anel-cristal",
+   "nome": "Anel Cristal",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Aro metálico aberto com leque de cristal acrílico na base.",
+   "medidas": "Ø 20 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · cristal acrílico",
+   "potencia": "",
+   "codigo": "LZ-077",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "anel-cristal.jpg",
+   "galeria": [
+    {
+     "f": "anel-cristal-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Aro dourado aberto com um leque de cristal acrílico na base, que se ilumina quando a peça acende. Para cabeceiras e bancadas, com brilho de joia.",
+   "material": "Metal dourado · cristal acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/anel-cristal.dae",
+   "de": 259.9,
+   "por": 159.9
+  },
+  {
+   "n": 78,
+   "slug": "anel-bolha-vidro",
+   "nome": "Anel Bolha Vidro",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Anel em vidro com bolhas, com fixação metálica lateral.",
+   "medidas": "Ø 15 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · vidro com bolhas",
+   "potencia": "",
+   "codigo": "LZ-078",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "anel-bolha-vidro.jpg",
+   "galeria": [
+    {
+     "f": "anel-bolha-vidro-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "anel-bolha-vidro-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Anel de vidro com bolhas, preso lateralmente por uma peça dourada. A luz se espalha pelas bolhas e o anel inteiro brilha. Delicado para cabeceiras.",
+   "material": "Metal dourado · vidro com bolhas",
+   "bloco": "/pronta-entrega/blocos-3d/anel-bolha-vidro.dae",
+   "de": 229,
+   "por": 129.9
+  },
+  {
+   "n": 79,
+   "slug": "tubular-quadrado",
+   "nome": "Tubular Quadrado",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Prisma quadrado em cristal acrílico com bolhas. Duas alturas: 30 e 50 cm.",
+   "medidas": "30 cm ou 50 cm (altura do corpo) · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Cromado · cristal acrílico",
+   "potencia": "",
+   "codigo": "LZ-079A (30 cm) · LZ-079B (50 cm)",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "tubular-quadrado.jpg",
+   "galeria": [],
+   "sobre": "Prisma quadrado de cristal acrílico com bolhas, em acabamento cromado. A luz atravessa o prisma e acende as bolhas por dentro. Em duas alturas, 30 e 50 cm.",
+   "material": "Metal cromado · cristal acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/tubular-quadrado.dae",
+   "blocoRot": "30 cm",
+   "bloco2": "/pronta-entrega/blocos-3d/tubular-quadrado-50cm.dae",
+   "bloco2Rot": "50 cm",
+   "variantes": [
+    {
+     "rot": "30 cm",
+     "de": 229,
+     "por": 129
+    },
+    {
+     "rot": "50 cm",
+     "de": 279.9,
+     "por": 139.9
+    }
+   ]
+  },
+  {
+   "n": 80,
+   "slug": "tubo-2-ponteiras",
+   "nome": "Tubo 2 Ponteiras",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Tubo com faixa central escura e duas ponteiras de luz em vidro.",
+   "medidas": "20 cm (corpo) · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado e preto · vidro",
+   "potencia": "",
+   "codigo": "LZ-080",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "tubo-2-ponteiras.jpg",
+   "galeria": [],
+   "sobre": "Tubo com faixa central escura e duas ponteiras de vidro iluminadas, uma em cima e outra embaixo. Desenho vertical e equilibrado para cabeceiras.",
+   "material": "Metal dourado e preto · vidro",
+   "bloco": "/pronta-entrega/blocos-3d/tubo-2-ponteiras.dae",
+   "de": 239,
+   "por": 139
+  },
+  {
+   "n": 81,
+   "slug": "disco-giratorio",
+   "nome": "Disco Giratório",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Esfera metálica com lâminas de acrílico em leque. Peça joia para cabeceiras e nichos.",
+   "medidas": "Ø 20 cm × 17 cm de altura · base Ø 7 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · acrílico",
+   "potencia": "",
+   "codigo": "LZ-081",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "disco-giratorio.jpg",
+   "galeria": [],
+   "sobre": "Esfera dourada com lâminas de acrílico abertas em leque, que se acendem em volta. Parece uma joia suspensa. Para cabeceiras, nichos e cantos de destaque.",
+   "material": "Metal dourado · acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/disco-giratorio.dae",
+   "de": 259,
+   "por": 169
+  },
+  {
+   "n": 82,
+   "slug": "oval-cristal",
+   "nome": "Oval Cristal",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Elo oval em cristal acrílico texturizado.",
+   "medidas": "25 × 11 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado · cristal acrílico",
+   "potencia": "",
+   "codigo": "LZ-082",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "oval-cristal.jpg",
+   "galeria": [],
+   "sobre": "Elo oval em cristal acrílico texturizado com acabamento dourado. A textura espalha a luz e faz a peça inteira brilhar. Para cabeceiras e bancadas.",
+   "material": "Metal dourado · cristal acrílico",
+   "bloco": "/pronta-entrega/blocos-3d/oval-cristal.dae",
+   "de": 159.9,
+   "por": 76.9
+  },
+  {
+   "n": 83,
+   "slug": "aliance",
+   "nome": "Aliançê",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Anel metálico espelhado em acabamento dourado.",
+   "medidas": "17 × 15 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Dourado espelhado",
+   "potencia": "",
+   "codigo": "LZ-083",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "aliance.jpg",
+   "galeria": [],
+   "sobre": "Um anel dourado espelhado que reflete o ambiente em volta e acende com luz suave. Pequeno (17 × 15 cm) e brilhante, para cabeceiras e nichos.",
+   "material": "Metal dourado espelhado · LED integrado",
+   "bloco": "/pronta-entrega/blocos-3d/aliance.dae",
+   "de": 239.9,
+   "por": 159.9
+  },
+  {
+   "n": 84,
+   "slug": "cogumelo",
+   "nome": "Cogumelo",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Cúpula de vidro texturizado em camadas, com haste rígida.",
+   "medidas": "Ø 15 cm × 9 cm · vidro interno Ø 8 cm · altura total 1,20 m",
+   "luz": "Lâmpadas internas",
+   "acabamento": "Dourado · vidro texturizado",
+   "potencia": "",
+   "codigo": "LZ-084",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cogumelo.jpg",
+   "galeria": [],
+   "sobre": "Cúpula de vidro texturizado em camadas, em formato de cogumelo, com haste rígida dourada. A luz se filtra pelas camadas do vidro, macia e decorativa.",
+   "material": "Metal dourado · vidro texturizado",
+   "cabo": "Haste rígida",
+   "bloco": "/pronta-entrega/blocos-3d/cogumelo.dae",
+   "de": 259,
+   "por": 190
+  },
+  {
+   "n": 85,
+   "slug": "bailarina",
+   "nome": "Bailarina",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Disco com saia de vidro ondulado que difunde a luz em volta.",
+   "medidas": "Ø 20 cm × 3 cm · altura total 1,20 m",
+   "luz": "LED integrado",
+   "acabamento": "Preto e dourado · vidro",
+   "potencia": "",
+   "codigo": "LZ-085",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "bailarina.jpg",
+   "galeria": [],
+   "sobre": "Disco fino com uma saia de vidro ondulado em volta, que lembra uma saia de bailarina. A luz se espalha pelas ondas do vidro. Preto com detalhes dourados.",
+   "material": "Metal preto e dourado · vidro ondulado",
+   "bloco": "/pronta-entrega/blocos-3d/bailarina.dae",
+   "de": 239,
+   "por": 109
+  },
+  {
+   "n": 86,
+   "slug": "chuvalume",
+   "nome": "Chuvalume",
+   "colecao": "Cristal e vidro artístico",
+   "desc": "Cúpula de tecido com pingentes de cristal e suspensão em corrente.",
+   "medidas": "cúpula Ø 22 cm (1 × E27), Ø 40 ou Ø 46 cm (3 × E27) · corrente de 1 m",
+   "luz": "1 ou 3 × E27 (lâmpadas não inclusas)",
+   "acabamento": "Cromado · tecido preto · cristal",
+   "potencia": "",
+   "codigo": "LZ-086",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "chuvalume.jpg",
+   "galeria": [
+    {
+     "f": "chuvalume-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "chuvalume-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Cúpula em PVC revestida de tecido 100% algodão, com pingentes de cristal de alto brilho e suspensão em corrente. Existe em 1 luz (Ø 22 cm) e em 3 luzes (Ø 40 ou Ø 46 cm), com lâmpadas E27 não inclusas.",
+   "material": "Tecido 100% algodão sobre PVC · cristais",
+   "cabo": "1 m",
+   "tensao": "Bivolt · E27 · 5 anos de garantia",
+   "bloco": "/pronta-entrega/blocos-3d/chuvalume.dae",
+   "de": 450,
+   "por": 290
+  },
+  {
+   "n": 87,
+   "slug": "balaie",
+   "nome": "Balaiê",
+   "colecao": "Fibras naturais",
+   "desc": "Cúpula esférica em trama de fibra natural com canopla de madeira. Luz filtrada e aconchegante.",
+   "medidas": "Fabricado em 2 tamanhos: Ø 29,5 cm ou Ø 56 cm · altura total 150 cm",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Fibra natural · madeira",
+   "potencia": "",
+   "codigo": "LZ-087",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "balaie.jpg",
+   "galeria": [
+    {
+     "f": "balaie-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "balaie-2.jpg",
+     "tipo": "Detalhe"
+    }
+   ],
+   "sobre": "Cúpula esférica em trama de fibra natural, com canopla de madeira. A trama filtra a luz e desenha sombras suaves no teto e nas paredes. Aconchegante em salas, varandas e quartos.",
+   "material": "Fibra natural · madeira",
+   "cabo": "150 cm",
+   "tensao": "1 × E27 · lâmpada não inclusa",
+   "bloco": "/pronta-entrega/blocos-3d/balaie.dae",
+   "blocoRot": "29,5 cm",
+   "bloco2": "/pronta-entrega/blocos-3d/balaie-56cm.dae",
+   "bloco2Rot": "56 cm",
+   "de": 679,
+   "por": 579
+  },
+  {
+   "n": 88,
+   "slug": "lanterne",
+   "nome": "Lanternê",
+   "colecao": "Fibras naturais",
+   "desc": "Cúpula escalonada em trama de bambu, desenho de lanterna oriental.",
+   "medidas": "Ø 31 cm (modelo 310) · cabo 1,5 m",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Bambu natural · madeira",
+   "potencia": "",
+   "codigo": "LZ-088",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "lanterne.jpg",
+   "galeria": [
+    {
+     "f": "lanterne-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "lanterne-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Cúpula de bambu natural em camadas escalonadas, com desenho de lanterna oriental. A luz passa entre as camadas e fica quente e filtrada.",
+   "material": "Bambu natural · madeira",
+   "cabo": "1,5 m",
+   "tensao": "1 × E27 · lâmpada não inclusa",
+   "bloco": "/pronta-entrega/blocos-3d/lanterne.dae",
+   "de": 394.9,
+   "por": 294.9
+  },
+  {
+   "n": 89,
+   "slug": "palhaluz",
+   "nome": "Palhaluz",
+   "colecao": "Fibras naturais",
+   "desc": "Cúpula larga em formato de chapéu, em fibra natural trançada. Ideal para varandas e áreas gourmet.",
+   "medidas": "Ø 50 cm · altura total 1 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Fibra natural · madeira",
+   "potencia": "",
+   "codigo": "LZ-089",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "palhaluz.jpg",
+   "galeria": [],
+   "sobre": "Cúpula larga em formato de chapéu, de fibra natural trançada, com 50 cm de diâmetro. Joga a luz para baixo e cria clima de casa de praia em varandas, áreas gourmet e salas.",
+   "material": "Fibra natural · madeira",
+   "bloco": "/pronta-entrega/blocos-3d/palhaluz.dae",
+   "de": 499,
+   "por": 390
+  },
+  {
+   "n": 90,
+   "slug": "ondabambu",
+   "nome": "Ondabambu",
+   "colecao": "Fibras naturais",
+   "desc": "Cúpula orgânica ondulada em trama de bambu, com cabo revestido em corda.",
+   "medidas": "3 tamanhos: Ø 50 × 18, Ø 60 × 26 ou Ø 80 × 25 cm · cabo 1,5 a 4 m",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Bambu natural · corda",
+   "potencia": "",
+   "codigo": "LZ-090",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "ondabambu.jpg",
+   "galeria": [
+    {
+     "f": "ondabambu-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "ondabambu-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Cúpula orgânica feita inteiramente em fibra de bambu natural, tecida à mão, com cabo revestido em corda. A trama filtra a luz e desenha sombras no teto. Por ser material natural, cada peça pode variar um pouco de cor e textura.",
+   "material": "Fibra de bambu natural",
+   "cabo": "1,5 m (Ø 50) · 2 m (Ø 60) · 4 m (Ø 80)",
+   "tensao": "Bivolt · uso interno (IP20) · E27 até 60 W",
+   "bloco": "/pronta-entrega/blocos-3d/ondabambu.dae",
+   "de": 689.9,
+   "por": 449.9
+  },
+  {
+   "n": 91,
+   "slug": "cabace",
+   "nome": "Cabaçê",
+   "colecao": "Fibras naturais",
+   "desc": "Cúpula em gota em trama de fibra natural, com cabo em corda.",
+   "medidas": "Ø 40 cm × 30 cm (cúpula) · altura total 150 cm",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Fibra natural · madeira",
+   "potencia": "",
+   "codigo": "LZ-091",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cabace.jpg",
+   "galeria": [
+    {
+     "f": "cabace-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "cabace-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Cúpula em gota, de madeira e fibra de bambu trançada, com cabo em corda. Traz luz quente e filtrada para varandas cobertas, salas e quartos. Por ser material natural, pode variar um pouco de cor e textura.",
+   "material": "Madeira · fibra de bambu",
+   "cabo": "1,5 m",
+   "tensao": "Bivolt · uso interno (IP20) · E27 até 60 W",
+   "bloco": "/pronta-entrega/blocos-3d/cabace.dae",
+   "de": 729.9,
+   "por": 590
+  },
+  {
+   "n": 92,
+   "slug": "2-cupulas",
+   "nome": "2 Cúpulas",
+   "colecao": "Industrial e rústico",
+   "desc": "Haste vertical com 2 cúpulas cônicas em níveis diferentes.",
+   "medidas": "haste de 40 cm · cúpulas de 11 cm · altura total 1,20 m",
+   "luz": "2 lâmpadas",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-092",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "2-cupulas.jpg",
+   "galeria": [],
+   "sobre": "Haste vertical com duas pequenas cúpulas cônicas em alturas diferentes. Luz direta e um desenho em escada, bom para cabeceiras e cantos.",
+   "material": "Metal preto",
+   "bloco": "/pronta-entrega/blocos-3d/2-cupulas.dae",
+   "de": 690,
+   "por": 490
+  },
+  {
+   "n": 93,
+   "slug": "4-cupulas",
+   "nome": "4 Cúpulas",
+   "colecao": "Industrial e rústico",
+   "desc": "Barra horizontal com 4 cúpulas cônicas alternadas. Para mesas e bancadas compridas.",
+   "medidas": "90 cm de comprimento · cúpulas de 11 cm · altura total 1,20 m",
+   "luz": "4 lâmpadas",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-093",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "4-cupulas.jpg",
+   "galeria": [],
+   "sobre": "Barra de 90 cm com quatro pequenas cúpulas cônicas alternadas. Distribui luz direta ao longo de mesas compridas e bancadas.",
+   "material": "Metal preto",
+   "bloco": "/pronta-entrega/blocos-3d/4-cupulas.dae",
+   "de": 1390,
+   "por": 990
+  },
+  {
+   "n": 94,
+   "slug": "chapelume",
+   "nome": "Chapelume",
+   "colecao": "Industrial e rústico",
+   "desc": "Cúpula metálica em formato de chapéu com detalhe esférico na haste.",
+   "medidas": "Ø 50 cm · cabo de 1 m",
+   "luz": "1 × E27 (lâmpada não inclusa)",
+   "acabamento": "Ouro fosco",
+   "potencia": "",
+   "codigo": "LZ-094",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "chapelume.jpg",
+   "galeria": [
+    {
+     "f": "chapelume-1.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "chapelume-2.jpg",
+     "tipo": "Produto"
+    },
+    {
+     "f": "chapelume-3.jpg",
+     "tipo": "Detalhe"
+    },
+    {
+     "f": "chapelume-4.jpg",
+     "tipo": "Medidas"
+    }
+   ],
+   "sobre": "Cúpula metálica larga em formato de chapéu, em ouro fosco, com uma esfera de detalhe na haste. Com 50 cm, marca presença sobre mesas redondas e ilhas.",
+   "material": "Metal ouro fosco",
+   "cabo": "1 m",
+   "tensao": "1 × E27 · lâmpada não inclusa",
+   "bloco": "/pronta-entrega/blocos-3d/chapelume.dae",
+   "de": 1390,
+   "por": 990
+  },
+  {
+   "n": 95,
+   "slug": "canteiraluz",
+   "nome": "Canteiraluz",
+   "colecao": "Industrial e rústico",
+   "desc": "Pendente-vaso: bacia para plantas com luminária integrada acima. Une paisagismo e luz.",
+   "medidas": "Ø 25 cm × 27 cm de altura (corpo) · canopla Ø 12 cm · cabo regulável",
+   "luz": "15 W · 3.000 K (LED integrado)",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-095",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "canteiraluz.jpg",
+   "galeria": [
+    {
+     "f": "canteiraluz-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "canteiraluz-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Junta vaso e luminária: um compartimento para plantas suspenso, com LED integrado de 15 W iluminando o conjunto. Cria jardins suspensos sobre bancadas, varandas e cantos de leitura.",
+   "bloco": "/pronta-entrega/blocos-3d/canteiraluz.dae",
+   "material": "Alumínio",
+   "cabo": "1,5 m",
+   "tensao": "Bivolt · uso interno (IP20) · LED integrado, cerca de 900 lúmens",
+   "de": 629,
+   "por": 499.9
+  },
+  {
+   "n": 96,
+   "slug": "sinalume",
+   "nome": "Sinalume",
+   "colecao": "Industrial e rústico",
+   "desc": "Cúpula industrial em formato de sino com detalhe metálico.",
+   "medidas": "Ø 22,2 cm × 29,1 cm de altura · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto e bronze",
+   "potencia": "",
+   "codigo": "LZ-096",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "sinalume.jpg",
+   "galeria": [
+    {
+     "f": "sinalume-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Cúpula industrial em formato de sino, em preto com detalhe em bronze. Luz direta para baixo, ótima em sequência sobre bancadas e balcões.",
+   "material": "Metal preto e bronze",
+   "bloco": "/pronta-entrega/blocos-3d/sinalume.dae",
+   "de": 350,
+   "por": 250
+  },
+  {
+   "n": 97,
+   "slug": "cuiarame",
+   "nome": "Cuiaramê",
+   "colecao": "Industrial e rústico",
+   "desc": "Cúpula meia-esfera em tela aramada com soquete aparente.",
+   "medidas": "Ø 25 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto e dourado",
+   "potencia": "",
+   "codigo": "LZ-097",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cuiarame.jpg",
+   "galeria": [
+    {
+     "f": "cuiarame-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Meia-esfera de tela aramada com o soquete à vista. Pede lâmpada de filamento, que aparece pela tela e desenha sombras quadriculadas em volta.",
+   "material": "Metal aramado preto e dourado",
+   "bloco": "/pronta-entrega/blocos-3d/cuiarame.dae",
+   "de": 229,
+   "por": 199.9
+  },
+  {
+   "n": 98,
+   "slug": "corda-dupla",
+   "nome": "Corda Dupla",
+   "colecao": "Industrial e rústico",
+   "desc": "Dois pendentes com cabo revestido em corda natural e soquetes aparentes.",
+   "medidas": "altura total 1,20 m",
+   "luz": "2 lâmpadas (filamento)",
+   "acabamento": "Corda natural",
+   "potencia": "",
+   "codigo": "LZ-098",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "corda-dupla.jpg",
+   "galeria": [
+    {
+     "f": "corda-dupla-2.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Dois pendentes com cabo revestido em corda natural e soquete aparente. Rústico e simples, combina com lâmpadas de filamento em varandas, bares e cozinhas.",
+   "material": "Corda natural · metal",
+   "bloco": "/pronta-entrega/blocos-3d/corda-dupla.dae",
+   "de": 79.9,
+   "por": 59.9
+  },
+  {
+   "n": 99,
+   "slug": "bocal-simples",
+   "nome": "Bocal Simples",
+   "colecao": "Industrial e rústico",
+   "desc": "Soquete aparente com canopla. Base para lâmpadas decorativas de filamento.",
+   "medidas": "soquete Ø 5 × 7 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto",
+   "potencia": "",
+   "codigo": "LZ-099",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "bocal-simples.jpg",
+   "galeria": [
+    {
+     "f": "bocal-simples-2.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "O pendente mais simples: soquete preto aparente e canopla. É a base para lâmpadas decorativas de filamento, que viram a própria peça. Bom em sequência sobre bancadas.",
+   "material": "Metal preto",
+   "bloco": "/pronta-entrega/blocos-3d/bocal-simples.dae",
+   "de": 59.9,
+   "por": 54.9
+  },
+  {
+   "n": 100,
+   "slug": "corda",
+   "nome": "Corda",
+   "colecao": "Industrial e rústico",
+   "desc": "Pendente individual com cabo revestido em corda natural.",
+   "medidas": "altura total 1,80 m",
+   "luz": "1 lâmpada (filamento)",
+   "acabamento": "Corda natural",
+   "potencia": "",
+   "codigo": "LZ-100",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "corda.jpg",
+   "galeria": [
+    {
+     "f": "corda-2.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "corda-1.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Pendente individual com cabo revestido em corda natural e lâmpada aparente. Com 1,80 m, dá liberdade para ajustar a altura e fazer nós decorativos.",
+   "material": "Corda natural · metal",
+   "bloco": "/pronta-entrega/blocos-3d/corda.dae",
+   "por": 38.66
+  },
+  {
+   "n": 101,
+   "slug": "colmeie",
+   "nome": "Colmeiê",
+   "colecao": "Industrial e rústico",
+   "desc": "Cúpula alongada em tela aramada com topo metálico.",
+   "medidas": "Ø 9 × 25 cm · altura total 1 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto e dourado",
+   "potencia": "",
+   "codigo": "LZ-101",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "colmeie.jpg",
+   "galeria": [
+    {
+     "f": "colmeie-1.jpg",
+     "tipo": "Acesa · ambiente"
+    }
+   ],
+   "sobre": "Cúpula alongada em tela aramada preta com topo dourado. A lâmpada aparece pela tela e projeta sombras em linhas. Para bancadas e cabeceiras.",
+   "material": "Metal aramado preto e dourado",
+   "bloco": "/pronta-entrega/blocos-3d/colmeie.dae",
+   "de": 198,
+   "por": 149.9
+  },
+  {
+   "n": 102,
+   "slug": "corda-dupla-preta",
+   "nome": "Corda Dupla Preta",
+   "colecao": "Industrial e rústico",
+   "desc": "Dois pendentes com cabo em corda preta e nó decorativo.",
+   "medidas": "altura total 1,80 m",
+   "luz": "2 lâmpadas (filamento)",
+   "acabamento": "Corda preta",
+   "potencia": "",
+   "codigo": "LZ-102",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "corda-dupla-preta.jpg",
+   "galeria": [
+    {
+     "f": "corda-dupla-preta-2.jpg",
+     "tipo": "Acesa · detalhe"
+    }
+   ],
+   "sobre": "Dois pendentes com cabo em corda preta e nó decorativo, com soquete aparente. Versão mais urbana da corda natural, combina com lâmpadas de filamento.",
+   "material": "Corda preta · metal",
+   "bloco": "/pronta-entrega/blocos-3d/corda-dupla-preta.dae",
+   "de": 89.9,
+   "por": 69.9
+  },
+  {
+   "n": 103,
+   "slug": "gradeado-chapeu",
+   "nome": "Gradeado Chapéu",
+   "colecao": "Industrial e rústico",
+   "desc": "Lanterna industrial com chapéu metálico, grade e vidro.",
+   "medidas": "Ø 25 cm × 30 cm · altura total 1,20 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Preto · vidro",
+   "potencia": "",
+   "codigo": "LZ-103",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "gradeado-chapeu.jpg",
+   "galeria": [],
+   "sobre": "Lanterna industrial com chapéu metálico, grade e vidro. Robusta e com cara de galpão, fica bem em varandas cobertas, bares e áreas gourmet.",
+   "material": "Metal preto · vidro",
+   "bloco": "/pronta-entrega/blocos-3d/gradeado-chapeu.dae",
+   "de": 229.9,
+   "por": 198.9
+  },
+  {
+   "n": 104,
+   "slug": "totelume",
+   "nome": "Totelume",
+   "colecao": "Industrial e rústico",
+   "desc": "Composição vertical de tela aramada e globo leitoso.",
+   "medidas": "Ø 22 cm × 172 cm de altura total · 1,15 kg",
+   "luz": "13 W · 3.000 K (LED integrado)",
+   "acabamento": "Preto · tela · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-104",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "totelume.jpg",
+   "galeria": [
+    {
+     "f": "totelume-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "totelume-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Composição vertical que junta um cilindro de tela aramada e um globo de vidro leitoso. A luz sai pelo globo e a tela dá desenho. Com 1,72 m de altura total, para cabeceiras e cantos.",
+   "material": "Metal aramado preto · vidro leitoso",
+   "tensao": "LED integrado 13 W · 3.000 K",
+   "bloco": "/pronta-entrega/blocos-3d/totelume.dae",
+   "de": 259.9,
+   "por": 149.9
+  },
+  {
+   "n": 105,
+   "slug": "micangue",
+   "nome": "Miçanguê",
+   "colecao": "Industrial e rústico",
+   "desc": "Composição horizontal de cápsulas em tela aramada e globos leitosos.",
+   "medidas": "115 cm (comprimento) × 22 cm (largura) · 120 cm de altura total · 2,33 kg",
+   "luz": "28 W · 3.000 K · 1.400 lm",
+   "acabamento": "Preto · tela · vidro leitoso",
+   "potencia": "",
+   "codigo": "LZ-105",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "micangue.jpg",
+   "galeria": [],
+   "sobre": "Composição horizontal de 1,15 m que alterna cápsulas de tela aramada e globos leitosos. Luz quente e difusa ao longo de mesas e bancadas, com 1.400 lúmens.",
+   "material": "Metal aramado preto · vidro leitoso",
+   "tensao": "LED integrado 28 W · 3.000 K",
+   "bloco": "/pronta-entrega/blocos-3d/micangue.dae",
+   "de": 589.9,
+   "por": 390
+  },
+  {
+   "n": 106,
+   "slug": "gaiole",
+   "nome": "Gaiolê",
+   "colecao": "Industrial e rústico",
+   "desc": "Gaiola aramada com cabo em corda natural.",
+   "medidas": "13 × 13 cm",
+   "luz": "1 × E27 (até 60 W, lâmpada não inclusa)",
+   "acabamento": "Preto · corda",
+   "potencia": "",
+   "codigo": "LZ-106",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "gaiole.jpg",
+   "galeria": [
+    {
+     "f": "gaiole-1.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Estrutura metálica preta em formato geométrico, com cabo revestido de corda natural e lâmpada aparente. Mistura o industrial com o rústico e combina com lâmpadas de filamento.",
+   "material": "Metal · corda natural",
+   "cabo": "1,5 m",
+   "tensao": "127 V a 220 V · E27 até 60 W · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/gaiole.dae",
+   "de": 209.9,
+   "por": 189.9
+  },
+  {
+   "n": 107,
+   "slug": "cordoale",
+   "nome": "Cordoalê",
+   "colecao": "Industrial e rústico",
+   "desc": "Cúpula em gaiola com faixa em corda, cabo em corda natural.",
+   "medidas": "Ø 30 cm × 18 cm de altura · corda 1 m · canopla Ø 12 cm (há versão de Ø 50 cm)",
+   "luz": "1 × E27 (até 60 W, lâmpada não inclusa)",
+   "acabamento": "Preto · corda",
+   "potencia": "",
+   "codigo": "LZ-107",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "cordoale.jpg",
+   "galeria": [
+    {
+     "f": "cordoale-1.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "cordoale-2.jpg",
+     "tipo": "Ambiente"
+    },
+    {
+     "f": "cordoale-3.jpg",
+     "tipo": "Acesa"
+    }
+   ],
+   "sobre": "Cúpula metálica preta arredondada, com faixa trançada em corda e cabo também em corda natural. Fica bem em varandas cobertas, áreas gourmet e cozinhas de estilo rústico.",
+   "material": "Metal · corda natural",
+   "cabo": "1,5 m",
+   "tensao": "127 V a 220 V · E27 até 60 W · uso interno (IP20)",
+   "bloco": "/pronta-entrega/blocos-3d/cordoale.dae",
+   "de": 399.9,
+   "por": 339.9
+  },
+  {
+   "n": 108,
+   "slug": "nuvem",
+   "nome": "Nuvem",
+   "colecao": "Infantil",
+   "desc": "Nuvem branca com pequenas nuvens suspensas. Para quarto infantil.",
+   "medidas": "22 × 50 × 30 cm (A × L × P)",
+   "luz": "Lâmpadas internas",
+   "acabamento": "Branco",
+   "potencia": "10 W",
+   "codigo": "LZ-108",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "nuvem.jpg",
+   "galeria": [
+    {
+     "f": "nuvem-3.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "nuvem-4.jpg",
+     "tipo": "Acesa · ambiente"
+    },
+    {
+     "f": "nuvem-2.jpg",
+     "tipo": "Ambiente"
+    }
+   ],
+   "sobre": "Uma nuvem branca com pequenas nuvens penduradas embaixo. Luz suave e lúdica para quarto de bebê e infantil.",
+   "material": "Material branco translúcido",
+   "tensao": "10 W",
+   "bloco": "/pronta-entrega/blocos-3d/nuvem.dae",
+   "de": 229,
+   "por": 150
+  },
+  {
+   "n": 109,
+   "slug": "homem-aranha",
+   "nome": "Homem-Aranha",
+   "colecao": "Infantil",
+   "desc": "Cúpula cilíndrica com estampa licenciada. Para quarto infantil.",
+   "medidas": "cabo de 0,90 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Estampa colorida",
+   "potencia": "15 W",
+   "codigo": "LZ-109",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "homem-aranha.jpg",
+   "galeria": [],
+   "sobre": "Cúpula cilíndrica com estampa do personagem, para quarto infantil. Luz direta para baixo e cabo curto, para tetos de altura comum.",
+   "material": "Cúpula estampada",
+   "cabo": "0,90 m",
+   "tensao": "15 W",
+   "bloco": "/pronta-entrega/blocos-3d/homem-aranha.dae",
+   "de": 219,
+   "por": 169.9
+  },
+  {
+   "n": 110,
+   "slug": "herois",
+   "nome": "Heróis",
+   "colecao": "Infantil",
+   "desc": "Cúpula cilíndrica com estampa licenciada. Para quarto infantil.",
+   "medidas": "cabo de 0,90 m",
+   "luz": "1 lâmpada",
+   "acabamento": "Estampa colorida",
+   "potencia": "15 W",
+   "codigo": "LZ-110",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "herois.jpg",
+   "galeria": [],
+   "sobre": "Cúpula cilíndrica com estampa de super-heróis, para quarto infantil. Luz direta para baixo e cabo curto, para tetos de altura comum.",
+   "material": "Cúpula estampada",
+   "cabo": "0,90 m",
+   "tensao": "15 W",
+   "bloco": "/pronta-entrega/blocos-3d/herois.dae",
+   "de": 219,
+   "por": 169.9
+  },
+  {
+   "n": 111,
+   "slug": "botao-play",
+   "nome": "Botão Play",
+   "colecao": "Infantil",
+   "desc": "Plafon/pendente redondo inspirado em botões de controle de videogame.",
+   "medidas": "26 × 26 × 10 cm (A × L × P)",
+   "luz": "Lâmpadas internas",
+   "acabamento": "Branco",
+   "potencia": "15 W",
+   "codigo": "LZ-111",
+   "ultima": false,
+   "superOferta": false,
+   "autoral": false,
+   "foto": "botao-play.jpg",
+   "galeria": [],
+   "sobre": "Luminária redonda inspirada nos botões de um controle de videogame. Para quarto gamer, infantil ou adolescente.",
+   "material": "Acrílico branco",
+   "tensao": "15 W",
+   "bloco": "/pronta-entrega/blocos-3d/botao-play.dae",
+   "de": 179.9,
+   "por": 139.9
+  }
+ ]
+}
